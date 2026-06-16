@@ -1,0 +1,94 @@
+{
+  "parameters": {
+    "dimensions": 256,
+    "trials_per_noise": 5000,
+    "seed": 20260614,
+    "parent_weight": 1.35
+  },
+  "chart_positions": 81,
+  "semantic_nodes": 73,
+  "alias_pairs": {
+    "subgoal:(-1, -1)": [
+      "D4",
+      "B2"
+    ],
+    "subgoal:(-1, 0)": [
+      "D5",
+      "B5"
+    ],
+    "subgoal:(-1, 1)": [
+      "D6",
+      "B8"
+    ],
+    "subgoal:(0, -1)": [
+      "E4",
+      "E2"
+    ],
+    "subgoal:(0, 1)": [
+      "E6",
+      "E8"
+    ],
+    "subgoal:(1, -1)": [
+      "F4",
+      "H2"
+    ],
+    "subgoal:(1, 0)": [
+      "F5",
+      "H5"
+    ],
+    "subgoal:(1, 1)": [
+      "F6",
+      "H8"
+    ]
+  },
+  "retrieval": [
+    {
+      "noise": 0.0,
+      "flat_accuracy": 1.0,
+      "hierarchical_accuracy": 1.0,
+      "hierarchical_parent_accuracy": 1.0,
+      "flat_comparisons": 64,
+      "hierarchical_comparisons": 16
+    },
+    {
+      "noise": 0.5,
+      "flat_accuracy": 1.0,
+      "hierarchical_accuracy": 1.0,
+      "hierarchical_parent_accuracy": 1.0,
+      "flat_comparisons": 64,
+      "hierarchical_comparisons": 16
+    },
+    {
+      "noise": 1.0,
+      "flat_accuracy": 1.0,
+      "hierarchical_accuracy": 1.0,
+      "hierarchical_parent_accuracy": 1.0,
+      "flat_comparisons": 64,
+      "hierarchical_comparisons": 16
+    },
+    {
+      "noise": 1.5,
+      "flat_accuracy": 1.0,
+      "hierarchical_accuracy": 1.0,
+      "hierarchical_parent_accuracy": 1.0,
+      "flat_comparisons": 64,
+      "hierarchical_comparisons": 16
+    },
+    {
+      "noise": 2.0,
+      "flat_accuracy": 0.9962,
+      "hierarchical_accuracy": 0.9962,
+      "hierarchical_parent_accuracy": 1.0,
+      "flat_comparisons": 64,
+      "hierarchical_comparisons": 16
+    },
+    {
+      "noise": 3.0,
+      "flat_accuracy": 0.9228,
+      "hierarchical_accuracy": 0.9222,
+      "hierarchical_parent_accuracy": 0.9878,
+      "flat_comparisons": 64,
+      "hierarchical_comparisons": 16
+    }
+  ]
+}

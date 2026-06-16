@@ -1,0 +1,14 @@
+{
+  "total": 150422,
+  "by_source": {
+    "apehex": 5287,
+    "jdpressman": 6194,
+    "mrzjy": 138941
+  },
+  "distinct_labels": {
+    "apehex": 381,
+    "jdpressman": 548,
+    "mrzjy": 109308
+  },
+  "out": "corpus/ascii_corpus.jsonl"
+}

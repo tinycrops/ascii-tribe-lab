@@ -1,0 +1,55 @@
+<!doctype html><html><head><meta charset=utf-8><title>cliff-RFT trajectory</title><style>
+ body{background:#0c0d10;color:#cdd2da;font:13px/1.55 ui-monospace,Menlo,monospace;margin:0;padding:30px;max-width:1000px}
+ h1{font-size:18px;margin:0 0 4px} .sub{color:#7d828c;margin-bottom:18px;max-width:860px;line-height:1.6}
+ .row{display:flex;align-items:center;gap:12px;margin:7px 0} .rl{width:70px;color:#9aa0aa}
+ .track{flex:1;background:#14161b;border:1px solid #23262e;border-radius:6px;height:24px;overflow:hidden}
+ .fill{background:linear-gradient(90deg,#1b3a2a,#3ddc84);height:100%;color:#04110a;font-weight:700;
+        display:flex;align-items:center;justify-content:flex-end;padding-right:8px;border-radius:6px;font-size:11px}
+ .meta{width:200px;color:#7d828c;font-size:11px}
+ .verdict{margin:16px 0;padding:12px 14px;border-radius:8px;
+   background:#13301f;border:1px solid #2a6b48;color:#5fd39a}
+ h2{font-size:14px;color:#8a90a0;margin:24px 0 10px}
+ .cards{display:flex;gap:10px;flex-wrap:wrap} .card{background:#14161b;border:1px solid #23262e;border-radius:8px;padding:9px;width:330px}
+ .ct{color:#7fd0ff;font-size:11px;margin-bottom:5px} .two{display:flex;gap:8px} .two>div{flex:1}
+ .cap{color:#7d828c;font-size:10px;margin-bottom:3px}
+ pre{margin:0;background:#000;padding:6px;border-radius:4px;color:#9fe6c0;font-size:8px;line-height:1.0;white-space:pre;overflow:auto;max-height:200px}
+ code{color:#f5c451}
+</style></head><body>
+<h1>cliff-RFT — fine-tuning the generator on cliff-coherent output</h1>
+<div class=sub>Reward = Gemini Embedding 2 cliff-coherence (<code>generate/cliff_reward.py</code>, cols [100, 150]) via the
+cascade (MiniLM preselect → Gemini score finalists). Bars are <b>single-sample</b> cliff-coherence of the model
+itself (not best-of-n), over 4 concepts. <b>div</b> = mean glyphs in accepted art (reward-hacking guard).
+~48 Gemini coh-scores this run. Started from ckpt.pt → saved ckpt_rft_cliff.pt.</div>
+<div class=row><div class=rl>round 0</div><div class=track><div class=fill style='width:60%'>-0.0091</div></div><div class=meta></div></div><div class=row><div class=rl>round 1</div><div class=track><div class=fill style='width:12%'>-0.0118</div></div><div class=meta>acc -0.0204 · div 4.9</div></div><div class=row><div class=rl>round 2</div><div class=track><div class=fill style='width:90%'>-0.0074</div></div><div class=meta>acc -0.0098 · div 5.6</div></div>
+<div class=verdict><b>Verdict:</b> the model's OWN single-sample cliff-coherence rose — fine-tuning on cliff-selected output moved the base generator toward the dropoff. Cliff-coherence -0.0091 → -0.0074 (+0.0017).</div>
+<h2>best accepted sample per round</h2>
+<div class=cards><div class=card><div class=ct>round 1 · a cat · +0.0196</div><div class=two><div><div class=cap>generated</div><pre>   +##@@@/#@//#  +
+ +++/((@@# @/(/@     ((+    //
+@. .  @/////@
++#/////@/////#/+   +
+.@///(//((((((((@ +
+#++/ (//((@@  #+. #//
++///  (/@@(//((/@ .
+    (/((((((((//(((//.
+. @((((@(//@++#.
+ .@@#.            .
+++++++++. ...
++++++++++++.+..</pre></div><div><div class=cap>at cliff (cols 150)</div><pre>               .   .:. .:..::. ..: ..:.  :. .:..::.   o.  :. ...                                                               
+              .O:.oOO::OOoo::o::::O:::o :: :OOoo::O. o:  :: :OOo         .Oo.                                                  
+               :. ::: :::.::::.::::::::::  :::.:::: ::  ::  :::           :.                                                   
+                           .:   ..  ..          ..                                                                             
+               .    :. ::  .:  ... .... ...     ...   :. ::   :...:.                       ::  ::                        ::  .:
+     .oo..oo. .O:. o:  o.  o. ::::O:::o:OO:    o::O. o:  o  </pre></div></div></div><div class=card><div class=ct>round 2 · a cat · +0.0160</div><div class=two><div><div class=cap>generated</div><pre>               +.
+       ...      .
+  #++             ....
+#. . #@   ++ +.+..@#+..+..
+  ##+#++++#     ..++.@+.+....
+       .+/((.....
+         ..+++++      .
+ ..+.+++....</pre></div><div><div class=cap>at cliff (cols 150)</div><pre>                                                                 .:O.                                                        
+                                                                  .o.  .:                                                    
+                                                                                                                             
+                                                                                                                             
+                                                                                                                             
+                                :.  .:  .:                            </pre></div></div></div></div>
+</body></html>

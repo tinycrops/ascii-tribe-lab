@@ -1,0 +1,58 @@
+# ─── Python ───────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ─── Model weights / checkpoints (regenerate via training) ─
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+*.bin
+*.gguf
+
+# ─── Arrays, embeddings, indexes ──────────────────────────
+*.npy
+*.npz
+*.faiss
+
+# ─── Datasets / data dumps (third-party-derived; rebuild
+#     from source via build_corpus.py / embed_index.py) ─────
+*.jsonl
+*.db
+*.sqlite
+*.sqlite3
+corpus/index/
+
+# ─── Rendered media artifacts (regenerate from world state;
+#     curated story lives in the step*.html reports) ────────
+*.png
+*.gif
+*.mp4
+*.webp
+.comfy_outputs/
+
+# ─── Runtime traces / logs / caches ───────────────────────
+traces/
+*.log
+.wiki_cache/
+
+# ─── OS / editor cruft ────────────────────────────────────
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.idea/
+.vscode/

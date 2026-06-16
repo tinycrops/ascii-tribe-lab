@@ -1,0 +1,21 @@
+diff --git a/sam3/perflib/fused.py b/sam3/perflib/fused.py
+index 6800cca..3be8ca7 100644
+--- a/sam3/perflib/fused.py
++++ b/sam3/perflib/fused.py
+@@ -10,6 +10,16 @@ addmm_act_op = torch.ops.aten._addmm_activation
+ def addmm_act(activation, linear, mat1):
+     if torch.is_grad_enabled():
+         raise ValueError("Expected grad to be disabled.")
++
++    # Pascal GPUs do not support the bfloat16 fused path used by SAM 3.
++    if mat1.is_cuda and torch.cuda.get_device_capability(mat1.device)[0] < 8:
++        y = torch.nn.functional.linear(mat1.float(), linear.weight, linear.bias)
++        if activation in [torch.nn.functional.relu, torch.nn.ReLU]:
++            return torch.nn.functional.relu(y)
++        if activation in [torch.nn.functional.gelu, torch.nn.GELU]:
++            return torch.nn.functional.gelu(y)
++        raise ValueError(f"Unexpected activation {activation}")
++
+     self = linear.bias.detach()
+     mat2 = linear.weight.detach()
+     self = self.to(torch.bfloat16)

@@ -1,0 +1,41 @@
+{
+  "k": 3,
+  "labels": [
+    "a cat",
+    "a heart",
+    "a tree",
+    "a fish"
+  ],
+  "rows": [
+    {
+      "assembly": "text_raw",
+      "is_image": false,
+      "separation": 0.10628652572631836,
+      "nn_acc": 0.75
+    },
+    {
+      "assembly": "img_green_on_black",
+      "is_image": true,
+      "separation": 0.07198584079742432,
+      "nn_acc": 0.8333333333333334
+    },
+    {
+      "assembly": "img_black_on_white",
+      "is_image": true,
+      "separation": 0.0711512565612793,
+      "nn_acc": 0.6666666666666666
+    },
+    {
+      "assembly": "img_hires_aa_wob",
+      "is_image": true,
+      "separation": 0.0698925256729126,
+      "nn_acc": 0.6666666666666666
+    },
+    {
+      "assembly": "img_white_on_black",
+      "is_image": true,
+      "separation": 0.06907862424850464,
+      "nn_acc": 0.8333333333333334
+    }
+  ]
+}

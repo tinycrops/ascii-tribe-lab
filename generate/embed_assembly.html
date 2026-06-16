@@ -1,0 +1,22 @@
+<!doctype html><html><head><meta charset=utf-8><title>embedding assembly ablation</title><style>
+ body{background:#0c0d10;color:#cdd2da;font:13px/1.55 ui-monospace,Menlo,monospace;margin:0;padding:28px;max-width:860px}
+ h1{font-size:18px;margin:0 0 4px} .sub{color:#7d828c;max-width:780px;margin-bottom:16px;line-height:1.6}
+ .verdict{padding:11px 14px;border-radius:8px;margin-bottom:18px;font-weight:600;
+   background:#13301f;border:1px solid #2a6b48;color:#5fd39a}
+ .row{display:flex;align-items:center;gap:12px;margin:7px 0} .nm{width:190px;color:#cdd2da}
+ .track{flex:1;background:#14161b;border:1px solid #23262e;border-radius:6px;height:20px;overflow:hidden}
+ .bar{height:100%;border-radius:5px} .pos{background:#3ddc84} .neg{background:#c8566a}
+ .val{width:200px;color:#7d828c;font-size:11px;text-align:right} code{color:#f5c451}
+ h2{font-size:13px;color:#8a90a0;margin:22px 0 8px}
+</style></head><body>
+<h1>embedding assembly — how should ASCII be fed to Gemini Embedding 2?</h1>
+<div class=sub>12 real corpus drawings across 4 concepts, embedded under each assembly with
+<code>gemini-embedding-2-preview</code>. <b>separation</b> = mean cosine of same-concept pairs − different-concept pairs (how much the
+embedding carries the concept); <b>1-NN</b> = nearest-neighbour shares concept. Higher = the model is really
+seeing the art. All vectors cached.</div>
+<div class=verdict>★ best assembly: <b>text_raw</b> (separation +0.1063, 1-NN 75%)
+ — +0.0000 over raw text. Text won (unexpected).</div>
+<div class=row><div class=nm>text_raw ★</div><div class=track><div class='bar pos' style='width:60%'></div></div><div class=val>sep +0.1063 · 1-NN 75%</div></div><div class=row><div class=nm>img_green_on_black</div><div class=track><div class='bar pos' style='width:41%'></div></div><div class=val>sep +0.0720 · 1-NN 83%</div></div><div class=row><div class=nm>img_black_on_white</div><div class=track><div class='bar pos' style='width:40%'></div></div><div class=val>sep +0.0712 · 1-NN 67%</div></div><div class=row><div class=nm>img_hires_aa_wob</div><div class=track><div class='bar pos' style='width:39%'></div></div><div class=val>sep +0.0699 · 1-NN 67%</div></div><div class=row><div class=nm>img_white_on_black</div><div class=track><div class='bar pos' style='width:39%'></div></div><div class=val>sep +0.0691 · 1-NN 83%</div></div>
+<h2>winning render (one drawing)</h2>
+
+</body></html>

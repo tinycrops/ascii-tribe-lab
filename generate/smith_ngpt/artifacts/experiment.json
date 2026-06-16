@@ -1,0 +1,47 @@
+{
+  "examples": 16591,
+  "characters": 4529263,
+  "vocab": 109,
+  "seed": 20260614,
+  "gpu": "Quadro P4000",
+  "torch_version": "2.4.1+cu118",
+  "geometry": {
+    "ngpt": "unit-hypersphere normalized linear interpolation",
+    "smith": "pairwise complex unit-disk Mobius geodesic interpolation plus L2 retraction"
+  },
+  "args": {
+    "out": "/home/ath/ascii-tribe-ngpt/smith-experiment",
+    "steps": 1000,
+    "batch_size": 12,
+    "block": 576,
+    "dim": 256,
+    "depth": 4,
+    "heads": 4,
+    "dim_head": 64,
+    "lr": 0.003,
+    "eval_every": 100,
+    "eval_batches": 40,
+    "sample_every": 250,
+    "sample_max_new": 320,
+    "seed": 20260614,
+    "variants": [
+      "ngpt",
+      "smith"
+    ]
+  },
+  "config": {
+    "num_tokens": 109,
+    "dim": 256,
+    "depth": 4,
+    "heads": 4,
+    "dim_head": 64,
+    "causal": true,
+    "tied_embedding": true,
+    "attn_flash_kwargs": {
+      "enable_flash": false,
+      "enable_math": true,
+      "enable_mem_efficient": false,
+      "enable_cudnn": false
+    }
+  }
+}

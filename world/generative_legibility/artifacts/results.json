@@ -1,0 +1,151 @@
+{
+  "benchmark": "generative legibility contact assay v1",
+  "policy": "frozen pristine-Apehex projected-template controller",
+  "measurement_scope": "strict identity-preserving legibility, not open-category catness",
+  "observation_contract": "goal text + first-person ASCII frame only",
+  "success_predicate": "first contacted entity has label=cat in authoritative state",
+  "summary": {
+    "apehex_native": {
+      "family": "apehex",
+      "episodes": 20,
+      "success_rate": 0.85,
+      "mean_steps_success": 25.176470588235293,
+      "canvas_width": 59,
+      "canvas_height": 24,
+      "provenance": {
+        "dataset": "apehex-ascii-art",
+        "source_id": "apehex:animals/232",
+        "path": "/media/ath/video/ascii-datasets/apehex-ascii-art/asciiart/train/animals.parquet",
+        "caption": "",
+        "labels": "Animals,Cats",
+        "content_sha256": "9ab9e5ea6ececd493b037c6471dac30167171622e1bf50579b88c494c39b2a9b",
+        "width": 59,
+        "height": 24
+      }
+    },
+    "apehex_bottleneck_24": {
+      "family": "apehex_degraded",
+      "episodes": 20,
+      "success_rate": 0.0,
+      "mean_steps_success": null,
+      "canvas_width": 24,
+      "canvas_height": 10,
+      "provenance": {
+        "dataset": "apehex-ascii-art",
+        "source_id": "apehex:animals/232",
+        "path": "/media/ath/video/ascii-datasets/apehex-ascii-art/asciiart/train/animals.parquet",
+        "caption": "",
+        "labels": "Animals,Cats",
+        "content_sha256": "9ab9e5ea6ececd493b037c6471dac30167171622e1bf50579b88c494c39b2a9b",
+        "width": 59,
+        "height": 24,
+        "transform": "grid_area_downsample",
+        "bottleneck_cols": 24,
+        "derived_content_sha256": "c23927bbc933468aa1c2ecbee473faa7208f0055b9a5d82708fdadd788db4788"
+      }
+    },
+    "apehex_bottleneck_16": {
+      "family": "apehex_degraded",
+      "episodes": 20,
+      "success_rate": 0.0,
+      "mean_steps_success": null,
+      "canvas_width": 16,
+      "canvas_height": 7,
+      "provenance": {
+        "dataset": "apehex-ascii-art",
+        "source_id": "apehex:animals/232",
+        "path": "/media/ath/video/ascii-datasets/apehex-ascii-art/asciiart/train/animals.parquet",
+        "caption": "",
+        "labels": "Animals,Cats",
+        "content_sha256": "9ab9e5ea6ececd493b037c6471dac30167171622e1bf50579b88c494c39b2a9b",
+        "width": 59,
+        "height": 24,
+        "transform": "grid_area_downsample",
+        "bottleneck_cols": 16,
+        "derived_content_sha256": "cfd0cb53d0dc3bdf7e05ef2b28bffdc378ceb9d89c0bf5a0ee65fd9177650262"
+      }
+    },
+    "apehex_bottleneck_10": {
+      "family": "apehex_degraded",
+      "episodes": 20,
+      "success_rate": 0.0,
+      "mean_steps_success": null,
+      "canvas_width": 10,
+      "canvas_height": 4,
+      "provenance": {
+        "dataset": "apehex-ascii-art",
+        "source_id": "apehex:animals/232",
+        "path": "/media/ath/video/ascii-datasets/apehex-ascii-art/asciiart/train/animals.parquet",
+        "caption": "",
+        "labels": "Animals,Cats",
+        "content_sha256": "9ab9e5ea6ececd493b037c6471dac30167171622e1bf50579b88c494c39b2a9b",
+        "width": 59,
+        "height": 24,
+        "transform": "grid_area_downsample",
+        "bottleneck_cols": 10,
+        "derived_content_sha256": "d0dd58db2846bbf10e99da29befb07fc2fe9063758c04a224137d571d3ebdbbe"
+      }
+    },
+    "apehex_bottleneck_6": {
+      "family": "apehex_degraded",
+      "episodes": 20,
+      "success_rate": 0.0,
+      "mean_steps_success": null,
+      "canvas_width": 6,
+      "canvas_height": 2,
+      "provenance": {
+        "dataset": "apehex-ascii-art",
+        "source_id": "apehex:animals/232",
+        "path": "/media/ath/video/ascii-datasets/apehex-ascii-art/asciiart/train/animals.parquet",
+        "caption": "",
+        "labels": "Animals,Cats",
+        "content_sha256": "9ab9e5ea6ececd493b037c6471dac30167171622e1bf50579b88c494c39b2a9b",
+        "width": 59,
+        "height": 24,
+        "transform": "grid_area_downsample",
+        "bottleneck_cols": 6,
+        "derived_content_sha256": "2c4e09308f08e6718fffe3c804fd38a60e2f5bca41feadbec5a56901077ca839"
+      }
+    },
+    "ckpt_seed_102": {
+      "family": "generated",
+      "episodes": 20,
+      "success_rate": 0.0,
+      "mean_steps_success": null,
+      "canvas_width": 54,
+      "canvas_height": 6,
+      "provenance": {
+        "generator": "conditional_char_gpt",
+        "checkpoint": "/media/ath/video/ascii-tribe-lab/generate/ckpt.pt",
+        "checkpoint_sha256": "4d668a00ae6d903a143ad831a26de601ca23dc2f35f458c82ecd0b69b47d3792",
+        "prompt": "a cat",
+        "seed": 102,
+        "temperature": 0.9,
+        "max_new": 420,
+        "content_sha256": "58762c015cba7c69d68cff14d0d85b92c69389aab94bdff3e65f5eeadcefe4cb",
+        "width": 54,
+        "height": 6
+      }
+    },
+    "ckpt_rft_confusion_seed_102": {
+      "family": "generated",
+      "episodes": 20,
+      "success_rate": 0.0,
+      "mean_steps_success": null,
+      "canvas_width": 29,
+      "canvas_height": 7,
+      "provenance": {
+        "generator": "conditional_char_gpt",
+        "checkpoint": "/media/ath/video/ascii-tribe-lab/generate/ckpt_rft_confusion.pt",
+        "checkpoint_sha256": "8259edd796b516a2a389df51415aa99eed8078570ca2cb4e01166cb3e949d039",
+        "prompt": "a cat",
+        "seed": 102,
+        "temperature": 0.9,
+        "max_new": 420,
+        "content_sha256": "fa5364aef32d081583a88ef3c3e0b10c212c2a0055592c8f7fcdf9d5921995fd",
+        "width": 29,
+        "height": 7
+      }
+    }
+  }
+}

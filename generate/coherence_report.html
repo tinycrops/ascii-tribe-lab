@@ -1,0 +1,134 @@
+<!doctype html><html><head><meta charset=utf-8><title>platonic coherence</title><style>
+ body{background:#0c0d10;color:#cdd2da;font:13px/1.5 ui-monospace,Menlo,monospace;margin:0;padding:28px;max-width:1100px}
+ h1{font-size:18px;margin:0 0 4px} .sub{color:#7d828c;max-width:840px;margin-bottom:16px;line-height:1.55}
+ .verdict{padding:11px 14px;border-radius:8px;margin-bottom:18px;font-weight:600;
+           background:#13301f;border:1px solid #2a6b48;
+           color:#5fd39a}
+ .card{background:#14161b;border:1px solid #23262e;border-radius:9px;padding:12px 14px;margin:0 0 14px}
+ .lab{color:#7fd0ff;font-weight:700;margin-bottom:8px} .ctrl{color:#7d828c;font-weight:400;font-size:11px}
+ .conds{display:flex;gap:10px;flex-wrap:wrap} .cond{flex:1;min-width:230px}
+ .ch{color:#9aa0aa;font-size:11px;margin-bottom:4px} .ch b{color:#e6eaf0}
+ pre{margin:0;background:#000;padding:7px;border-radius:4px;color:#9fe6c0;font-size:9px;line-height:1.05;white-space:pre;overflow:auto;max-height:200px}
+ code{color:#f5c451}
+</style></head><body>
+<h1>platonic coherence — Gemini Embedding 2 scores the pixels</h1>
+<div class=sub>Each candidate ASCII is rendered to an image and embedded with <code>gemini-embedding-2-preview</code>; coherence =
+image-to-image margin to a real drawing of the concept minus a control concept. This is the anti-blobby
+score a search would climb. Validation target: <b>real art &gt; generator &gt; random blob</b>.</div>
+<div class=verdict>✓ real art +0.046 separates above generator -0.033
+ and blob -0.007 — coherence is a usable reward.
+ ⚠ the generator scores BELOW random noise: measurably blobby.</div>
+<div class=card><div class=lab>a cat <span class=ctrl>(control: mean of other concepts)</span></div><div class=conds><div class=cond><div class=ch>real art · <b>+0.047</b></div><pre>    ,-. __ .-,
+  --;`. &#x27;   `.&#x27;
+   / (  ^__^  )
+  ;   `(_`&#x27;_)&#x27; \
+  &#x27;  ` .`--&#x27;_,  ;
+~~`-..._)))(((.&#x27;</pre></div><div class=cond><div class=ch>generator · <b>-0.079</b></div><pre> .     ..
+   ..+
+            ..       ......      ......
+          ...+.++++.+...        ..++..+++... .
+..   ++...+++...++++#++. ..+        ...##.++.
+     .+.....+.+......++++++++#.+.....
+ ..++       ##..++++.####+#.......
+.#+....++ ..................................... ....................#+
+  ........++ .    .....      +... +....
+        .       ...................++++++.    .</pre></div><div class=cond><div class=ch>random blob · <b>-0.051</b></div><pre> -        -%   %    
+ .     %  .   *+ # -
+ - % *-  #  *+ #@+  
+               *   .
+  %    % %   % #    
+# *   -:%#    :     </pre></div></div></div><div class=card><div class=lab>a heart <span class=ctrl>(control: mean of other concepts)</span></div><div class=conds><div class=cond><div class=ch>real art · <b>+0.013</b></div><pre>         ..    .
+    +#   #+     .
+ .  ..                    ..++
+.                 .  +@@##@@/@/.
+..                  .((/@/@@@#/@
+  ..               .+/((((((///#
+    ...            #//(((((((/@@###++.
+      +#++.     .++@//@@////@+.   ..+###+.
+        .#@#+#....  +/  ....           .+@@.
+          .(//+     +/                    +/+
+         #@#.#@##+#@#.                     ./+
+     ..#@#     .+++/#                       +/
+  +++..@+           /@.                      /+
+ @(@   ..            #/#.                   +/.
+ ((#   ..             .#/@+                +/+
+ .@@+.++                 +@@@#+..      .+#@@.
+    .+.                     .+#@@@@@@@@@#+.</pre></div><div class=cond><div class=ch>generator · <b>+0.028</b></div><pre>   ..+......      .+
+          .        .             ..         ..
+   ....
+                 .+  .++...
+                     .
+....++...     ..+++        +.
+             ..    ++##....   .#+...  .  .#
+ ..+.#++++..               .  @@# ..
+  .   ...... .....+...  #      ....     ..
+       .....+++.      ++...    .........
+ +...  .... .............    .........
+       ..........    ++..</pre></div><div class=cond><div class=ch>random blob · <b>+0.022</b></div><pre>  %@    % # .= + :     #  .    # +   -   %   +%
+:   %%  **  *    =    * %% .- +-+=       # #@- 
+  .      - ...-          =@ +    @ @#@ :    . -
+  %*#+  + # # -    @# @=.+     -#%    @- * *+ =
+.#        .*- *:%  #  :-.   :+%+ @.-  % @@=  * 
+   %=     *.        +  -%  @%: :- - % += %  .*.
+   = @ @==  +%    -  = .  -   -  @ :*. =    %  
+ @ @  - **%   :    =+*+@     = -  -    #.@ +  -
++#.@      =    *#  =+ :* - .   +     .@ :-- %  
+     *       * **  @         *    #*-.+   +  + 
+ @ +   ++       -@ @% .-@   .- :      ++  +.#+ 
+ :     ==    :+*   +   .  %  *  % :## =        
+ +   *   :  @  -##.  %# %::        -  .  +- @  
++  % +    . * .     %* @ . %:  - :-   %@   =  :
+  %    .  @   :=*#=  . + *  </pre></div></div></div><div class=card><div class=lab>a tree <span class=ctrl>(control: mean of other concepts)</span></div><div class=conds><div class=cond><div class=ch>real art · <b>+0.090</b></div><pre>CCCGGGGGGGGGGGG00000000000000000000C.L808000000C00000G00000000GGGGGGGGGGGGGGGGGG
+CCGGGGGGGGGGGGG00000000000000000008G;G8Lf80000;:00001;00GG00000GGGGGGGGGGGGGGGGG
+CCGGGGGGGGGGGG000000000000000000808GGC0G:GCLfCiL800L::8L:C00000GGGGGGGGGGGGGGGGG
+CGGGGGGGGGGGGG0000000fL8000008GtC8Gtf1fGLLLCff1f88801GGtiG00000000GGGGGGGGGGGGGG
+CGGGGGGGGGGG000000000fL880000801t0itft1,CCLL1;t1ff;ftLL1G0000000000000000GGGGGGG
+GGGGGGGG00G0000000000C88C08800CGLCtfi1;;Ctft::1t01,i;itLC0000000000000000GGGGGGG
+GGGGGGG000000000000008LiL8f;G0;f0fffi1;i11;;.:ttCC;LL,L@8000000800000000000GGGGG
+GGGGGGG0000008Ct800888C;fLi1tCf1CfLt;i;ii;,,..:;::::if@1f880CL01L8G000000000GGGG
+GGGGGG00000008L L8CLCtC08iLCiit;:f1;;:1fift,,it1ti::</pre></div><div class=cond><div class=ch>generator · <b>-0.034</b></div><pre>  .++++
+.@#++++.
+   .+#.
+ #++       ##++#
+.+.##++.          ..+
+                + .
+        .+..+
++.+   ++++.+.+....
+    .+... ............
+.+......  .  .++++++++...
+ ++#...+.........
+  ...............</pre></div><div class=cond><div class=ch>random blob · <b>+0.018</b></div><pre>. :  %   #     =-   -   =.              #++         @.              . *= @=  + @
+#- %. :*  *  :     =  . :         -  % +.  =  :  =* #    =@     -+=  .     +.   
+   :#.# . = @ .  :@      +    =  . # @ *    %*  @:%  - .#:- *- =*=  - :+ =% .  =
+ @ -  .  :       -       -  %=:      +% .     % + .- :   .  %%       % .:   %   
+%. = .   +@ #@   *  ++ -@   *:= * @@%+         +* =  - #   -%.   + +#  :       :
+       % %@   -%- *  % @%  .    :   :=   +    **      #  @ @:    %: -  .   %*   
+    = #. @ +   :  *= =   =       %        .  % *   +    .  .=*    @ @  %-  @:  -
+ +-@: #  #  :      * :% +%*       -:#:  .  =*:#        @  . . - *+-# :   ##    -
+  -*   . #  := #     # %: @  + = - :      =         </pre></div></div></div><div class=card><div class=lab>a fish <span class=ctrl>(control: mean of other concepts)</span></div><div class=conds><div class=cond><div class=ch>real art · <b>+0.035</b></div><pre>.            ,
+           .:/
+.      ,,///;,   ,;/
+  .   o:::::::;;///
+     &gt;::::::::;;\\\
+       &#x27;&#x27;\\\\\&#x27;&quot; &#x27;;\
+          &#x27;;\</pre></div><div class=cond><div class=ch>generator · <b>-0.049</b></div><pre>       .
+         @+++++++....
+             .+@/++#+.
+  @+++#/#/@/#++...
++###@//@++..
+   ..++++
+.+     .#.#((/#+
+ /#++......
+   ...++..... //.+#+.
+ ....+#.....+..
+ .++#....+++...
+.+++       ..    .+++#+++++++++
+             ..++++++++++++++
+                 +         .....</pre></div><div class=cond><div class=ch>random blob · <b>-0.017</b></div><pre>.  :  *#%    +  @    
+  % :    = #       +%
+ :* ++ #    . %     @
+  *%=   =  :*      = 
+  *   @ -# -         
++==+  *= .   .%@.:* +
+    * + %  #. =  @#= </pre></div></div></div>
+</body></html>

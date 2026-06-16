@@ -1,0 +1,8 @@
+{
+  "sequences": 128,
+  "steps_per_sequence": 20,
+  "end_to_end_cell_accuracy": 0.9470026016235351,
+  "end_to_end_nonspace_accuracy": 0.7449750705347721,
+  "end_to_end_occupancy_iou": 0.7740473332066239,
+  "recurrent_state_mse": 0.0008311888548899157
+}

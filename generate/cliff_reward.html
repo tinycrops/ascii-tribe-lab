@@ -1,0 +1,77 @@
+<!doctype html><html><head><meta charset=utf-8><title>cliff-targeted coherence reward</title><style>
+ body{background:#0c0d10;color:#cdd2da;font:13px/1.55 ui-monospace,Menlo,monospace;margin:0;padding:28px;max-width:1100px}
+ h1{font-size:18px;margin:0 0 4px} .sub{color:#7d828c;max-width:880px;margin-bottom:14px;line-height:1.6}
+ .verdict{padding:11px 14px;border-radius:8px;margin-bottom:18px;font-weight:600;
+   background:#13301f;border:1px solid #2a6b48;color:#5fd39a}
+ .card{background:#14161b;border:1px solid #23262e;border-radius:9px;padding:12px 14px;margin:0 0 13px}
+ .lab{color:#7fd0ff;font-weight:700} .s{color:#9aa0aa;font-weight:400;font-size:12px} .s b{color:#e6eaf0}
+ .meta{color:#7d828c;font-size:11px;margin:5px 0 7px}
+ .two{display:flex;gap:12px} .two>div{flex:1} .cap{color:#7d828c;font-size:10px;margin-bottom:3px}
+ pre{margin:0;background:#000;padding:7px;border-radius:4px;color:#9fe6c0;font-size:9px;line-height:1.05;white-space:pre;overflow:auto;max-height:240px}
+ code{color:#f5c451}
+</style></head><body>
+<h1>cliff-targeted coherence reward — selection over the generator</h1>
+<div class=sub>The reward scores each candidate AT the resolution cliff (cols [100, 150]): render its art to an
+image, re-rasterise at the fragile column counts, embed with <code>gemini-embedding-2-preview</code>, and take the image-to-image
+margin to a cliff-rendered real-art prototype (same pipeline both sides — no style pedestal). Cascade:
+MiniLM preselect → Gemini cliff-score the 3 finalists → keep the best. Right side shows the winner
+viewed at the cliff — what survives the dropoff.</div>
+<div class=verdict>✓ cliff-coherence selection lifts +0.038 over a random pool pick
+ (3/4 labels improved) · winners still trail real art by +0.034 (the gap RFT must close).</div>
+<div class=card><div class=lab>a cat <span class=s>cliff-coherence <b>+0.016</b> @ t=1.0</span></div><div class=meta>lift vs random +0.000 · vs pool-mean +0.035 · real art +0.018 · 3 finalists × 2 cliff cols</div><div class=two><div><div class=cap>generated</div><pre>    .....
+   ###..
+++#..
+ .     .)/+
+      .  #+.+. +(@
+  ....++.  @+    .+
+.++.. +@).++    .
+@@@#.@#/
+  +.++++().++/@@@#@/+
+  ++  //@/// .#
+    .....+</pre></div><div><div class=cap>viewed at cliff (cols 150)</div><pre>                          :o    o:   .O.    :o    o:                                                                        
+                          ..    ..    .     ..    .                                                                         
+                                                                                                                            
+                    ....  ....  : :                                                                                         
+                   :OoOo.:OoO:.oOoO:                                                                                        
+                  .oOoO.:OOOo.:OoOo.  .                                    </pre></div></div></div><div class=card><div class=lab>a heart <span class=s>cliff-coherence <b>+0.008</b> @ t=1.0</span></div><div class=meta>lift vs random +0.005 · vs pool-mean +0.013 · real art +0.004 · 3 finalists × 2 cliff cols</div><div class=two><div><div class=cap>generated</div><pre>         ..+.+.   .
+ ..#####@#@##@@@@#+#++.
+             /+####++
+ +#@@+#+###+###+++++.
+             /@
+           ++.+
+     +     @#
+     /(+#
+           #/     #@#..
+     @..            +##
+         ...+   +@@
++.        ..  .@+     .</pre></div><div><div class=cap>viewed at cliff (cols 150)</div><pre>                                                            .oo.       .:o.                                                  
+                                                   :    :. .:Oo:.  ..  :oO:.  :                    ..                        
+                                                  .o    o.   ..    ::   .:   .o                    .:                        
+                                                                                                                             
+                    .   . .  . .  . .   . .  ...   .   ...   . .   . .  ...  ...  ...   ...   . .        . .                 
+                 .OoO:.ooOo.oOoO.:OoO. :OoO:o::o:.ooOo:o::o.:OoO. :OoO</pre></div></div></div><div class=card><div class=lab>a tree <span class=s>cliff-coherence <b>-0.023</b> @ t=0.8</span></div><div class=meta>lift vs random +0.091 · vs pool-mean +0.052 · real art +0.099 · 3 finalists × 2 cliff cols</div><div class=two><div><div class=cap>generated</div><pre>                .###
+                       ./#@@
+            .@
+          ...+#         .
+++..........++.+++++++++..........##.
+...+++++++++++++++++++++++++++++.+++++##+++++++++++++++++++...
+++...++++++.+++#+++++++++++++++........+++++++++++++++++++++++++++++++++++++++++++..
+                     .++. .#.+...
+                                       ..+.</pre></div><div><div class=cap>viewed at cliff (cols 150)</div><pre>                          .::::                                                                                                  
+                                      ......                                                                                     
+                                     ..:.::.                                                                                     
+                    .:                                                                                                           
+                    ...                                                                                                          
+                     .:                           </pre></div></div></div><div class=card><div class=lab>a fish <span class=s>cliff-coherence <b>+0.013</b> @ t=1.0</span></div><div class=meta>lift vs random +0.058 · vs pool-mean +0.029 · real art +0.026 · 3 finalists × 2 cliff cols</div><div class=two><div><div class=cap>generated</div><pre>       ..
+                     .
+                     .   @
+       ++///+#+.
+..@+##+.....
++#@@@#++.......+.   .#+#..
+..#.+@@++++##+#++.+++</pre></div><div><div class=cap>viewed at cliff (cols 150)</div><pre>                                         .                                                                                    
+                                    ::   o.                                                                                   
+                                                                                                                              
+                                                                                                                              
+                                                                                                                              
+                                                                 </pre></div></div></div>
+</body></html>

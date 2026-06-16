@@ -1,0 +1,299 @@
+<!doctype html><html><head><meta charset=utf-8>
+<title>labeled ascii corpus</title><style>
+ body{background:#0c0d10;color:#cdd2da;font:13px/1.5 ui-monospace,Menlo,monospace;margin:0;padding:30px;max-width:1180px}
+ h1{font-size:19px;margin:0 0 4px} h2{font-size:14px;color:#8a90a0;margin:30px 0 10px;border-bottom:1px solid #23262e;padding-bottom:6px}
+ h3{font-size:13px;margin:18px 0 6px;color:#cdd2da} .muted{color:#7d828c;font-weight:400}
+ .sub0{color:#7d828c;margin-bottom:16px;max-width:760px;line-height:1.5}
+ .kpi{display:flex;gap:18px;flex-wrap:wrap;margin:14px 0}
+ .kpi div{background:#14161b;border:1px solid #23262e;border-radius:8px;padding:12px 16px}
+ .kpi b{font-size:20px;color:#e6eaf0;display:block} .kpi span{color:#7d828c;font-size:11px}
+ .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:12px}
+ .card{background:#14161b;border:1px solid #23262e;border-radius:8px;padding:10px 12px;overflow:hidden}
+ .top{display:flex;gap:8px;align-items:baseline;margin-bottom:6px}
+ .tag{font-size:10px;background:#222631;color:#7fd0ff;padding:1px 6px;border-radius:8px;flex:none}
+ .card b{font-size:12px;color:#e6eaf0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+ pre{margin:0;background:#000;padding:6px 8px;border-radius:4px;color:#9fe6c0;font-size:10.5px;line-height:1.05;
+      white-space:pre;overflow:auto;max-height:230px}
+ .sub{color:#7d828c;font-size:11px;margin-top:5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+ .seqrow{display:flex;gap:8px;overflow-x:auto;padding-bottom:8px}
+ .fcell{flex:none;background:#14161b;border:1px solid #23262e;border-radius:6px;padding:6px}
+ .fcell pre{max-height:170px} .flabel{color:#9aa0aa;font-size:10px;margin-top:4px;max-width:150px}
+</style></head><body>
+<h1>labeled ASCII-art corpus</h1>
+<div class=sub0>One unified, streamable dataset of (label → ASCII art) pairs, built from three sources so a
+model can be trained to generate — and eventually animate — ASCII art. "A lot more than just amoeba":
+<b>150,422</b> labeled depictions + 295 animation-relevant sequences. Schema in
+<code>corpus/ascii_corpus.jsonl</code>; build with <code>corpus/build_corpus.py</code>.</div>
+<div class=kpi><div><b>5,287</b><span>apehex · 381 labels</span></div><div><b>138,941</b><span>mrzjy · 109,308 labels</span></div><div><b>6,194</b><span>jdpressman · 548 labels</span></div><div><b>150,422</b><span>total depictions</span></div></div>
+
+<h2>depictions — sampled across sources</h2>
+<div class=grid><div class=card><div class=top><span class=tag>mrzjy</span><b>Two wine glasses with green and pink designs.</b></div><pre>                 ++++++##+++++.
+                 @@@#####+###@+
+                 @@@@#+#+.+#@@#
+      +++#+.     @/@@####+#@@/#
+    .++#@@@@@+   @//@@@@@#@@@/+
+   +###+++#@//@+ +/@@@@@@@@@@@
+ .++###+++##@@@@# +/@@@//@//@.
+++##@#+##@@@@@@@/# .@//////#
+ +@/@@@@@@@@@@////.  +///@.
+   +#@///@@@@@///(#   +/#
+      +#@@@/@/////@#.  /+
+            ...   .###+@.
+                     .+@#.
+                       @.+#+.    +/.
+                       @   .@/@#@/#
+                      ./.    #((/+
+                     ./(@.  .@/#
+                 .#@@////@@###.</pre><div class=sub>Draw Two wine glasses with green and pink designs. in ASCII art in medium size</div></div><div class=card><div class=top><span class=tag>mrzjy</span><b>a close up of a socket on a white background</b></div><pre>                 .
+               #(((/#
+             ..@/((()(@.
+          .....+(##(((((#
+        ........#@/(/@/((#.
+     ............#@@/@/(/((#
+  ..............+++#/(//(/((#
+ #+++...........++++@//#@@/((+
++#+##+...............+##@//((@
+.####+++................#/@/(#
+ .##+#+++.................+.
+  +#++++...............
+   .++++..+.........
+     .++........
+        ...</pre><div class=sub>Draw a close up of a socket on a white background in ASCII art. Width: 30</div></div><div class=card><div class=top><span class=tag>apehex</span><b>Marsupials</b></div><pre> .-&quot;&quot;-._,-&quot;&quot;&quot;-,_.-&quot;&quot;-.
+/  .- , (.)_(.) ,  -. \
+| (_ /   -\_/-   \ _) |
+ &#x27;._.\  &#x27;.___.   /._.&#x27;
+      `&#x27;-.....-&#x27;`
+ jgs  ((()   ()))</pre><div class=sub>Oska, the koala bear by Joan G. Stark</div></div><div class=card><div class=top><span class=tag>mrzjy</span><b>An ornately decorated wall decoration with white paint.</b></div><pre>  +#+.+
+  +####.
+    +++. .
+  +#++####
+  ###@@#.
+  +@++#.  ..      +
+  .@#.  +#/@+  .#@###@@##.
+   #@#+@#+##+.+##@#+++##@@
+.#+##@@@@++##+.++...+++++#+
+.#@@@#++#########@++++++++.
+  . +//@@//#+....+##++.++++#+
+  ####@@@@@######+#+##++#+
+  @@@//#++#@//(/#+##+++#.
+ ./@@@@@#++#@//@#@/(////@+
+  @##@@/(//@@/@@@///######
+  +@++@//(//@///@##@@@##+     ..+.
+   #/@#@/@//@@////////+.  .++.++
+    .##@@@@#@/+ .@@/((/@#######++#@@##+
+             .  #@#@@.#/((((((/@@//@//#.
+                .##+     .++++.      /@</pre><div class=sub>Draw An ornately decorated wall decoration with white paint. in ASCII art. Height: 20</div></div><div class=card><div class=top><span class=tag>apehex</span><b>Crowns</b></div><pre>      &lt;&gt;              
+    .::::.             
+@\\/W\/\/W\//@         
+ \\/^\/\/^\//     
+  \_O_&lt;&gt;_O_/</pre><div class=sub>Clothing and accessories</div></div><div class=card><div class=top><span class=tag>mrzjy</span><b>An elderly man in a wheelchair being pushed by another perso</b></div><pre>                         +++.
+                        @/(()@
+                        .+++##
+                         .++.
+                          ...
+           .++++.         ..
+           .+.++.       . ....
+            ...++....++.......
+            .@+@#+#.++...
+            +///# ...   .#+.++
+         +#+#(///###.    ()((.
+       ....+#/+. +/@.    /().
+     #///((/(///////#+../)()@
+    @((((/#@@@@/###@... @(())/
+ ..@(/((@  +. .. .  + + #/(+()(
+@//((//#. .#+ ++ . ...+ #()  ((#.
+ .++.//@@/(+.+.++.. .++#/(/.#/@#.
+     .+..#+   ...++++.+#+++ ++</pre><div class=sub>Draw An elderly man in a wheelchair being pushed by another person. in ASCII art. Width: 3</div></div><div class=card><div class=top><span class=tag>apehex</span><b>Swords</b></div><pre>          ./~
+(=@@@@@@@=[}=================--
+          `\_</pre><div class=sub>Weapons</div></div><div class=card><div class=top><span class=tag>mrzjy</span><b>A woman&#x27;s feet wearing grey socks with white flowers.</b></div><pre>      +#+++++##@#
+      .#+++++##@#
+       .#+++++#@#
+        ++++++###.
+        .++++++++.
+         .###+..++
+         .####@+++
+         .+#@#+.+#   .....
+         .+#@#.++#+ ......
+         .++#+.+++#. .....
+         .+++##+###+......
+         .+++#@#+++#+.....
+       .++++..#@++++......
+      .++++###++++........
+    .++++++####.+.......
+...+++++++####+....
+ +++++++++++..
+   ..</pre><div class=sub>Draw A woman&#x27;s feet wearing grey socks with white flowers. in ASCII art. Width: 26</div></div><div class=card><div class=top><span class=tag>mrzjy</span><b>An iron bed frame with decorative designs and curved posts.</b></div><pre>            ....+...
+   @........  .. +.  .....    @.
+   @#...      .. .       ....+@
+   @+ .        ..          . ./
+   #   .  .  .  . .....  .    @
+   #   .  . .+  .  .  .  .    @
+@..@+++++.+.+++++..+. .  .  + @
+@#.@+.     .+ ++. ....++.+.#@ @
+@+ @         ..            /# @
+@  #+  .............    .  @# @
+@  #+  .  .  .  .  .  ..   +# @
+/++(+  .  .  .  .  .       #+ @
+/+.@+.........  +  .  .    #@+/
+#  .               ........#@+/
+                           @+ #
+                           ..</pre><div class=sub>Draw An iron bed frame with decorative designs and curved posts. in ASCII art in small siz</div></div><div class=card><div class=top><span class=tag>apehex</span><b>Simpsons</b></div><pre>      /\  /\
+  ___/  \/  \___
+ |             /
+ |            /_
+ /     \_| \_| /
+/     \/  \/  \/
+\     (o   )o  )
+ \ /c  \__/ --.
+ | \_  ,     -&#x27;
+ |_ | &#x27;\_______)
+   ||      _)
+    |     |
+    ooooooo
+   /       \</pre><div class=sub>Art by Matthew Kurth</div></div><div class=card><div class=top><span class=tag>apehex</span><b>X files</b></div><pre>             @@@@@@   @@@@@@           
+               @@       @@          
+                      @@                 
+                   @@@             
+T  H  E  (X)  F  I  L  E  S       
+                   @@@         
+                 @@   @@     
+                @@      @@        
+              @@@@@@  @@@@@@</pre><div class=sub>Television</div></div><div class=card><div class=top><span class=tag>apehex</span><b>Cactus</b></div><pre>    o 
+.oo.Oo.
+   O. 
+    Ooo&#x27;
+ ___O___
+ \     /
+  \___/   mc</pre><div class=sub>Plants</div></div><div class=card><div class=top><span class=tag>apehex</span><b>Nba logos</b></div><pre>         ,--&quot;&quot;&quot;|&quot;&quot;&quot;--.        
+       .&#x27;      |      `,      
+   __/_ `.     |     ,&#x27; `\    
+  |    |  `.   |   ,&#x27;     |   
+  `,   |    `--|--&#x27;        |  
+.-&#x27;`-, `.______|___________|  
+ ;&#x27;`;.   `-.   |           |  
+    |\      `-.|-._       |   
+     \;-._     `.  &quot;.   ,/    
+       \.-&quot;-.___/    &quot;-/      
+         `--.__|__.--&#x27;</pre><div class=sub>Golden State Warriors by Brian Odom</div></div><div class=card><div class=top><span class=tag>mrzjy</span><b>An engagement ring with diamonds on the shoulders.</b></div><pre>          ..+.......
+         .+##++++##+.
+        .+++..++..+++.
+       ....+++++.++....
+     ...  .+++..++++  ...
+    ..++++.        .++++..
+  ...++.              .++...
+ ...+.                  .+...
+ ...                      ...
+....                      ....
+...                        ...
+...                        ...
+ ...                      ...
+ ...                      ...
+  ....                  ....
+    ...                ...
+      .....        .....
+        ..+++++++++++.
+           .......</pre><div class=sub>Draw An engagement ring with diamonds on the shoulders. in ASCII art. Height: 19</div></div><div class=card><div class=top><span class=tag>apehex</span><b>Other</b></div><pre>      _
+     | \
+     |  |
+     |  |
+     |  |
+    |~~~~|
+    |SSSS|
+    |    |  _______
+    |    | /     / \
+jgs |SSSS| \_____\_/
+    &#x27;----&#x27;</pre><div class=sub>Lipstick by Joan Stark</div></div><div class=card><div class=top><span class=tag>mrzjy</span><b>An antique vase with white glazee on it.</b></div><pre>              .
+    .++..+..@#+
+      .. ..#+
+      ..  .+
+      ..  .+
+      ..  .+.
+     ..  ..++.
+     ... ...+..
+  . .  .  ...+.+.
+ . ..     .. ++.#
+.. .      ....+.++
+.. .      .+..#.#+
+ .+.+.....#+.##++
+   +.+...+#.###
+          . ...
+..+.......+.+++#+..</pre><div class=sub>Draw An antique vase with white glazee on it. in ASCII art in small size</div></div></div>
+
+<h2>animation sequences — labeled states & shape-spaces of one subject</h2>
+<div class=sub0>The seed: apehex's amoeba state-sheet — one subject, 25 deliberately labeled states (a true frame
+sequence). Beyond it, every apehex subject with ≥4 depictions is a sampled shape-space the model can learn to
+move through. These are the bridge from static labels to animation.</div>
+<h3>amoeba <span class=muted>· state-sheet · 25 labeled states</span></h3>
+<div class=seqrow><div class=fcell><pre>_____.______ </pre><div class=flabel>amoeba</div></div><div class=fcell><pre>_____!______ </pre><div class=flabel>with cooker hat</div></div><div class=fcell><pre>_____.|_____ </pre><div class=flabel>trying to climb the fence</div></div><div class=fcell><pre>___.......__ </pre><div class=flabel>queue of</div></div><div class=fcell><pre>_____*______ </pre><div class=flabel>with flower costume</div></div><div class=fcell><pre>_____.z_____ </pre><div class=flabel>sleeping</div></div><div class=fcell><pre>____________ </pre><div class=flabel>invisible</div></div><div class=fcell><pre>_____o______ </pre><div class=flabel>bodybuilding</div></div><div class=fcell><pre>_____O______ </pre><div class=flabel>bodybuilding  on steroids</div></div><div class=fcell><pre>_____o.o____ </pre><div class=flabel>with glasses</div></div><div class=fcell><pre>_____.-.____ </pre><div class=flabel>two  carrying a log</div></div><div class=fcell><pre>_____.&gt;_____ </pre><div class=flabel>with a boomerang</div></div><div class=fcell><pre>_____.-_____ </pre><div class=flabel>with a rifle</div></div><div class=fcell><pre>_____.______ </pre><div class=flabel>covered with ashes</div></div><div class=fcell><pre>_____&#x27;______ </pre><div class=flabel>super</div></div><div class=fcell><pre>_____:______ </pre><div class=flabel>having sex</div></div><div class=fcell><pre>_____:~_____ </pre><div class=flabel>having kinky sex (it&#x27;s a whip)</div></div><div class=fcell><pre>____(.)_____ </pre><div class=flabel>trapped</div></div><div class=fcell><pre>3===D__.____ </pre><div class=flabel>on the wrong place</div></div><div class=fcell><pre>_____$._____ </pre><div class=flabel>rich</div></div><div class=fcell><pre>_____.._____ </pre><div class=flabel>having a conversation</div></div><div class=fcell><pre>_____?______ </pre><div class=flabel>carrying a hook or an umbrella</div></div><div class=fcell><pre>_____.}_____ </pre><div class=flabel>with a bow and arrow</div></div><div class=fcell><pre>      .
+_____o=o____ </pre><div class=flabel>skateboarding</div></div><div class=fcell><pre> ::::::::::
+ ::::::::::
+_::::::::::_ </pre><div class=flabel>in a parade</div></div></div>
+<h3>Swords <span class=muted>· 16 depictions</span></h3><div class=seqrow><div class=fcell><pre>-|----</pre></div><div class=fcell><pre>====K-------</pre></div><div class=fcell><pre>====)-------------</pre></div><div class=fcell><pre>[O\\\\\[========================-</pre></div><div class=fcell><pre>[==|::::::::::::::::::::::::::::/</pre></div><div class=fcell><pre>
+          \*</pre></div></div><h3>Insects <span class=muted>· 16 depictions</span></h3><div class=seqrow><div class=fcell><pre>  jgs</pre></div><div class=fcell><pre>_ .
+ \|</pre></div><div class=fcell><pre>(\o/)
+(/|\)</pre></div><div class=fcell><pre>    ,
+ooo&lt;
+|||</pre></div><div class=fcell><pre>\(&quot;)/
+-( )-
+/(_)\</pre></div><div class=fcell><pre>      __
+:@.o.(__)
+ /  |  \   [J]</pre></div></div><h3>Cats <span class=muted>· 16 depictions</span></h3><div class=seqrow><div class=fcell><pre>|\---/|
+| o_o |
+ \_^_/</pre></div><div class=fcell><pre> /\_/\
+( o.o )
+ &gt; ^ &lt;</pre></div><div class=fcell><pre>    |\__/,|   (`\
+  _.|o o  |_   ) )
+-(((---(((--------</pre></div><div class=fcell><pre> /\_/\
+( o o )
+==_Y_==
+  `-&#x27;</pre></div><div class=fcell><pre>  ^~^  ,
+ (&#x27;Y&#x27;) )
+ /   \/ 
+(\|||/) hjw</pre></div><div class=fcell><pre>      \    /\
+       )  ( &#x27;)
+      (  /  )
+jgs    \(__)|</pre></div></div><h3>Rodents <span class=muted>· 16 depictions</span></h3><div class=seqrow><div class=fcell><pre>()-()   
+ \&quot;/  jgs
+  `</pre></div><div class=fcell><pre>  __QQ
+ (_)_&quot;&gt;
+_)      jgs</pre></div><div class=fcell><pre>()(),~~,.
+ .. ___; )
+=`=     (_.  jb</pre></div><div class=fcell><pre>           ____()()
+          /      @@
+jgs `~~~~~\_;m__m._&gt;o</pre></div><div class=fcell><pre>            _
+           (c).-.
+jgs     .-&quot; , _( )____)</pre></div><div class=fcell><pre>       ____()()
+      /      @@
+`~~~~~\_;m__m._&gt;o    jgs</pre></div></div><h3>One line <span class=muted>· 16 depictions</span></h3><div class=seqrow><div class=fcell><pre>T</pre></div><div class=fcell><pre>Y</pre></div><div class=fcell><pre>*</pre></div><div class=fcell><pre>~</pre></div><div class=fcell><pre>&lt;3</pre></div><div class=fcell><pre>[-)</pre></div></div><h3>Escher <span class=muted>· 16 depictions</span></h3><div class=seqrow><div class=fcell><pre>   __ 
+  /\ \   Moebius Strip
+ / /\ \
+/ /__\ \
+\/____\/    mn</pre></div><div class=fcell><pre>    _____________________
+   /  __________________()
+  /  /|_________________ 
+ /  /_/________________()
+/______________________
+|_____________________()   mn</pre></div><div class=fcell><pre> ____________________
+/___________________()
+| ___________________
+| | |_______________()
+| |/_________________
+|___________________()     mn</pre></div><div class=fcell><pre> __________________         __________________
+()_________________\       /_________________()
+ ________________  |       |  ________________
+()____________| |  |       |  | |____________()
+ ______________\|  |       |  |/______________
+()_________________|       |_________________() Unknown artist</pre></div><div class=fcell><pre>   _____
+  /|   /|
+ /_|__/ |
+|  |  | |
+|  |__|_|
+| /   | /
+|/____|/</pre></div><div class=fcell><pre> _________
+|  _____  |\
+| |\ ___| | \
+| | |   | | |
+| | |___| | |
+\ | |____\| |
+ \|_________|  Andy Johnson</pre></div></div>
+</body></html>

@@ -1,0 +1,202 @@
+[
+  {
+    "figure": "_____.______ ",
+    "slot": "_____.______",
+    "caption": "amoeba",
+    "modifier": "amoeba",
+    "resolution": 1,
+    "rows": 1
+  },
+  {
+    "figure": "_____!______ ",
+    "slot": "_____!______",
+    "caption": "amoeba with cooker hat",
+    "modifier": "with cooker hat",
+    "resolution": 1,
+    "rows": 1
+  },
+  {
+    "figure": "_____.|_____ ",
+    "slot": "_____.|_____",
+    "caption": "amoeba trying to climb the fence",
+    "modifier": "trying to climb the fence",
+    "resolution": 2,
+    "rows": 1
+  },
+  {
+    "figure": "___.......__ ",
+    "slot": "___.......__",
+    "caption": "queue of amebas",
+    "modifier": "queue of",
+    "resolution": 7,
+    "rows": 1
+  },
+  {
+    "figure": "_____*______ ",
+    "slot": "_____*______",
+    "caption": "amoeba with flower costume",
+    "modifier": "with flower costume",
+    "resolution": 1,
+    "rows": 1
+  },
+  {
+    "figure": "_____.z_____ ",
+    "slot": "_____.z_____",
+    "caption": "sleeping ameoba",
+    "modifier": "sleeping",
+    "resolution": 2,
+    "rows": 1
+  },
+  {
+    "figure": "____________ ",
+    "slot": "____________",
+    "caption": "invisible amoeba",
+    "modifier": "invisible",
+    "resolution": 0,
+    "rows": 1
+  },
+  {
+    "figure": "_____o______ ",
+    "slot": "_____o______",
+    "caption": "bodybuilding ameoba",
+    "modifier": "bodybuilding",
+    "resolution": 1,
+    "rows": 1
+  },
+  {
+    "figure": "_____O______ ",
+    "slot": "_____O______",
+    "caption": "bodybuilding ameoba on steroids",
+    "modifier": "bodybuilding  on steroids",
+    "resolution": 1,
+    "rows": 1
+  },
+  {
+    "figure": "_____o.o____ ",
+    "slot": "_____o.o____",
+    "caption": "ameoba with glasses",
+    "modifier": "with glasses",
+    "resolution": 3,
+    "rows": 1
+  },
+  {
+    "figure": "_____.-.____ ",
+    "slot": "_____.-.____",
+    "caption": "two ameobas carrying a log",
+    "modifier": "two  carrying a log",
+    "resolution": 3,
+    "rows": 1
+  },
+  {
+    "figure": "_____.>_____ ",
+    "slot": "_____.>_____",
+    "caption": "ameoba with a boomerang",
+    "modifier": "with a boomerang",
+    "resolution": 2,
+    "rows": 1
+  },
+  {
+    "figure": "_____.-_____ ",
+    "slot": "_____.-_____",
+    "caption": "ameoba with a rifle",
+    "modifier": "with a rifle",
+    "resolution": 2,
+    "rows": 1
+  },
+  {
+    "figure": "_____.______ ",
+    "slot": "_____.______",
+    "caption": "amoeba covered with ashes",
+    "modifier": "covered with ashes",
+    "resolution": 1,
+    "rows": 1
+  },
+  {
+    "figure": "_____'______ ",
+    "slot": "_____'______",
+    "caption": "super amoeba",
+    "modifier": "super",
+    "resolution": 1,
+    "rows": 1
+  },
+  {
+    "figure": "_____:______ ",
+    "slot": "_____:______",
+    "caption": "amoebas having sex",
+    "modifier": "having sex",
+    "resolution": 1,
+    "rows": 1
+  },
+  {
+    "figure": "_____:~_____ ",
+    "slot": "_____:~_____",
+    "caption": "amoebas having kinky sex (it's a whip)",
+    "modifier": "having kinky sex (it's a whip)",
+    "resolution": 2,
+    "rows": 1
+  },
+  {
+    "figure": "____(.)_____ ",
+    "slot": "____(.)_____",
+    "caption": "trapped amoeba",
+    "modifier": "trapped",
+    "resolution": 3,
+    "rows": 1
+  },
+  {
+    "figure": "3===D__.____ ",
+    "slot": "3===D__.____",
+    "caption": "amoeba on the wrong place",
+    "modifier": "on the wrong place",
+    "resolution": 6,
+    "rows": 1
+  },
+  {
+    "figure": "_____$._____ ",
+    "slot": "_____$._____",
+    "caption": "rich amoeba",
+    "modifier": "rich",
+    "resolution": 2,
+    "rows": 1
+  },
+  {
+    "figure": "_____.._____ ",
+    "slot": "_____.._____",
+    "caption": "Ameobas having a conversation",
+    "modifier": "having a conversation",
+    "resolution": 2,
+    "rows": 1
+  },
+  {
+    "figure": "_____?______ ",
+    "slot": "_____?______",
+    "caption": "amoeba carrying a hook or an umbrella",
+    "modifier": "carrying a hook or an umbrella",
+    "resolution": 1,
+    "rows": 1
+  },
+  {
+    "figure": "_____.}_____ ",
+    "slot": "_____.}_____",
+    "caption": "ameoba with a bow and arrow",
+    "modifier": "with a bow and arrow",
+    "resolution": 2,
+    "rows": 1
+  },
+  {
+    "figure": "      .\r\n_____o=o____ ",
+    "slot": "_____o=o____",
+    "caption": "ameoba skateboarding",
+    "modifier": "skateboarding",
+    "resolution": 5,
+    "rows": 2
+  },
+  {
+    "figure": " ::::::::::\r\n ::::::::::\r\n_::::::::::_ ",
+    "slot": "_::::::::::_",
+    "caption": "ameobas in a parade",
+    "modifier": "in a parade",
+    "resolution": 32,
+    "rows": 3
+  }
+]

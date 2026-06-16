@@ -1,0 +1,23 @@
+{
+  "matched_conditions": {
+    "same_initialization_seed": true,
+    "same_training_minibatch_starts": true,
+    "same_validation_minibatch_starts": true,
+    "same_architecture_except_residual_geometry": true
+  },
+  "results": [
+    {
+      "variant": "ngpt",
+      "final_val_loss": 1.0735851585865022,
+      "parameters": 3180253,
+      "seconds": 238.1000747680664
+    },
+    {
+      "variant": "smith",
+      "final_val_loss": 1.078845165669918,
+      "parameters": 3180253,
+      "seconds": 373.308620929718
+    }
+  ],
+  "smith_minus_ngpt_val_loss": 0.005260007083415896
+}

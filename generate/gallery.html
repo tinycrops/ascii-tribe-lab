@@ -1,0 +1,342 @@
+<!doctype html><html><head><meta charset=utf-8><title>ascii generation loop</title><style>
+ body{background:#0c0d10;color:#cdd2da;font:13px/1.4 ui-monospace,Menlo,monospace;margin:0;padding:28px;max-width:1180px}
+ h1{font-size:18px;margin:0 0 4px} .sub0{color:#7d828c;margin-bottom:14px;max-width:820px;line-height:1.5}
+ .kpi{display:flex;gap:16px;margin:12px 0 18px} .kpi div{background:#14161b;border:1px solid #23262e;border-radius:8px;padding:11px 15px}
+ .kpi b{font-size:19px;color:#e6eaf0;display:block} .kpi span{color:#7d828c;font-size:11px}
+ table{border-collapse:collapse;width:100%} td,th{border:1px solid #1b1d22;padding:8px;vertical-align:top}
+ thead th{color:#7d828c;font-weight:600} tbody th{color:#9fe6c0;text-align:left;white-space:nowrap;font-weight:600}
+ pre{margin:4px 0 0;background:#000;padding:6px;border-radius:4px;color:#9fe6c0;font-size:10px;line-height:1.05;
+      white-space:pre;overflow:auto;max-height:200px}
+ .s{color:#7fd0ff;font-weight:700;font-size:12px} .sub{color:#7d828c;font-size:10px;margin-top:3px}
+</style></head><body>
+<h1>ASCII generation loop — label → art, scored by the index</h1>
+<div class=sub0>A tiny char-GPT trained on the corpus generates ASCII from a label; the embedding index
+(critic.py) scores whether each generation reads as that label. <b>best-of-8</b> = the index selecting the
+most label-aligned of 8 samples. <b>retrieval</b> = the nearest real corpus art (the bar). Scores are
+cosine(art, label) in the shared embedding space.</div>
+<div class=kpi>
+ <div><b>0.591</b><span>model (1 sample)</span></div>
+ <div><b>0.694</b><span>model best-of-8 (critic-selected)</span></div>
+ <div><b>0.742</b><span>retrieval (real art)</span></div>
+</div>
+<table><thead><tr><th>label</th><th>model</th><th>best-of-8</th><th>retrieval (real)</th></tr></thead>
+<tbody><tr><th>a cat</th><td><div class=s>0.507</div><pre>         +.         ##            #######                        .##//@#
+             ++               +++      +#. /.
+                      ++        .      #(++
+            //     @@@.+ .///((/++
+    /                               .++@#//@
+     +###(((#          ++(+##++#@@  ++++...#
+       .++++++++##++++#@@#...    .....
+                  +...  ...        +..
+.          ..    +                   +++++
+      +         ..++              ....
+ .                           ++..</pre><div class=sub></div></td><td><div class=s>0.507</div><pre>         +.         ##            #######                        .##//@#
+             ++               +++      +#. /.
+                      ++        .      #(++
+            //     @@@.+ .///((/++
+    /                               .++@#//@
+     +###(((#          ++(+##++#@@  ++++...#
+       .++++++++##++++#@@#...    .....
+                  +...  ...        +..
+.          ..    +                   +++++
+      +         ..++              ....
+ .                           ++..</pre><div class=sub>best-of-8</div></td><td><div class=s>0.872</div><pre> _._     _,-&#x27;&quot;&quot;`-._
+(,-.`._,&#x27;(       |\`-/|
+    `-.-&#x27; \ )-`( , o o)
+          `-    \`_`&quot;&#x27;-</pre><div class=sub>↦ Cats</div></td></tr><tr><th>a dog</th><td><div class=s>0.825</div><pre>   \&#x27; + /
+|  |
+         ||            /V@+&#x27;&#x27;--..----.-     (
+  /d    )
+  (_       (   /  (    ,+  \/--.--~   /( 
+   /
+  /(    
+:  |
+      
+ |_           ||     ;             h   .-.---.         |            \     `-`..-/----&quot;&quot;--.        ||
+             _/&gt;^-,::\     ::/\     |
+        \  ,      O&quot;`           |(
+/ *   S           :^%_ _/
+  \| @ &#x27;-__| hjp</pre><div class=sub></div></td><td><div class=s>0.825</div><pre>   \&#x27; + /
+|  |
+         ||            /V@+&#x27;&#x27;--..----.-     (
+  /d    )
+  (_       (   /  (    ,+  \/--.--~   /( 
+   /
+  /(    
+:  |
+      
+ |_           ||     ;             h   .-.---.         |            \     `-`..-/----&quot;&quot;--.        ||
+             _/&gt;^-,::\     ::/\     |
+        \  ,      O&quot;`           |(
+/ *   S           :^%_ _/
+  \| @ &#x27;-__| hjp</pre><div class=sub>best-of-8</div></td><td><div class=s>0.802</div><pre>           ___
+       .-&#x27;`   `&#x27;-.
+   _,.&#x27;.===   ===.&#x27;.,_
+  / /  .___. .___.  \ \
+ / /   ( o ) ( o )   \ \                                            _
+: /|    &#x27;-&#x27;___&#x27;-&#x27;    |\ ;                                          (_)
+| |`\_,.-&#x27;`   `&quot;-.,_/&#x27;| |                                          /|
+| |  \             /  | |                                         /\;
+| |   \           /   | | _                              ___     /\/
+| |    \   __    /\   | |&#x27; `\-.-.-.-.-.-.-.-.-.-.-.-.-./`   `&quot;-,/\/ 
+| |     \ (__)  /\ `-&#x27;| |    `\ \ \ \ \ \ \ \ \ \ \ \ \`\       \/
+| |      \-...-/  `-,_| |      \`\ \ \ \ \ \ \ \ \ \ \ \ \       \
+| |       &#x27;---&#x27;    /  | |       | | | | | | | | | | | | | |       |
+| |               |   | |       | | | | | | | | | | | | | |       |
+\_/               |   \_/       | | | | | | | | | | | | | | .--.  ;Dog House
+                  |       .--.  | | | | | | | | | | | | | | |  | /
+                   \      |  | / / / / / / / / / / / / / /  |  |/
+               jgs |`-.___|  |/-&#x27;-&#x27;-&#x27;-&#x27;-&#x27;-&#x27;-&#x27;-&#x27;-&#x27;-&#x27;-&#x27;-&#x27;-&#x27;`--|  |
+            ,.-----&#x27;~~;   |  |                  (_(_(______)|  |
+           (_(_(_______)  |  |                        ,-----`~~~\
+    </pre><div class=sub>↦ Dogs</div></td></tr><tr><th>a fish</th><td><div class=s>0.583</div><pre>              ))++      /#
+ ...+#)(/(+(/.  ./((/@.
+              .+..@/#))@                .+++)@.
+  @++..       .                 .+
+ .+#.     +.++#+.              ++++ ...++..)
+                +//#/(+++.+@/@/.+   .
+                 +#            .   +
+       .+@/(+    #.(((/@+
+  .##+ .+   ....     @#.       +++.
+ ##/@@@@@     ...##@#............    ..
+....++++++    .............
++++..    .........</pre><div class=sub></div></td><td><div class=s>0.619</div><pre>           .
+@+. +++++####++++@@@###@///.
+  ..++. +//(/(/((/@/(///+
+          +.##///@@###(.
+              +++++..+....+++
+@#+....+..</pre><div class=sub>best-of-8</div></td><td><div class=s>0.870</div><pre>|\   \\\\__     o
+| \_/    o \    o 
+&gt; _   (( &lt;_  oo  
+| / \__+___/      
+|/     |/</pre><div class=sub>↦ Fish</div></td></tr><tr><th>a dragon</th><td><div class=s>0.364</div><pre>                               .
+                          ..    .+
+      .....+..     ..+......
+.++.....++.      ..++++++.
+..    .......................................
+.......   ..........  ... ...... ++++.
+      ++ .........+.................
+           ...  ...............
+       .......+...++++   ............
+............ ..+++..++.....+.+.......+++++++...........
+ +++...++++++++. +.................... ...   ..+...</pre><div class=sub></div></td><td><div class=s>0.569</div><pre>            .+.
+                   .++++++ +@@#+.
+@@#.      @@++#@@@//@.. .     .
++   #@(#@@#@(#((/   .@#  . ++#+  @#+.
+     +.+  .  ..++  #@@@+   #+.....+@+
+    .@@......         .       ..++
+
+     +.              .+.....    .
+      ..... .
+          ........</pre><div class=sub>best-of-8</div></td><td><div class=s>0.794</div><pre>                 /           /                                               
+                /&#x27; .,,,,  ./                                                 
+               /&#x27;;&#x27;     ,/                                                   
+              / /   ,,//,`&#x27;`                                                 
+             ( ,, &#x27;_,  ,,,&#x27; ``                                               
+             |    /@  ,,, ;&quot; `                                               
+            /    .   ,&#x27;&#x27;/&#x27; `,``                                              
+           /   .     ./, `,, ` ;                                             
+        ,./  .   ,-,&#x27;,` ,,/&#x27;&#x27;\,&#x27;                                             
+       |   /; ./,,&#x27;`,,&#x27;&#x27; |   |                                               
+       |     /   &#x27;,&#x27;    /    |                                               
+        \___/&#x27;   &#x27;     |     |                                               
+          `,,&#x27;  |      /     `\                                              
+Art by         /      |        ~\                                            
+ Ooyamaneko   &#x27;       (                                                      
+             : </pre><div class=sub>↦ Dragons</div></td></tr><tr><th>a sword</th><td><div class=s>0.425</div><pre>       .
+               +
+        .#+.   .++++
+++++.... .++++.
+    ###    +++   ++++#. ..++++.
+    .#    ++++.+++..+++++.
+      .....+  .+#++++..+++++.  .++
+             .++.++++++++
+              +....++... .
+     ......#..++......  ...  ........+..+++..
++                                   .+...++
+    ...              .         ......    ..
+ ..  ................     .</pre><div class=sub></div></td><td><div class=s>0.622</div><pre>    ...../@/.
+  ###########@+..+
+       +@@@@#
+           ##.+
+##@#
+            ...
+             ......
+
+  .....#@ .       ..
+         .        +..</pre><div class=sub>best-of-8</div></td><td><div class=s>0.671</div><pre>====)-------------</pre><div class=sub>↦ Swords</div></td></tr><tr><th>a heart</th><td><div class=s>0.895</div><pre>       #/#/#.
+   +#                /////@.
+.            .@//#//.
+           .+#@#    ..  +......
+       +##+      .   .#  +++
++#+..+++.   ....#@         ....
+.      ..++.      #... ..
+        .........       ......+.</pre><div class=sub></div></td><td><div class=s>0.895</div><pre>       #/#/#.
+   +#                /////@.
+.            .@//#//.
+           .+#@#    ..  +......
+       +##+      .   .#  +++
++#+..+++.   ....#@         ....
+.      ..++.      #... ..
+        .........       ......+.</pre><div class=sub>best-of-8</div></td><td><div class=s>0.290</div><pre>&lt;3</pre><div class=sub>↦ One line</div></td></tr><tr><th>a tree</th><td><div class=s>0.555</div><pre>          .
+    .....            +++
+..   +++     ..
+               ..  .
+ .+#      ....
+  .......</pre><div class=sub></div></td><td><div class=s>0.759</div><pre>           .....+..
+@#.+++@########+++.....
+   +#########+##+..
+  .++###++++++....   +..+++.
+ ++.+.           .. ..+
+ .   .  .++       .###++.. .  .
+          ...       .+....++.
+     ...    ..+   .....</pre><div class=sub>best-of-8</div></td><td><div class=s>0.832</div><pre>fftttttt111i1i;;;i;11t1fffi:;::::tf;::::;:::;;;:;::;::::::;;;i1i:::::::;;;;;;;:;
+fffftttft11111t11f1;;;;11Lt:i1;;1L1::;:;:;iii;::::::,::::::;:;ii;::,:,:iiii;;;;i
+fftt11i11111;1tfCLL;::;iitftf1ttLf;::;1i;iii;:::::,,:::,,,::,,:;;;;:;::iiii;;:;i
+t111iii1iii1i1LGCCGf::;ittfft1111;::;1tti;1;;::,::,,,::::::,,,,:::;;i1i1iiii;;;i
+1111i1ttt111iifCtLGL;;;;1ttt11i;::::1CLLLtt1::;,,,:,:::;:,,:,,,,:::;;i1111i,,:;i
+tttt1t11t111;;iLLLCt:;;;itt11i;;::;iLCCCLLtf;::::,,,,,,,,,,,,,,,,::;;i111;:,:;ii
+11ttt111ii;ii;;1LLf1iiii:1t1i;i;;;i1LCCCCLLf1,,::,,,,,,,,,,,,,:,,:;ii1111:::1111
+ii11ii;;;;;ii;;;1tiii;:::1t1;;;;;;;ifLCCCCLt1:::,,,:;,,:,,,,,,:,,:;i;i1111;i1111
+;;ii;;:;;;;;i;;:,,,:;:::;1ti;;;;;;;:1LCCCCfii:::;,,;::::,,,,,::,:::::;ii11111111
+ii1i;;;;;;;;:1i,,,,:i;;i;i1;;;;;;;;,;1fLft;ii:;::,,::,::,:,,,:,,,:::::;;ii111111
+ii;;;;;;;;;;:i1,,,,:;;;;:ii:;1i;;;;:,1;:::,:;;:,,,,::;:;;;;;::::,,,::::::;;iiiii
+ii;;iii;;::;;:ti,,iii;;::;iitttii::;:t:.,,.,:::,,,:;;;::i;:i:;;,,:,,,,,::;;i1i;i
+;;;;i1i;;;::i;1ti1ffti;:,;1fCfft1,,,,:,:i:,,:::,,,:.,:::;;:::;:,,,:i;;:,:;;ifL1i
+::i11;:;;;::iiii;;1i111;;1tCLtLft;,::,.,:,,,:::,,.:,.,:;;;;;;,,:,::;i1;::;i1tLft
+;;;ii;::;::::;:,,,:,;tf1i1fCLfLLt;::,,,,:,,,::,,,,,::;::;:::,,::::</pre><div class=sub>↦ tree</div></td></tr><tr><th>a star</th><td><div class=s>0.566</div><pre>  +++/)(//++.
+                            ......
+.       .+.....+. ..   ..  ..
+    +.  ........+   ...
+.   .....         .... .. .
+   ...  ..  ...    .. ...</pre><div class=sub></div></td><td><div class=s>0.725</div><pre> \`&#x27;`   _)~____=====/   |      (|-
+         
+        __, \\.     &#x27;   -----&#x27;               (.-`&#x27; //   (`---
+ \//`-&#x27; __|\
+   \             /-----&#x27;  `.=;)`-.______. ..---.</pre><div class=sub>best-of-8</div></td><td><div class=s>0.808</div><pre>   ,
+__/ \__
+\     /
+/_   _\
+  \ /
+   &#x27;</pre><div class=sub>↦ Stars</div></td></tr><tr><th>a flower</th><td><div class=s>0.544</div><pre>                 .++@           +
++.                                  ..
+    .           .+.
+   ...+. ..     ...
+                 ...........
+......................................+.</pre><div class=sub></div></td><td><div class=s>0.694</div><pre> .     ......++.....
+####@@@#+++    +.  +.(/().##  .+. .
+@/.(##@.    +.## .+#/(/((((/(/#
+#.       # ...+##@
+       .+//@@..   ...........   .  .
+     .+#(.   ..     ../(#
+ .+. .                    .+.#@#
+        ..     ++               .
+  +                       ..</pre><div class=sub>best-of-8</div></td><td><div class=s>0.780</div><pre>         *
+     *  *r*  *
+  * *a* ^Y^ *i* *
+ *m*^Y^*^\^*^Y^*s*
+ ^Y^*\*e*/*l*/*^Y^
+ *\*t*|Y^\^Y|*l*/*
+*s*|Y^\\^/^//^Y|*a*
+^Y^\\_^\\\//^_//^Y^
+^\_^\_\_\//_/_/^_/^
+ ^^\_^\_\\/_/^_/^^
+   ^^\_ \// _/^^
+       \_\_/
+        /|\
+       /\\/\</pre><div class=sub>↦ Flowers</div></td></tr><tr><th>a skull</th><td><div class=s>0.585</div><pre>                  ...
+   ...+............
+  ......+.
+      .....................
+.........++#+....
+      ..     ...+
+             ....
+.....   ..++........
+
+..@................... ..
+  ..</pre><div class=sub></div></td><td><div class=s>0.779</div><pre>    ++)))((#
+   @.@....+@@///  /@/+
+
+.+#@#@//++..
+     ###++#@+.
+    .)
+       +.++#+
+     @/##/((+
+..#+.@//#.
+..#+.
+    ...  ++.+.
+  .</pre><div class=sub>best-of-8</div></td><td><div class=s>0.658</div><pre>         .AMMMMMMMMMMA.          
+       .AV. :::.:.:.::MA.        
+      A&#x27; :..        : .:`A       
+     A&#x27;..              . `A.     
+    A&#x27; :.    :::::::::  : :`A    
+    M  .    :::.:.:.:::  . .M    
+    M  :   ::.:.....::.:   .M    
+    V : :.::.:........:.:  :V    
+   A  A:    ..:...:...:.   A A   
+  .V  MA:.....:M.::.::. .:AM.M   
+ A&#x27;  .VMMMMMMMMM:.:AMMMMMMMV: A  
+:M .  .`VMMMMMMV.:A `VMMMMV .:M: 
+ V.:.  ..`VMMMV.:AM..`VMV&#x27; .: V  
+  V.  .:. .....:AMMA. . .:. .V   
+   VMM...: ...:.MMMM.: .: MMV    
+       `VM: . ..M.:M..:::M&#x27;      
+         `M::. .:.... .::M       
+          M:.  :. .... ..M       
+ VK       V:  M:. M. :M .V       
+          `V.:M.. M. :M.V&#x27;</pre><div class=sub>↦ Skeletons</div></td></tr><tr><th>a house</th><td><div class=s>0.620</div><pre> .++              ##._              #(@+.
+#(((//.@/(/////////(((/@.      +@+##
+    @//(((((((((//(/.
+  @(/@+++++//((..+++ ++.+      +...........
+        .. ..     .+.++. ...
+.....  ++#/@+.//            .+.
+  .     ..         .+....+..
+                      .</pre><div class=sub></div></td><td><div class=s>0.620</div><pre> .++              ##._              #(@+.
+#(((//.@/(/////////(((/@.      +@+##
+    @//(((((((((//(/.
+  @(/@+++++//((..+++ ++.+      +...........
+        .. ..     .+.++. ...
+.....  ++#/@+.//            .+.
+  .     ..         .+....+..
+                      .</pre><div class=sub>best-of-8</div></td><td><div class=s>0.812</div><pre>                           (   )
+                          (    )
+                           (    )
+                          (    )
+                            )  )
+                           (  (                  /\
+                            (_)                 /  \  /\
+                    ________[_]________      /\/    \/  \
+           /\      /\        ______    \    /   /\/\  /\/\
+          /  \    //_\       \    /\    \  /\/\/    \/    \
+   /\    / /\/\  //___\       \__/  \    \/
+  /  \  /\/    \//_____\       \ |[]|     \
+ /\/\/\/       //_______\       \|__|      \
+/      \      /XXXXXXXXXX\                  \
+        \    /_I_II  I__I_\__________________\
+               I_I|  I__I_____[]_|_[]_____I
+               I_II  I__I_____[]_|_[]_____I
+               I II__I  I     XXXXXXX     I
+            ~~~~~&quot;   &quot;~~~~~~~~~~~~~~~~~~~~~~~~</pre><div class=sub>↦ Houses</div></td></tr><tr><th>a bird</th><td><div class=s>0.623</div><pre>        .)(()@
+               .+.               ..#()/@
+                 +.#.##@..
+ /#.+.  ++.+.+++..+#
+  ##+.+.                +
+..    ++@@#++++  +@#+  ++++.
+#++..++   .++  +++++#+.+..
+   .+++++++++++.+++..++..........+#++++..
+          +++............. .......+............
+           ...++   ..                         ++++.
+        +####+++..  +++..        .   .</pre><div class=sub></div></td><td><div class=s>0.713</div><pre>#@//_,||             .##@##.                      +
+        +         +@/)).+.+      .
+   ..    +         @ +...@@(@
+   @  ++/++.
++######            ##+#   @/+.
+    +#+#+#
+ .+.. . ..++. +++.    .
+  .........</pre><div class=sub>best-of-8</div></td><td><div class=s>0.710</div><pre>  .`.   _ _
+__;_ \ /,//`
+--, `._) (  __
+ &#x27;//,,,  |_/(/
+      )_7&quot;q`|&gt;
+ sk  /_|   &gt;\</pre><div class=sub>↦ Birds land</div></td></tr></tbody></table>
+</body></html>

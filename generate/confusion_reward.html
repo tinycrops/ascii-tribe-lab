@@ -1,0 +1,38 @@
+<!doctype html><html><head><meta charset=utf-8><title>confusion reward — the agent judges the generator</title><style>
+ body{background:#0c0d10;color:#cdd2da;font:13px/1.55 ui-monospace,Menlo,monospace;margin:0;padding:28px;max-width:920px}
+ h1{font-size:18px;margin:0 0 4px} h2{font-size:13px;color:#8a90a0;margin:22px 0 8px}
+ .sub{color:#7d828c;max-width:820px;margin-bottom:14px;line-height:1.6} code{color:#f5c451}
+ .verdict{padding:11px 14px;border-radius:8px;margin:8px 0 16px;font-weight:600;
+   background:#13301f;border:1px solid #2a6b48;color:#5fd39a}
+ .leg span{margin-right:16px;font-size:11px} .sw{display:inline-block;width:11px;height:11px;border-radius:2px;vertical-align:middle;margin-right:4px}
+ .cols{display:flex;gap:18px;flex-wrap:wrap} pre{background:#000;padding:8px;border-radius:5px;color:#9fe6c0;font-size:8px;line-height:1.0;white-space:pre;overflow:auto;max-height:240px}
+ b{color:#cdd2da}
+</style></head><body>
+<h1>confusion reward — the agent is the generator's reward model</h1>
+<div class=sub>The “touch the cat” agent chooses among a clear <b>img2ascii cat</b>, our <b>generator's cat</b>, and a
+<b>distractor</b> by <code>cat-read = cos(img,"a cat") − cos(img,"a dog")</code>. The generator wins when the agent
+<b>confuses</b> its output for the real cat. Calibration: degrade the real img2ascii (walk it down the resolution
+cliff) and watch the agent flip to the model — a causal, trainable signal.</div>
+<div class=verdict>As the real img2ascii degrades, the agent flips real→model at <b>cols 120</b> — the prediction holds: lowering the real's coherence predictably makes the agent choose the model.<br>confusion reward (model − best real) = <b>-0.001</b>
+ · model +0.031 vs best real +0.032 (cols 200) · dog -0.062.</div>
+<div class=leg><span><i class=sw style='background:#3ddc84'></i>real img2ascii (degrading)</span>
+<span><i class=sw style='background:#7fd0ff'></i>model's best cat</span><span><i class=sw style='background:#e0a13a'></i>distractor (dog)</span></div>
+<svg viewBox='0 0 560 250' width='100%' style='max-width:560px'><line x1='141' y1='14' x2='141' y2='210' stroke='#ef8a8a' stroke-dasharray='2,3'/><text x='141' y='12' fill='#ef8a8a' font-size='10' text-anchor='middle'>flip → model</text><path d='M40,14 L141,40 L242,67 L344,70 L445,65 L546,65' fill='none' stroke='#3ddc84' stroke-width='2'/><circle cx='40' cy='14' r='3' fill='#3ddc84'/><circle cx='141' cy='40' r='3' fill='#3ddc84'/><circle cx='242' cy='67' r='3' fill='#3ddc84'/><circle cx='344' cy='70' r='3' fill='#3ddc84'/><circle cx='445' cy='65' r='3' fill='#3ddc84'/><circle cx='546' cy='65' r='3' fill='#3ddc84'/><line x1='40' y1='16' x2='546' y2='16' stroke='#7fd0ff' stroke-width='2'/><text x='544' y='12' fill='#7fd0ff' font-size='10' text-anchor='end'>model +0.031</text><line x1='40' y1='210' x2='546' y2='210' stroke='#e0a13a' stroke-dasharray='3,3'/><text x='544' y='206' fill='#e0a13a' font-size='10' text-anchor='end'>dog -0.062</text><text x='40' y='225' fill='#7d828c' font-size='10' text-anchor='middle'>200</text><text x='141' y='225' fill='#7d828c' font-size='10' text-anchor='middle'>120</text><text x='242' y='225' fill='#7d828c' font-size='10' text-anchor='middle'>80</text><text x='344' y='225' fill='#7d828c' font-size='10' text-anchor='middle'>50</text><text x='445' y='225' fill='#7d828c' font-size='10' text-anchor='middle'>30</text><text x='546' y='225' fill='#7d828c' font-size='10' text-anchor='middle'>18</text><text x='40' y='244' fill='#7d828c' font-size='10'>real img2ascii resolution (cols) · clear → degraded →</text></svg>
+<h2>the candidates</h2>
+<div class=cols>
+ <div><div class=sub>real img2ascii @cols 200</div><pre>                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                        
+                                                                                                                                                                                                  </pre></div>
+ <div><div class=sub>model's best cat (read +0.031)</div><pre>            ...
+//((((++        .
+     +.
+//+(((+/ ..
+.++.+)#+#+@#+.
+     # .    ++
+.     #</pre></div>
+</div>
+</body></html>

@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="dark">
+    <title>ASCII Crop Lab</title>
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <header class="masthead">
+      <div>
+        <p class="eyebrow">ASCII Tribe Lab / Human Ground Truth</p>
+        <h1>Crop Lab</h1>
+      </div>
+      <nav class="mode-tabs" aria-label="Workspace">
+        <button class="mode active" data-view="label">Hand label</button>
+        <button class="mode" data-view="review">Bulk review</button>
+      </nav>
+      <div class="totals" id="totals">Loading corpus...</div>
+    </header>
+
+    <main>
+      <section id="labelView">
+        <div class="label-toolbar">
+          <label>Search <input id="search" type="search" placeholder="cat, castle, portrait..."></label>
+          <label>Dataset <select id="dataset"><option value="">All datasets</option></select></label>
+          <label>Min width <input id="minWidth" type="number" min="1" value="32"></label>
+          <label>Min height <input id="minHeight" type="number" min="1" value="32"></label>
+          <button id="applyFilters">Apply</button>
+          <button id="randomSource">Random</button>
+          <button id="previousSource">Previous</button>
+          <button id="nextSource">Next</button>
+        </div>
+
+        <div class="source-heading">
+          <div>
+            <p class="eyebrow" id="sourceKicker">Source artwork</p>
+            <h2 id="sourceTitle">Loading...</h2>
+            <p class="metadata" id="sourceMeta"></p>
+          </div>
+          <p class="position" id="sourcePosition"></p>
+        </div>
+
+        <div class="crop-workspace">
+          <aside class="crop-controls">
+            <h3>Crop rectangle</h3>
+            <label class="check"><input id="lock32" type="checkbox" checked> Lock to 32x32</label>
+            <div class="coordinate-grid">
+              <label>X <input id="cropX" type="number" min="0" value="0"></label>
+              <label>Y <input id="cropY" type="number" min="0" value="0"></label>
+              <label>W <input id="cropW" type="number" min="1" value="32"></label>
+              <label>H <input id="cropH" type="number" min="1" value="32"></label>
+            </div>
+            <label>Review status
+              <select id="saveStatus">
+                <option value="pending">Pending</option>
+                <option value="accepted">Accepted</option>
+              </select>
+            </label>
+            <label>Notes
+              <textarea id="cropNotes" rows="4" placeholder="subject, failure mode, edge clipping..."></textarea>
+            </label>
+            <button class="primary" id="saveCrop">Save exact crop</button>
+            <p class="hint" id="saveMessage">Drag on the artwork to place the crop. Unlock 32x32 to drag arbitrary dimensions.</p>
+          </aside>
+
+          <div class="stage-wrap" id="stageWrap">
+            <div class="stage" id="stage">
+              <pre id="sourceAscii"></pre>
+              <div class="selection" id="selection">
+                <span id="selectionLabel">32x32</span>
+              </div>
+            </div>
+          </div>
+
+          <aside class="crop-preview-panel">
+            <h3>Exact output</h3>
+            <p class="metadata" id="cropReadout"></p>
+            <pre class="crop-preview" id="cropPreview"></pre>
+          </aside>
+        </div>
+      </section>
+
+      <section id="reviewView" class="hidden">
+        <div class="review-toolbar">
+          <label>Status
+            <select id="reviewStatus">
+              <option value="all">All</option>
+              <option value="pending">Pending</option>
+              <option value="accepted">Accepted</option>
+              <option value="rejected">Rejected</option>
+            </select>
+          </label>
+          <p id="reviewCount"></p>
+          <button id="previousReview">Previous 12</button>
+          <button id="nextReview">Next 12</button>
+        </div>
+        <section class="review-grid" id="reviewGrid"></section>
+      </section>
+    </main>
+
+    <template id="reviewTemplate">
+      <article class="review-card">
+        <header>
+          <div>
+            <p class="eyebrow crop-id"></p>
+            <h3 class="review-title"></h3>
+          </div>
+          <span class="status-badge"></span>
+        </header>
+        <p class="metadata review-meta"></p>
+        <div class="pair">
+          <div>
+            <h4>Source context + overlap</h4>
+            <pre class="context-ascii"></pre>
+          </div>
+          <div>
+            <h4>Saved crop</h4>
+            <pre class="saved-crop"></pre>
+          </div>
+        </div>
+        <div class="review-actions">
+          <button data-status="accepted">Accept</button>
+          <button data-status="rejected">Reject</button>
+          <button data-status="pending">Reset</button>
+        </div>
+      </article>
+    </template>
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>

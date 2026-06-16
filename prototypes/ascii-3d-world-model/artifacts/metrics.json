@@ -1,0 +1,6 @@
+{
+  "cell_accuracy": 0.9826936721801758,
+  "nonspace_accuracy": 0.9170461893081665,
+  "occupancy_iou": 0.9318597316741943,
+  "dynamics_mse": 1.9120659999316558e-05
+}

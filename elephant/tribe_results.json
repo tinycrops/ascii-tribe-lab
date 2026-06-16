@@ -1,0 +1,78 @@
+{
+  "cosine": {
+    "A ascii_elephant|A ascii_elephant": -1.1920928955078125e-07,
+    "A ascii_elephant|B photo_elephant": 0.4392951726913452,
+    "A ascii_elephant|C ascii_house": 0.010182082653045654,
+    "A ascii_elephant|D photo_house": 0.3957666754722595,
+    "B photo_elephant|A ascii_elephant": 0.4392951726913452,
+    "B photo_elephant|B photo_elephant": 5.960464477539063e-08,
+    "B photo_elephant|C ascii_house": 0.4426586627960205,
+    "B photo_elephant|D photo_house": 0.4060649871826172,
+    "C ascii_house|A ascii_elephant": 0.010182082653045654,
+    "C ascii_house|B photo_elephant": 0.4426586627960205,
+    "C ascii_house|C ascii_house": 0.0,
+    "C ascii_house|D photo_house": 0.42172694206237793,
+    "D photo_house|A ascii_elephant": 0.3957666754722595,
+    "D photo_house|B photo_elephant": 0.4060649871826172,
+    "D photo_house|C ascii_house": 0.42172694206237793,
+    "D photo_house|D photo_house": -1.1920928955078125e-07
+  },
+  "regions": {
+    "A ascii_elephant": {
+      "visual_early": -0.014450537972152233,
+      "visual_ventral": -0.02697567455470562,
+      "visual_dorsal": -0.007625715807080269,
+      "motion_mt": 0.022499140352010727,
+      "face_ffa": -0.028918663039803505,
+      "place_ppa": -0.04711651802062988,
+      "language_sts": -0.27900373935699463,
+      "auditory": -0.1128121018409729,
+      "dmn_precuneus": -0.17520399391651154,
+      "dmn_mpfc": -0.13495506346225739,
+      "attention": 0.02410145290195942,
+      "broca_language": -0.11197834461927414
+    },
+    "B photo_elephant": {
+      "visual_early": -0.10574377328157425,
+      "visual_ventral": -0.027721775695681572,
+      "visual_dorsal": -0.07105625420808792,
+      "motion_mt": 0.047396935522556305,
+      "face_ffa": 0.054900601506233215,
+      "place_ppa": -0.01577199436724186,
+      "language_sts": -0.06754985451698303,
+      "auditory": -0.03474465012550354,
+      "dmn_precuneus": -0.09332669526338577,
+      "dmn_mpfc": -0.03797798976302147,
+      "attention": -0.0311290193349123,
+      "broca_language": -0.0017671698005869985
+    },
+    "C ascii_house": {
+      "visual_early": 0.006065503228455782,
+      "visual_ventral": -0.0507325753569603,
+      "visual_dorsal": -0.019673146307468414,
+      "motion_mt": -0.05197425186634064,
+      "face_ffa": -0.09899181872606277,
+      "place_ppa": -0.05144546926021576,
+      "language_sts": -0.297785222530365,
+      "auditory": -0.1171877384185791,
+      "dmn_precuneus": -0.16809362173080444,
+      "dmn_mpfc": -0.12488802522420883,
+      "attention": 0.029440512880682945,
+      "broca_language": -0.1078534796833992
+    },
+    "D photo_house": {
+      "visual_early": -0.047660261392593384,
+      "visual_ventral": 0.04538285732269287,
+      "visual_dorsal": -0.062639020383358,
+      "motion_mt": 0.18751351535320282,
+      "face_ffa": 0.1121700331568718,
+      "place_ppa": 0.06018020585179329,
+      "language_sts": -0.13231633603572845,
+      "auditory": -0.03684767708182335,
+      "dmn_precuneus": -0.03173446282744408,
+      "dmn_mpfc": -0.08265848457813263,
+      "attention": -0.05884884297847748,
+      "broca_language": -0.07008063048124313
+    }
+  }
+}

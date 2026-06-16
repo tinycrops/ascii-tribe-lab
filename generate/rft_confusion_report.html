@@ -1,0 +1,60 @@
+<!doctype html><html><head><meta charset=utf-8><title>confusion-RFT</title><style>
+ body{background:#0c0d10;color:#cdd2da;font:13px/1.55 ui-monospace,Menlo,monospace;margin:0;padding:28px;max-width:940px}
+ h1{font-size:18px;margin:0 0 4px} h2{font-size:13px;color:#8a90a0;margin:22px 0 8px}
+ .sub{color:#7d828c;max-width:840px;margin-bottom:14px;line-height:1.6} code{color:#f5c451}
+ .verdict{padding:11px 14px;border-radius:8px;margin:8px 0 16px;font-weight:600;
+   background:#13301f;border:1px solid #2a6b48;color:#5fd39a}
+ .cards{display:flex;gap:10px;flex-wrap:wrap} .card{background:#14161b;border:1px solid #23262e;border-radius:8px;padding:9px;width:300px}
+ .ct{color:#7fd0ff;font-size:11px;margin-bottom:5px} pre{margin:0;background:#000;padding:6px;border-radius:4px;color:#9fe6c0;font-size:9px;line-height:1.05;white-space:pre;overflow:auto;max-height:200px}
+</style></head><body>
+<h1>confusion-RFT — training the generator on the agent's eye</h1>
+<div class=sub>Reward = <code>cat_read = cos(img,"a cat") − cos(img,"a dog")</code> (the “touch the cat” agent's judge),
+cascade-selected (MiniLM preselect → Gemini on finalists). The bar is a clean img2ascii cat's read; crossing it
+means the agent would confuse the model for a real cat. ~39 Gemini calls. base ckpt.pt → ckpt_rft_confusion.pt.</div>
+<div class=verdict>cat_read rose +0.0118→+0.0156. Still +0.0165 short of the clean-real bar (+0.032); the reward points the right way but needs more rounds/budget. Accepted-art diversity 4.2→4.0 glyphs (guard).</div>
+<svg viewBox='0 0 540 220' width='100%' style='max-width:540px'><line x1='38' y1='12' x2='526' y2='12' stroke='#7fd0ff' stroke-dasharray='4,3'/><text x='524' y='8' fill='#7fd0ff' font-size='10' text-anchor='end'>clean img2ascii +0.032</text><path d='M38,182 L136,142 L233,106 L331,175 L428,138 L526,150' fill='none' stroke='#3ddc84' stroke-width='2'/><circle cx='38' cy='182' r='3.5' fill='#3ddc84'/><circle cx='136' cy='142' r='3.5' fill='#3ddc84'/><circle cx='233' cy='106' r='3.5' fill='#3ddc84'/><circle cx='331' cy='175' r='3.5' fill='#3ddc84'/><circle cx='428' cy='138' r='3.5' fill='#3ddc84'/><circle cx='526' cy='150' r='3.5' fill='#3ddc84'/><text x='38' y='197' fill='#7d828c' font-size='10' text-anchor='middle'>r0</text><text x='136' y='197' fill='#7d828c' font-size='10' text-anchor='middle'>r1</text><text x='233' y='197' fill='#7d828c' font-size='10' text-anchor='middle'>r2</text><text x='331' y='197' fill='#7d828c' font-size='10' text-anchor='middle'>r3</text><text x='428' y='197' fill='#7d828c' font-size='10' text-anchor='middle'>r4</text><text x='526' y='197' fill='#7d828c' font-size='10' text-anchor='middle'>r5</text><text x='38' y='214' fill='#7d828c' font-size='10'>round · model's own single-sample cat_read</text></svg>
+<h2>best accepted cat per round</h2>
+<div class=cards><div class=card><div class=ct>round 1 · cat_read +0.0181</div><pre>          .        .
+    ......             /#           +.+@))@+.
+                         ..@..+++##+
+       ##          ++...+#.#+...
+.      +.                 @/+++#..++.
+  ..   ...#(/@/@(+++.       ./////+..++++ ....++++++.
++       +   ....+#@#          .</pre></div><div class=card><div class=ct>round 2 · cat_read +0.0223</div><pre>              .
+          .
+               ...      .......
+        .   .. yat . ...... .
+  .    +.
+    ..+.. .+..
+    .+#+.... +. .
+  .+##+......   #+..
+.+#+#       .#.+ .#.#+... .
+.#.#+#.#+#+#+#+#++........
+. +#     ..
+.#@@@#
+       ++.#...+....++#.
+  .+++#+#...........</pre></div><div class=card><div class=ct>round 3 · cat_read +0.0172</div><pre>           .++.. .
+        ..    ...+.. .
+       .+#... +.  .+#..    ++...
+.  .++##      ++....+##..
+.  ++#      +#.#+#   .#+.... .+... .
+.#.#.#+#+#.#+#+#+++#+.........
+. +#      ..
+.#@@#
+       +.+...+...+....++#.
+ .+++#+#.........</pre></div><div class=card><div class=ct>round 4 · cat_read +0.0162</div><pre>               .+
+                 ......
+        ...    .+... .+... .
+     .+##.... +.    ++......+##.
+.     ++##    .#+... .#.#.#+.... .+.... .
+.#.#.#+#.#+#+#+#++#+.........
+. +#       ..+
+.#@@#
+          +.+. .+...+....++......++#.
+ .+++#+#........</pre></div><div class=card><div class=ct>round 5 · cat_read +0.0190</div><pre>                .+
+                 .+.. ..
+       ...    .+... .+#..
+     +#..  +#...
+.  +#@@#    +..+...+...++#.
+ .++#+#........</pre></div></div>
+</body></html>

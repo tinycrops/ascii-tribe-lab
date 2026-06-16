@@ -1,0 +1,153 @@
+{
+  "archive": "fmri-brain-decoding",
+  "compiled": "2026-06-15",
+  "note": "Presentation used prospective venue years; preprint dates given where known. Code/weights status verified via search June 2026 - reverify 'promised' weights before depending on them.",
+  "lab_line_irani_weizmann": [
+    {
+      "id": "wisdom-crowd-brains",
+      "title": "The Wisdom of a Crowd of Brains: A Universal Brain Encoder",
+      "authors": ["Roman Beliy", "Navve Wasserman", "Amit Zalcher", "Michal Irani"],
+      "venue": "arXiv 2024; CCN 2026",
+      "arxiv": "https://arxiv.org/abs/2406.12179",
+      "html": "https://arxiv.org/html/2406.12179v3",
+      "code": "https://github.com/WeizmannVision/brainit-fmri",
+      "direction": "image->voxels (encoder/forward-model)",
+      "key": "per-voxel embedding x multi-level DINOv2 features via cross-attention; shared across subjects/datasets/scanners"
+    },
+    {
+      "id": "brain-it",
+      "title": "Brain-IT: Image Reconstruction from fMRI via Brain-Interaction Transformer",
+      "authors": ["Roman Beliy", "Amit Zalcher", "Jonathan Kogman", "Navve Wasserman", "Michal Irani"],
+      "venue": "ICLR 2026 (preprint Oct 2025)",
+      "arxiv": "https://arxiv.org/abs/2510.25976",
+      "project": "https://amitzalcher.github.io/Brain-IT/",
+      "code": "https://github.com/WeizmannVision/brainit-fmri",
+      "direction": "fMRI->image (decoder, SOTA)",
+      "key": "voxel-cluster interaction transformer; two-branch (CLIP semantic + DIP layout seeds diffusion noise); 1h matches prior 40h"
+    },
+    {
+      "id": "brain-it-vqa",
+      "title": "Brain-IT-VQA: From Brain Signals to Answers",
+      "authors": ["Beliy", "Cosarinsky", "Heinimann", "Wasserman", "Irani"],
+      "venue": "arXiv 2026",
+      "arxiv": "https://arxiv.org/abs/2605.29588",
+      "html": "https://arxiv.org/html/2605.29588",
+      "direction": "fMRI->text (VQA, no reconstruction)",
+      "key": "fMRI -> semantic decoder -> visual+language tokens -> InstructBLIP -> answer"
+    },
+    {
+      "id": "braincause",
+      "title": "BrainCause: Causal Exploration of the Brain",
+      "authors": ["Golbari", "Wasserman", "Cosarinsky", "Beliy", "Oliva", "Torralba", "Irani", "Rott-Shaham"],
+      "venue": "arXiv 2026",
+      "arxiv": null,
+      "direction": "counterfactual probing via encoder",
+      "key": "feed perturbed images to universal encoder, monitor predicted voxel deltas; intervention not correlation"
+    }
+  ],
+  "baselines": [
+    {
+      "id": "mindeye1",
+      "title": "Reconstructing the Mind's Eye: fMRI-to-Image with Contrastive Learning and Diffusion Priors",
+      "authors": ["Paul Scotti", "et al."],
+      "venue": "NeurIPS 2023",
+      "arxiv": "https://arxiv.org/abs/2305.18274",
+      "project": "https://medarc-ai.github.io/mindeye/",
+      "code": "https://github.com/MedARC-AI/fMRI-reconstruction-NSD",
+      "weights": "HuggingFace (subj 1)"
+    },
+    {
+      "id": "mindeye2",
+      "title": "MindEye2: Shared-Subject Models Enable fMRI-To-Image With 1 Hour of Data",
+      "authors": ["Paul Scotti", "et al."],
+      "venue": "ICML 2024",
+      "arxiv": "https://arxiv.org/abs/2403.11207",
+      "project": "https://medarc-ai.github.io/mindeye2/",
+      "code": "https://github.com/MedARC-AI/MindEyeV2",
+      "weights": "HuggingFace (pretrained + finetuned)",
+      "note": "recommended starting baseline; best-documented; ships eval metrics"
+    },
+    {
+      "id": "mindbridge",
+      "title": "MindBridge: A Cross-Subject Brain Decoding Framework",
+      "authors": ["Shizun Wang", "Songhua Liu", "et al."],
+      "venue": "CVPR 2024 (Highlight)",
+      "openaccess": "https://openaccess.thecvf.com/content/CVPR2024/html/Wang_MindBridge_A_Cross-Subject_Brain_Decoding_Framework_CVPR_2024_paper.html",
+      "project": "https://littlepure2333.github.io/MindBridge/",
+      "code": "https://github.com/littlepure2333/MindBridge",
+      "weights": "HuggingFace (subj 1,2,5,7)",
+      "key": "single model all subjects; cycle reconstruction pseudo-fMRI augmentation"
+    },
+    {
+      "id": "neuropictor",
+      "title": "NeuroPictor: Refining fMRI-to-Image Reconstruction via Multi-individual Pretraining and Multi-level Modulation",
+      "authors": ["Jingyang Huo", "et al."],
+      "venue": "ECCV 2024",
+      "arxiv": "https://arxiv.org/abs/2403.18211",
+      "project": "https://jingyanghuo.github.io/neuropictor/",
+      "code": "https://github.com/jingyanghuo/NeuroPictor",
+      "weights": "yes (per project page)",
+      "key": "directly modulates diffusion generation with high+low-level fMRI control"
+    },
+    {
+      "id": "mindtuner",
+      "title": "MindTuner: Cross-Subject Visual Decoding with Visual Fingerprint and Semantic Correction",
+      "authors": ["Gong", "et al."],
+      "venue": "AAAI 2025",
+      "arxiv": "https://arxiv.org/abs/2404.12630",
+      "ojs": "https://ojs.aaai.org/index.php/AAAI/article/view/33560",
+      "code": "unconfirmed - verify",
+      "key": "Skip-LoRA visual fingerprint + image-pivot fMRI->text alignment; SOTA cross-subject at 1h and 40h"
+    },
+    {
+      "id": "neurovla",
+      "title": "Neuro-Vision to Language: Enhancing Brain Recording-based Visual Reconstruction and Language Interaction",
+      "authors": ["Guobin Shen", "et al."],
+      "venue": "NeurIPS 2024",
+      "arxiv": "https://arxiv.org/abs/2404.19438",
+      "html": "https://arxiv.org/html/2404.19438v4",
+      "code": "referenced in paper - direct repo unconfirmed",
+      "key": "ViT-3D brain structure + multi-level visual align -> LLM for reconstruction AND language; failure mode: right concept wrong scene placement"
+    }
+  ],
+  "datasets": [
+    {
+      "id": "nsd",
+      "name": "Natural Scenes Dataset (NSD)",
+      "scanner": "7T, 1.8mm, 1.6s TR",
+      "subjects": 8,
+      "stimuli": "9k-10k MS-COCO natural scenes per subject; 1000 shared test",
+      "responses": "session-wise z-scored single-trial betas (GLMSingle)",
+      "access": "https://registry.opendata.aws/nsd/",
+      "gate": "NSD Data Access Agreement form (naturalscenesdataset.org) + terms",
+      "python": "https://github.com/tknapen/nsd_access",
+      "biorxiv": "https://www.biorxiv.org/content/10.1101/2021.02.22.432340"
+    },
+    {
+      "id": "nsd-imagery",
+      "name": "NSD-Imagery",
+      "venue": "CVPR 2025",
+      "openaccess": "https://openaccess.thecvf.com/content/CVPR2025/html/Kneeland_NSD-Imagery_A_Benchmark_Dataset_for_Extending_fMRI_Vision_Decoding_Methods_CVPR_2025_paper.html",
+      "key": "imagined (not seen) images; lower SNR; held-out generalization stressor"
+    },
+    {
+      "id": "god-imagenet",
+      "name": "fMRI-on-ImageNet (Generic Object Decoding, Horikawa & Kamitani)",
+      "scanner": "3T",
+      "stimuli": "ImageNet natural images",
+      "use": "cross-dataset / cross-scanner transfer target"
+    },
+    {
+      "id": "vim1",
+      "name": "Vim-1 (Gallant Lab)",
+      "scanner": "~4T",
+      "stimuli": "grayscale natural images (~20yr-old benchmark)",
+      "use": "oldest/lowest-res transfer target for universal-encoder generalization"
+    }
+  ],
+  "surveys": [
+    {"title": "A Survey of fMRI to Image Reconstruction", "arxiv": "https://arxiv.org/abs/2502.16861"},
+    {"title": "Multigranular Evaluation for Brain Visual Decoding", "arxiv": "https://arxiv.org/abs/2507.07993"},
+    {"title": "Seeing Through the Brain: New Insights from Decoding Visual Stimuli with fMRI", "arxiv": "https://arxiv.org/abs/2510.16196"}
+  ]
+}

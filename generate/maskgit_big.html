@@ -1,0 +1,108 @@
+<!doctype html><html><head><meta charset=utf-8><title>MaskGIT canvas generation</title><style>
+ body{background:#0c0d10;color:#cdd2da;font:13px/1.5 ui-monospace,Menlo,monospace;margin:0;padding:28px;max-width:1040px}
+ h1{font-size:18px;margin:0 0 4px} .sub{color:#7d828c;max-width:840px;margin-bottom:14px;line-height:1.6} code{color:#f5c451}
+ .cards{display:flex;gap:12px;flex-wrap:wrap} .card{background:#14161b;border:1px solid #23262e;border-radius:8px;padding:9px;width:330px}
+ .ct{color:#7fd0ff;font-size:12px;margin-bottom:5px} pre{margin:0;background:#000;padding:7px;border-radius:4px;color:#9fe6c0;font-size:8px;line-height:1.0;white-space:pre;overflow:auto;max-height:260px}
+</style></head><body>
+<h1>MaskGIT — canvas generation from a label (via VQ codes)</h1>
+<div class=sub>A bidirectional transformer generates an 8x20 grid of VQ codes from the MiniLM embedding of a label,
+decoded to a Canvas by <code>vq_canvas.py</code>. Parallel confidence decoding (12 steps), not a char stream.
+This is the canvas-native generator; next it is RL-tuned against the agent's confusion reward.</div>
+<div class=cards><div class=card><div class=ct>a cat</div><pre>           _________                                                       
+         -____________ .                         ...                      
+   ..... .&quot;&quot;&quot;~:_:_____-.::88            ...... .......              
+   ...         ::::___::::88 .:_       .&#x27;`..... ..:...                     
+  ......       :::::--:::::88 ::_.....&quot;   &quot;`......::.....8                 
+   ....888     ::::..-::::      ::.&quot;.88     H8.8.:::...::88               
+     .888888..:::::::.::::888   888.88         8:::88.::::8             88
+     888888888::-.....::::88888 8::.....     .:::::88.::::88            88
+    888&quot;&quot;&quot;&quot;888&#x27;.......&#x27;:::8888::::::........88&quot;:::8888&quot;:::888..         88 
+   $$     88888 .....&quot;..:88888::::::...__;:&quot;8&quot;&quot;&quot;&quot;&quot;8888&quot;&quot;&quot;888888888     88
+  $&#x27;   **8888888..... .888888::::::.../;;&quot;888&quot;88. 88.&quot;&quot; .888::8888    88
+        **8888888.:.......:888:::::::./;;&quot;88888.......&quot;...::::::8888   8   
+     * *8888888:::::....::&quot;888:::::::/// 888888..._.&quot;&quot;&quot;..:::::::888888     
+  *****  88888:::::::::.:;8888:::::_::::::888888&quot;&quot;&quot;&quot;&quot;&quot;&quot;&quot;&quot;::::::::88888     
+ ***     8888::::::::::::8&quot;888&quot;&quot;&quot;:&quot;&quot;&quot;::;::::8::888&quot;     88:::::::88888     
+  *      8888:::::::::::::888&quot;&quot;&quot;&quot;&quot; ..:;;::::::8888       888</pre></div><div class=card><div class=ct>a dog</div><pre>        ::.                a8a8 8888   aa              
+        --&quot;             ...888888888888  **                 
+                          888$8888888888*                     
+              `:         8888888888888888                    
+              ::8         888$88888888888                       
+              :::888       888$888888888888                      
+             8::88888..... :88$8888888888888.8   .              
+             8:888888:... 8:$8888888.8888888:::88.              
+  8888888888888888888:8.. .8$888888888888&quot;88::::8.     .        
+  88&quot;88888888888888888...:;;$8888888 88888&quot;8::):..........      
+ 88&quot;&quot;&quot;&quot;88888888888888:::.:;;.&quot;888888888888888::............     
+888  88888888888888888::::::;&quot;&quot;8888888888888888.8:.:::...8888   
+888...8888888888888    :::::;&quot;&quot; 8888::::8:888:88.:::::...88::::
+8888..888   8888888  :::::::;&quot;&quot; 888:::::::::::::::::::...:::::
+88888::88 888888 ::::::::::~~ &quot; &quot;&quot;&quot;:::::::::::::::::::.:.:::8  
+8:888&quot;88    888____::::::::::  .&quot;&quot;&quot;:.:::::::::::::::::::::888   
+8888888     88&quot;&quot;&quot;=&quot;-.:....____._._.&#x27;.&quot;.::::::::::::::::88888888  
+8888 88       &quot;--=|-....._________......:::::::::::::::88888888  
+   888*     </pre></div><div class=card><div class=ct>a fish</div><pre>                 .                    
+           ..    .                    
+           ++.                        
+           +@.                        
+           .@+...........            .
+           +@#+........+.             
+           .)#.+++++...+..            
+.          .+..+++#++++++.            
+.         .............++++..         
+         .......+++@....++#+.         
+        ...............++##..         
+       ...#...+....   ...+.           
+            ..##..                    
+     .         ..                     
+    #                                
+    .                                 
+                  .                   </pre></div><div class=card><div class=ct>a bird</div><pre>      :_:               _:                                           
+      ::_             |___                                        
+        &#x27;             |;:.::             .8888                      
+         `           ;);;:.....          888888                   
+          88          ((;;;;&quot;&quot;---.*&quot;&quot;    888        -               
+          88         ;(;;;&quot;&quot;&quot;     88    8                           
+ &quot;$       888     *    (;;;&#x27;&quot;      8888888                           
+  `b       888         ;;;       888888888                           
+   &quot;      :::8888*       ;;       8888888888888                      
+    88,_:::::88888.   ..&#x27;;&quot;      8888888888888888                   
+     ;;::::::8888___ ...:.       ::__;88888888888_8_888888888       /
+   8:::::::::.:.____:.:::::.  ..:::&quot;&quot;&quot;88888888888&quot;:::::::888888    
+  $:::::::::......_...::::::...:::::&quot;&quot;&quot;8888888888&quot;&quot;::::::88888$;  
+ $$$:;:;:88&quot;&quot;.....&quot;.&quot;&quot;&quot;_:::::::::::88&quot;&quot;88888  888888:::::888888;   
+ 8$$$$$$$8&quot;88...&quot;&quot;&quot;&quot;&quot;&quot;&quot;&quot;8:::;;:;:::888888888   8   .::::::8888~;   
+ 888$$$$8&quot;888   &quot;&quot;&quot;&quot;&quot;&quot;88888&quot;&quot;&quot;&quot;.::::..8888888 88...._.__:::8~8:::   
+*888$$$$8888888      88888888&quot;&quot;.::::::::8888888:_._._....:::::::</pre></div><div class=card><div class=ct>a tree</div><pre>                                                                       ---  
+                        _                    ____                      
+                   88888888888      .      ..:.8::__;                  8  
+         .&#x27;88.88 8*88888888888$:$   ,.::...888888&quot;::;;;;;;;;;                
+--.== ....:88$$$$$$*8888888888$:$$$$$:::::::8888888:&quot;;;;;;;;&quot;&quot;~!            
+   &quot;&quot;8 888:88$$$$$8*8888888888:::!):::::::8888888888 &quot;&quot;;;;&quot;&quot;  &quot;&#x27;           
+       88::8888888888888888888888!:::::::888888888888  ;;;&quot;8  &quot;&quot;&quot;           
+    :::::::88888888888888888888888::::::888888::888888:;;;:                  
+  ..::::::::::::888888888888888888::::888888888::88888:::::8    **..*-&quot;    
+___::;;;::::::::888888&quot;888888888888:::8888888888888888:::&quot;&quot;&quot;  ****&quot;&quot;&quot;     
+ &quot;&quot;&quot;&quot;_;;;:::::::888888&quot;88888888888888888888888888888888&quot;&quot;&quot;&quot;88.a a           
+  &quot;&quot;&quot;&quot;==;:::::::8&quot;HHH&quot;&quot;&quot;8888888888888888888888888888888888888b   ...,888    
+   8 &quot;&quot;&quot;;::::::88HH$$H&quot;&quot;888888888888888888888888888888888888888....$$88$.
+ 8888&quot;&quot;&quot;&quot;:::::&quot;&quot;&quot;&quot;&quot;&quot;&quot;&quot;&quot;&quot;8888888888888888888888888888888&quot;888888:888:$$$$$)8
+88888888&quot;8&quot;88&quot;&quot;&quot;8 8&quot;8. 88888888888888_8888888888888888&quot;8888888::88&quot;$8$88888 
+ &quot;&quot;888888888888     8888888888</pre></div><div class=card><div class=ct>a heart</div><pre>                                       .                         
+                             8888     . .|                8  
+       |$$8                   8888:88.8;;;;;       8                 
+       $$$$8****    8       88888$$$&quot;$&quot;;;;;;     888                 
+        $$$$8**8888888     88888888&quot;&quot;&quot;&quot;&quot;&quot;X;;8   88888   **           
+        $$$$88*88888888     888888888888888888888888888              
+        $$&quot;****88888888****.8888888888888888888888888888888          
+       $$&quot;*  **888888888*a.&quot;&quot;&quot;8888888888888888888888888888.8..       
+        $   ***8888888888.&quot;  88888888888888888888888888888:888::     
+       8$8    888888888888    88:888888888888&quot;88&quot;8888888:::88::::8     
+        888 88888888888888...8.:::)888888888&quot;     &quot;88::::::..::::8     
+       8:::888888888888:::::.:::::::88888888.       ::::::....:::88  
+     d888::8888888888:::::::::::::::88888888       &#x27;.:::::.....::888 
+    88888:::888888:8::::::::::::::.:.8888888.       .:::.......&quot;.:88
+   :88888:::8888::::::::::::::::::.:::888888.   .....::.....&quot;&quot;&quot;&quot;&quot;:8:)
+   :88888::::::::::::::::::::::::::_::::::888........:::::.&quot;&quot;&quot;.&#x27;.888 
+   888888:::::8::::::8888:::::::::_:;:::::::8&quot;&quot;&quot;</pre></div></div>
+</body></html>

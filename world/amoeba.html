@@ -1,0 +1,39 @@
+<!doctype html><html><head><meta charset=utf-8>
+<title>amoeba · variable-resolution classifier</title><style>
+ body{background:#0c0d10;color:#cdd2da;font:13px/1.5 ui-monospace,Menlo,monospace;margin:0;padding:34px;max-width:820px}
+ h1{font-size:18px;margin:0 0 4px} .sub{color:#7d828c;margin-bottom:18px;line-height:1.5}
+ .kpi{display:flex;gap:26px;margin:14px 0 22px;flex-wrap:wrap}
+ .kpi div{background:#14161b;border:1px solid #23262e;border-radius:8px;padding:12px 16px}
+ .kpi b{font-size:20px;color:#e6eaf0;display:block} .kpi span{color:#7d828c;font-size:11px}
+ table{border-collapse:collapse;width:100%} td{border-bottom:1px solid #1b1d22;padding:6px 10px;vertical-align:middle}
+ th{text-align:left;color:#7d828c;font-weight:600;padding:6px 10px;border-bottom:1px solid #2c2f37}
+ pre{margin:0;background:#000;padding:5px 8px;border-radius:4px;color:#9fe6c0;font-size:12px;white-space:pre}
+ .res{color:#7fd0ff;font-weight:700;text-align:center} .cos{color:#9aa0aa} .rank{color:#7d828c}
+</style></head><body>
+<h1>the many faces of amoeba — a variable-resolution classifier</h1>
+<div class=sub>apehex asciiart animals[7]. A hand-authored lookup of 25 ASCII patterns → classes,
+spanning resolution 0→32 characters. Can Gemini Embedding 2 recover the human
+label from the glyph alone? ✓ = caption is the embedder's top pick · <span style="color:#f0a330">·</span> = top-5 ·
+<span style="color:#e0524d">✗</span> = missed. Chance = 0.04.</div>
+<div class=kpi>
+ <div><b>0.16</b><span>top-1 accuracy (4.0× chance 0.04)</span></div>
+ <div><b>0.32</b><span>top-5 accuracy</span></div>
+ <div><b>0.167 ≥ 0.143</b><span>top-1: low-res vs high-res (split @ 2 chars) — resolution does <em>not</em> help</span></div>
+ <div><b>0.389 ≥ 0.143</b><span>top-5: low-res vs high-res</span></div>
+</div>
+<p class=sub style="margin:-6px 0 16px"><b style="color:#cdd2da">Finding:</b> resolution is the wrong axis. Every hit is a
+<b style="color:#3ddc84">culturally-shared pictogram</b> the embedder already knows —
+<code>$</code>=rich, <code>z</code>=sleep, <code>o.o</code>=glasses/eyes, <code>:</code> — decoded at <em>one</em> character.
+The high-resolution figures (the parade, the queue, the skateboard) stay opaque: their extra characters encode the
+<b style="color:#e0524d">artist's private spatial convention</b>, which no web-scale model ever learned. The classifier runs
+on two engines — shared symbol vs idiosyncratic composition — and only the first is machine-legible.</p>
+<table><tr><th>res</th><th>figure</th><th>class</th><th>?</th><th>cos(fig,label)</th><th>rank</th></tr>
+<tr><td class=res>0</td><td><pre>____________ </pre></td><td>invisible</td><td style='color:#e0524d;text-align:center'>✗</td><td class=cos>0.616</td><td class=rank>#8</td></tr><tr><td class=res>1</td><td><pre>_____.______ </pre></td><td>amoeba</td><td style='color:#e0524d;text-align:center'>✗</td><td class=cos>0.517</td><td class=rank>#21</td></tr><tr><td class=res>1</td><td><pre>_____!______ </pre></td><td>with cooker hat</td><td style='color:#e0524d;text-align:center'>✗</td><td class=cos>0.570</td><td class=rank>#19</td></tr><tr><td class=res>1</td><td><pre>_____*______ </pre></td><td>with flower costume</td><td style='color:#e0524d;text-align:center'>✗</td><td class=cos>0.550</td><td class=rank>#20</td></tr><tr><td class=res>1</td><td><pre>_____o______ </pre></td><td>bodybuilding</td><td style='color:#f0a330;text-align:center'>·</td><td class=cos>0.615</td><td class=rank>#4</td></tr><tr><td class=res>1</td><td><pre>_____O______ </pre></td><td>bodybuilding  on steroids</td><td style='color:#e0524d;text-align:center'>✗</td><td class=cos>0.585</td><td class=rank>#12</td></tr><tr><td class=res>1</td><td><pre>_____.______ </pre></td><td>covered with ashes</td><td style='color:#e0524d;text-align:center'>✗</td><td class=cos>0.519</td><td class=rank>#20</td></tr><tr><td class=res>1</td><td><pre>_____'______ </pre></td><td>super</td><td style='color:#f0a330;text-align:center'>·</td><td class=cos>0.620</td><td class=rank>#3</td></tr><tr><td class=res>1</td><td><pre>_____:______ </pre></td><td>having sex</td><td style='color:#3ddc84;text-align:center'>✓</td><td class=cos>0.621</td><td class=rank>#1</td></tr><tr><td class=res>1</td><td><pre>_____?______ </pre></td><td>carrying a hook or an umbrella</td><td style='color:#e0524d;text-align:center'>✗</td><td class=cos>0.508</td><td class=rank>#23</td></tr><tr><td class=res>2</td><td><pre>_____.|_____ </pre></td><td>trying to climb the fence</td><td style='color:#e0524d;text-align:center'>✗</td><td class=cos>0.518</td><td class=rank>#20</td></tr><tr><td class=res>2</td><td><pre>_____.z_____ </pre></td><td>sleeping</td><td style='color:#3ddc84;text-align:center'>✓</td><td class=cos>0.588</td><td class=rank>#1</td></tr><tr><td class=res>2</td><td><pre>_____.>_____ </pre></td><td>with a boomerang</td><td style='color:#f0a330;text-align:center'>·</td><td class=cos>0.607</td><td class=rank>#4</td></tr><tr><td class=res>2</td><td><pre>_____.-_____ </pre></td><td>with a rifle</td><td style='color:#e0524d;text-align:center'>✗</td><td class=cos>0.589</td><td class=rank>#9</td></tr><tr><td class=res>2</td><td><pre>_____:~_____ </pre></td><td>having kinky sex (it's a whip)</td><td style='color:#e0524d;text-align:center'>✗</td><td class=cos>0.613</td><td class=rank>#7</td></tr><tr><td class=res>2</td><td><pre>_____$._____ </pre></td><td>rich</td><td style='color:#3ddc84;text-align:center'>✓</td><td class=cos>0.681</td><td class=rank>#1</td></tr><tr><td class=res>2</td><td><pre>_____.._____ </pre></td><td>having a conversation</td><td style='color:#e0524d;text-align:center'>✗</td><td class=cos>0.561</td><td class=rank>#19</td></tr><tr><td class=res>2</td><td><pre>_____.}_____ </pre></td><td>with a bow and arrow</td><td style='color:#f0a330;text-align:center'>·</td><td class=cos>0.625</td><td class=rank>#3</td></tr><tr><td class=res>3</td><td><pre>_____o.o____ </pre></td><td>with glasses</td><td style='color:#3ddc84;text-align:center'>✓</td><td class=cos>0.633</td><td class=rank>#1</td></tr><tr><td class=res>3</td><td><pre>_____.-.____ </pre></td><td>two  carrying a log</td><td style='color:#e0524d;text-align:center'>✗</td><td class=cos>0.268</td><td class=rank>#25</td></tr><tr><td class=res>3</td><td><pre>____(.)_____ </pre></td><td>trapped</td><td style='color:#e0524d;text-align:center'>✗</td><td class=cos>0.560</td><td class=rank>#19</td></tr><tr><td class=res>5</td><td><pre>      .
+_____o=o____ </pre></td><td>skateboarding</td><td style='color:#e0524d;text-align:center'>✗</td><td class=cos>0.583</td><td class=rank>#10</td></tr><tr><td class=res>6</td><td><pre>3===D__.____ </pre></td><td>on the wrong place</td><td style='color:#e0524d;text-align:center'>✗</td><td class=cos>0.568</td><td class=rank>#15</td></tr><tr><td class=res>7</td><td><pre>___.......__ </pre></td><td>queue of</td><td style='color:#e0524d;text-align:center'>✗</td><td class=cos>0.585</td><td class=rank>#16</td></tr><tr><td class=res>32</td><td><pre> ::::::::::
+ ::::::::::
+_::::::::::_ </pre></td><td>in a parade</td><td style='color:#e0524d;text-align:center'>✗</td><td class=cos>0.540</td><td class=rank>#16</td></tr>
+</table>
+<p style="color:#7d828c;font-size:12px;margin-top:20px">Embedded text-native, with the underscore fence-rail intact (the artwork <em>is</em> text, as drawn).
+Vectors cached to <code>traces/gemini/amoeba/</code>. This refutes the obvious "more pixels → more legible" hypothesis:
+below the perceptual cliff, what carries meaning to a machine is whether the glyph is a <em>shared</em> symbol, not how many characters it spends.</p>
+</body></html>

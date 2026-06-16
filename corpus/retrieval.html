@@ -1,0 +1,873 @@
+<!doctype html><html><head><meta charset=utf-8>
+<title>retrieve ascii by label</title><style>
+ body{background:#0c0d10;color:#cdd2da;font:13px/1.5 ui-monospace,Menlo,monospace;margin:0;padding:30px;max-width:1280px}
+ h1{font-size:19px;margin:0 0 4px} h2{font-size:14px;color:#9fe6c0;margin:26px 0 8px}
+ .sub{color:#7d828c;margin-bottom:14px;max-width:780px;line-height:1.5}
+ .row{display:flex;gap:10px;overflow-x:auto;padding-bottom:8px}
+ .hit{flex:none;width:230px;background:#14161b;border:1px solid #23262e;border-radius:8px;padding:8px}
+ .meta{display:flex;gap:6px;align-items:baseline;margin-bottom:5px}
+ .score{color:#7fd0ff;font-weight:700;font-size:11px} .tag{font-size:9px;background:#222631;color:#8a90a0;padding:1px 5px;border-radius:7px}
+ .meta b{font-size:11px;color:#e6eaf0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+ pre{margin:0;background:#000;padding:6px;border-radius:4px;color:#9fe6c0;font-size:9.5px;line-height:1.05;
+      white-space:pre;overflow:auto;max-height:240px}
+</style></head><body>
+<h1>retrieve ASCII art by label</h1>
+<div class=sub>Each query is a natural-language label embedded into the same space as the corpus
+(150,422 records, all-MiniLM-L6-v2, field=<b>key</b>). The nearest art is what a
+generator would receive as a conditioning example for that label — proof the 150,422-record corpus is
+addressable by meaning, not just stored.</div>
+<h2>“a cat”</h2><div class=row><div class=hit><div class=meta><span class=score>0.76</span><span class=tag>apehex</span><b>Cats</b></div><pre> _._     _,-&#x27;&quot;&quot;`-._
+(,-.`._,&#x27;(       |\`-/|
+    `-.-&#x27; \ )-`( , o o)
+          `-    \`_`&quot;&#x27;-</pre></div><div class=hit><div class=meta><span class=score>0.76</span><span class=tag>apehex</span><b>Cats</b></div><pre>  /\_/\  (
+ ( ^.^ ) _)
+   \&quot;/  (
+ ( | | )
+(__d b__)</pre></div><div class=hit><div class=meta><span class=score>0.76</span><span class=tag>apehex</span><b>Cats</b></div><pre>   |\__/,|   (`\
+   |o o  |__ _)
+ _.( T   )  `  /
+((_ `^--&#x27; /_&lt;  \
+`` `-&#x27;(((/  (((/</pre></div><div class=hit><div class=meta><span class=score>0.76</span><span class=tag>apehex</span><b>Cats</b></div><pre>    ,-. __ .-,
+  --;`. &#x27;   `.&#x27;
+   / (  ^__^  )
+  ;   `(_`&#x27;_)&#x27; \
+  &#x27;  ` .`--&#x27;_,  ;
+~~`-..._)))(((.&#x27;</pre></div><div class=hit><div class=meta><span class=score>0.76</span><span class=tag>apehex</span><b>Cats</b></div><pre>      /&quot;;;:;;&quot;\
+    (:;/\,-,/\;;)
+   (:;{  d b  }:;)
+    (:;\__Y__/;;)-----------,,_
+     ,..\  ,..\      ___/___)__`\
+ldb (,,,)~(,,,)`-._##____________)</pre></div></div><h2>“a dragon”</h2><div class=row><div class=hit><div class=meta><span class=score>0.81</span><span class=tag>apehex</span><b>Dragons</b></div><pre>                 /           /                                               
+                /&#x27; .,,,,  ./                                                 
+               /&#x27;;&#x27;     ,/                                                   
+              / /   ,,//,`&#x27;`                                                 
+             ( ,, &#x27;_,  ,,,&#x27; ``                                               
+             |    /@  ,,, ;&quot; `                                               
+            /    .   ,&#x27;&#x27;/&#x27; `,``                                              
+           /   .     ./, `,, ` ;                                             
+        ,./  .   ,-,&#x27;,` ,,/&#x27;&#x27;\,&#x27;                                             
+       |   /; ./,,&#x27;`,,&#x27;&#x27; |   |                                               
+       |     /   &#x27;,&#x27;    /    |                                               
+        \___/&#x27;   &#x27;     |     |                                               
+          `,,&#x27;  |      /     `\                                              
+Art by         /      |        ~\                                            
+ Ooyamaneko   &#x27;       (                                                      
+             :                                                               
+            ; .         \--                                                  
+          :   \         ;</pre></div><div class=hit><div class=meta><span class=score>0.81</span><span class=tag>apehex</span><b>Dragons</b></div><pre>             /|                                                               
+        //^^^  ~~~~^^^^---___                   ^\            /|              
+     /c~~`&#x27;     ____          ^^^^             /| \\        /_ _\             
+     ~^^--; _\\\    ~~~---___     ~~~~        / &#x27;|  \\       | |              
+         /_/                 --        ~~~__/ ,  |   \\       \ \             
+        ~                      -        |\--;&#x27; |  |    ;;      | |            
+                               |          \   |    |    /     /  / 
+                              |__ \  \     ~--|/~~\/~~|/     /  /             
+Art by                   /---_.     \  \         |    /      |  |             
+ Win Kang               ;-/   ~\-----   ;         |           |  |            
+                         &#x27;--\_,--------&#x27;           |          |   |           
+                           / ____    _^^^_..        |        -                
+                          |       /^       ..       |       _    |            
+              /           | ---- |      .           |      _    |             
+          6  /__           `     `.      |           |    -    -              
+         0+}/ ;~            ` .--  `      |           -__-    -     q\        
+       =( __ /               / ` -_.     /                   -     /`&#x27;&gt;       
+        /|  |&gt;          _-__ ---^^     /          _</pre></div><div class=hit><div class=meta><span class=score>0.81</span><span class=tag>apehex</span><b>Dragons</b></div><pre>                                      _   __,----&#x27;~~~~~~~~~`-----.__
+                                   .  .    `//====-_             ___,-&#x27; `
+                   -.            \_|// .   /||\\  `~~~~`---.___./
+             ______-==.       _-~o~  \/    |||  \\           _,&#x27;`
+       __,--&#x27;   ,==&#x27;||\=_    ;_--~/_-&#x27;|-   |`\   \\        ,&#x27;
+    _-&#x27;        &#x27;    |  \\`.   &#x27;-&#x27;~7  /-   /  ||   `\.     /
+  .&#x27;    //// ||     |   \\ \_    /  /-   /   ||      \   /
+ / ____  O-O--=     |     \\.`-_/  /|- _/   ,||       \ /
+,-&#x27;     ( ^ _/\_ --_ \     `==-/  `| \&#x27;--===-&#x27;       _/`
+        /\~-\/  \   `-|      /|    )-&#x27;\~&#x27;      _,--~&#x27;
+       /|`/ _ \_ \    &#x27;-~~\_/ |    |   `\_   ,~             /\
+      / | : U_/  /         /  \     \__   \/~               `\__
+      \(__:__ \_/      _,-&#x27; _/&#x27;\ ,-&#x27;~____-&#x27;`-/                 ``===\
+        =@=====       ((-&gt;/&#x27;    \|||&#x27; `.     ~`-/ ,                _||
+       |       |                 \_     ~\      `^---|__i__i__\--~&#x27;_/
+      /   |   |                 __-^-_    `)  \-.______________,-~&#x27;
+     /   /|   |                //,-&#x27;~~`__--^-  |-------~~~~~&#x27;
+     |  | |  |                        //,--~~`-\
+     |__| |__|
+     /#_)  |#\</pre></div><div class=hit><div class=meta><span class=score>0.81</span><span class=tag>apehex</span><b>Dragons</b></div><pre>       \(______     ______)/
+       /`.----.\   /.----.`\
+      } /      :} {:      \ {
+     / {        } {        } \
+     } }      ) } { (      { {
+    / {      /|\}!{/|\      } \
+    } }     ( (.&quot;^&quot;.) )     { {
+   / {       (d\   /b)       } \
+   } }       |\~   ~/|       { {
+  / /        | )   ( |        \ \
+ { {        _)(,   ,)(_        } }
+  } }      //  `&quot;;&quot;`  \\      { {
+ / /      //     (     \\      \ \
+{ {      {(     -=)     )}      } }
+ \ \     /)    -=(=-     (\    / /
+  `\\  /&#x27;/    /-=|\-\    \`\  //&#x27;
+    `\{  |   ( -===- )   |  }/&#x27;
+      `  _\   \-===-/   /_  &#x27;
+  jgs   (_(_(_)&#x27;-=-&#x27;(_)_)_)
+        `&quot;`&quot;`&quot;       &quot;`&quot;`&quot;`</pre></div><div class=hit><div class=meta><span class=score>0.81</span><span class=tag>apehex</span><b>Dragons</b></div><pre>                                __+__
+            _,-------_,       _/  +  \_     /~~&gt;&#x27;
+         _-~          |      (O   +   O)   |  /
+      _-~              \      \       /   /  |  
+   _-~                  |      \     /   |  /   
+  ~ ~~~~-_               \     |( &quot; )|  /  |    
+          \               |    | \./ | |  / |~~\ |~~\  /~\  /~\  /~\ |   | /~\
+    |\     |               \ _/      |/  |  |   ||   ||   ||   ||   ||\  ||___
+    | |    |   __         _-~         \_/   |   ||--&lt; |---|| -- |   || \ |    |
+   /  /   / _-~  ~~--_ _-~              \   |__/ |   \|   | \_/  \_/ |  \| \_/
+  |  |   /-~        _-~                  \
+ /   /           _-~  __        \  \     \\                   | |   ||   |
+|   |__         / _-~  ~-_       \  \     \\                  | |\  ||\  |
+|      ~~--__--~ /  _     \       \  |    | |                 | | \ || \ |
+ \               _-~       |      //|\    ||\          ___    | |  \||  \|
+  ~~--__        /         / ___          /--__        / /^\
+        ~~--___/       _-~ / /^\        /    ~~~-----~ /___
+         _____/     _-~---~ /___       /| _        ~~--~~ /^\
+      /^&lt;  ___         ~~--~~ /^\   _-~/ / ~--__   ~~--~~~\
+         ~~   ~~--__   ~~--~~~\---~~  | /       ~~--___--~~\
+                    ~~--___--~~\       V
+</pre></div></div><h2>“a human skull”</h2><div class=row><div class=hit><div class=meta><span class=score>0.64</span><span class=tag>apehex</span><b>Skeletons</b></div><pre>         .AMMMMMMMMMMA.          
+       .AV. :::.:.:.::MA.        
+      A&#x27; :..        : .:`A       
+     A&#x27;..              . `A.     
+    A&#x27; :.    :::::::::  : :`A    
+    M  .    :::.:.:.:::  . .M    
+    M  :   ::.:.....::.:   .M    
+    V : :.::.:........:.:  :V    
+   A  A:    ..:...:...:.   A A   
+  .V  MA:.....:M.::.::. .:AM.M   
+ A&#x27;  .VMMMMMMMMM:.:AMMMMMMMV: A  
+:M .  .`VMMMMMMV.:A `VMMMMV .:M: 
+ V.:.  ..`VMMMV.:AM..`VMV&#x27; .: V  
+  V.  .:. .....:AMMA. . .:. .V   
+   VMM...: ...:.MMMM.: .: MMV    
+       `VM: . ..M.:M..:::M&#x27;      
+         `M::. .:.... .::M       
+          M:.  :. .... ..M       
+ VK       V:  M:. M. :M .V       
+          `V.:M.. M. :M.V&#x27;</pre></div><div class=hit><div class=meta><span class=score>0.64</span><span class=tag>mrzjy</span><b>The skull is made out of chrome.</b></div><pre>               ..+++++++++..
+            .++++++++++++++++.
+          .+++...++++++++++++++.
+          ++...+++++++++++.....+.
+         ..+#++++++++++++...+++...
+         .#(((//@#+++..++#@@///# .
+         .()))))))(@+#@())))))))+
+        . .#/((/@##@/(/##/((((/#. .
+        .. .+##++#/()((/++#+#+++ ..
+         ..+##@# .#@@@@/# #+#+#+ .
+             ....... ..#+++...
+              ..++#+#+#+#+#.
+
+...
+.....
+........</pre></div><div class=hit><div class=meta><span class=score>0.63</span><span class=tag>mrzjy</span><b>A skull with a crown on its head.</b></div><pre>     .(((+  @((@  +(((.
+      /()#  /((/  #)(/
+       (/@/@/##/@/@/(
+       @/.+#....#+./@
+       #)##########)#
+       +#####@@#####+
+       .+##@@@@@@##+.
+     #/@#+.      .+#@/#
+   #(#.              .#(#
+  @(.                  .(@
+ @(  .@////#    #////@.  (@
+.).  /(////)@  @)////((. .).
+#(   //@@@@(/  /(@@@@/).  (#
+@/   +/(((/@    @/(((/+   /@
+@(..    ..  +((+  ..    ..(@
+ +@@@@#.    #..#    .#@@@@+
+     .#). +# ++ #+ .)#.
+       (@./)@((@)/.@(
+       #)..+....+..)#
+        (/@@////@@/(</pre></div><div class=hit><div class=meta><span class=score>0.63</span><span class=tag>mrzjy</span><b>The skull is purple and has a black hand</b></div><pre>          ..+++++++++..
+     +++#@/(//////////@##.
+ ........               ..
+#/@#@/(@      ..+..     ..
+(+    ..    .#@//@@#.   ..
+/+          +##//@@/#   ..
+/+          ##@///@@#   ..
+/#     +    .@#@@@+@.   ..
++/@#@/((      +@@@+     ..
+  .++...                ..
+                        ..
+                       .+
+                      .+
+                      ..
+                      ..
+          ++.     ...+@.
+          #((((/((((((/
+            .+#####++.</pre></div><div class=hit><div class=meta><span class=score>0.62</span><span class=tag>mrzjy</span><b>The skull is drawn in black and white.</b></div><pre>      ..+#......#+..
+   .#+   +.    ..   +#.
+ .+@+                +#+.
+.#.+    .        .    ..#.
+#...     .      .     ...#
+@+...     .    .     ...+@
+#..+#+ ++#..++..#++ +#+..@
+#..@//(((((+@@+(((((//@..#
+ @.#@)(((((#..#((((()@#.@
+ .@##(/(/@++@@++@/(/(##@.
+  #@.+#.++ /((/ ++.#+.@#
+   .@@#+. +((((+ .+#@/.
+    +#))+  .++.  .))#+
+    + #/+++....+++/# +
+    +# .++++++.+++. #+
+     +#  ........  #+
+      .+.        .+.
+        ...    ...</pre></div></div><h2>“a sailing ship”</h2><div class=row><div class=hit><div class=meta><span class=score>0.69</span><span class=tag>apehex</span><b>Boats</b></div><pre>                 |~
+           |/    w
+          / (   (|   \
+         /( (/   |)  |\
+  ____  ( (/    (|   | )  ,
+ |----\ (/ |    /|   |&#x27;\ /^;
+\---*---Y--+-----+---+--/(
+ \------*---*--*---*--/
+  &#x27;~~ ~~~~~~~~~~~~~~~</pre></div><div class=hit><div class=meta><span class=score>0.69</span><span class=tag>apehex</span><b>Boats</b></div><pre>      I\
+      I \
+      I  \
+      I*--\
+      I    \
+      I     \
+      I______\
+ _____I__O______
+  \     ( )     b  ^  ^
+^^^^^^^^^^^^^^^^^    ^</pre></div><div class=hit><div class=meta><span class=score>0.69</span><span class=tag>apehex</span><b>Boats</b></div><pre>      I\       
+      I \
+      I  \                
+      I*--\               
+      I    \              
+      I     \             
+      I______\            
+ _____I__O______          
+  \     ( )     b  ^  ^   
+^^^^^^^^^^^^^^^^^    ^
+_____/\____/|            ^
+ &gt;____,\---` \</pre></div><div class=hit><div class=meta><span class=score>0.69</span><span class=tag>apehex</span><b>Boats</b></div><pre>               /|___
+             ///|   ))
+           /////|   )))
+         ///////|    )))
+       /////////|     )))
+     ///////////|     ))))
+   /////////////|     )))
+  //////////////|    )))
+////////////////|___)))
+  ______________|________
+  \                    /
+~~~~~~~~~~~~~~~~~~~~~~~~~~~</pre></div><div class=hit><div class=meta><span class=score>0.69</span><span class=tag>apehex</span><b>Boats</b></div><pre>         /|\
+       /__| )
+     /____| ))
+   /______| )))
+ /________|  )))
+         _|____))
+ \======| o o /
+~~~~~~~~~~~~~~~~~~~</pre></div></div><h2>“a heart”</h2><div class=row><div class=hit><div class=meta><span class=score>0.58</span><span class=tag>apehex</span><b>One line</b></div><pre>&lt;3</pre></div><div class=hit><div class=meta><span class=score>0.56</span><span class=tag>mrzjy</span><b>The heart is filled with crystals and ha</b></div><pre>        .        .
+         ..     ..
+          ......
+   .+++.    .+  ..++..
+ .+++..    ..+.+#++..
+.+....      ..++....      .
+.....      .......
+....     .+ +..+.
+....    .+#+..+@#...
+ ....  .+..++.+..+++.
+   ...   #@...+#.
+     ..  .. .....
+            +.
+      ..    .+    ...
+       .+..    ..+.
+         .+...+++
+           .+@+
+            ..</pre></div><div class=hit><div class=meta><span class=score>0.56</span><span class=tag>mrzjy</span><b>A red heart with hearts flying around.</b></div><pre>    .+.
+./(@/((+  .+###@@@#.
+./((((# .@/@@@////((/+
+   .#. +////((((((((((#     .++###+.
+      +(//(((((((((((((+ .#@@@@@///(/#
+      /((((((((((((((((/@/@@/(((((((((/
+     +(((((((((((((((((////((((((((((((/
+     .(((((((((((((((((/((((((((((((((((.
+      @(((((((((((((((((((((((((((((((((.
+       #((((((((((((((((((((((((((((((((
+        +/(((((((((((((((((((((((((((((+
+          #(((((((((((((((((((((((((((+
+            #((((((((((((((((((((((/#
+             ./((((((((((((((((/#+.
+               #(((((((((/@#+. . ..    +#+
+                +(((((@+.      @((+ ###(((@
+                 #(@+        .+    @((((((+
+                  .         +((/#@+.#@//(+
+                             #((((+
+                              +.</pre></div><div class=hit><div class=meta><span class=score>0.55</span><span class=tag>mrzjy</span><b>A red heart with a stethoscope.</b></div><pre>         ..    .
+    +#   #+     .
+ .  ..                    ..++
+.                 .  +@@##@@/@/.
+..                  .((/@/@@@#/@
+  ..               .+/((((((///#
+    ...            #//(((((((/@@###++.
+      +#++.     .++@//@@////@+.   ..+###+.
+        .#@#+#....  +/  ....           .+@@.
+          .(//+     +/                    +/+
+         #@#.#@##+#@#.                     ./+
+     ..#@#     .+++/#                       +/
+  +++..@+           /@.                      /+
+ @(@   ..            #/#.                   +/.
+ ((#   ..             .#/@+                +/+
+ .@@+.++                 +@@@#+..      .+#@@.
+    .+.                     .+#@@@@@@@@@#+.</pre></div><div class=hit><div class=meta><span class=score>0.55</span><span class=tag>mrzjy</span><b>The heart and its major parts greeting c</b></div><pre>                       .
+                       .
+                       .
+                       .
+                       .
+   +@#.        +#+     .
+ .#@/@@##++##.+@@@.    .
+.@@+###/#+#@.+@#@#@.   .
+##++####+#+#+###//@#   .
+#@/@/#@/@@+#@@##/@@+   .
+ .@/@@#@##.#@@#@@@#    .
+   +#@##@+ .####+.     .
+      .+.              .
+                       .
+                       .
+                       .
+                       .
+                       .
+                       .</pre></div></div><h2>“a christmas tree”</h2><div class=row><div class=hit><div class=meta><span class=score>0.73</span><span class=tag>mrzjy</span><b>A decorated Christmas tree with lots of </b></div><pre>..                   .
+                     ..
+    .       ..        .
+          .+@@.       . ..
+          +@#@#.      . ..
+..        +@#@#@+     .
+ .  .   .#@@@@@@@.    .
+    .   +@@#@@@@@     .
+        +##@#@@##.    .
+        +@##@@@@@#    .
+        ##@+##+###.
+ ..    .@@+###+@@/.
+ ..   .##@@####@@@#.    ..
+...    +@@###+@#@##   . ..
+...   +@@###@+###@@.  ....
+...  .#@@##+/@@//@@#. ....
+.... +@@//@@/@#@@#@@+.....
+.... .+...++@@#@+  ..
+.....++++++++@@/@++..
+   ...++.+++++#+++....</pre></div><div class=hit><div class=meta><span class=score>0.73</span><span class=tag>mrzjy</span><b>A Christmas tree decorated with ornament</b></div><pre>            +.
+          ++ .+.
+           #.#.
+          .+ ++
+         +..  .+
+       +@++. .+.+#
+         .#  .#+
+        +.+  +++..
+     .++         #.+
+    +##@+     .+.##+#
+      #+     ..  ++.
+    +#. .++ .#+   .++.
+   ##.+#         +@++#.
+     +#+      .++ +#
+    ....           .+
+  ...     ++.    ..  ++
++#+.+.+....+ .# .##+.++@#
+      ... ++  #......
+   .#+.    ....   ...+</pre></div><div class=hit><div class=meta><span class=score>0.73</span><span class=tag>mrzjy</span><b>a christmas tree with green lines</b></div><pre>             .
+            +#
+           ++ #.
+          ++  .+.
+        +#. ..  +#.
+         #. . ..#.
+        ++ .... .+
+      .#+.      ..#+
+       .#+ .... .#.
+       +. .    . .+.
+     .+. .      .  ++
+   .#+.. ........ ..+#+
+     .#. ..........#+ .
+    .+. .        .  +.
+ .##+.      .     . .+##+
+   .+# ...... ..  . +#.
+  ++.        .  ..    .+.
+##+++++++++####+++++++.++#.
+           @@@/
+           +@@#</pre></div><div class=hit><div class=meta><span class=score>0.73</span><span class=tag>mrzjy</span><b>The Christmas tree is decorated with mul</b></div><pre>         ++
+       .@//#
+       #@//@+
+      .@/(//@
+      #////(/+
+     +@/(////@
+     #/////@((#
+    +@//(//((//+
+    #@/(///(///+
+   +@////((//(//+
+   #////(/(/(((/#
+  .@///(/((((//(@.
+  #/////((///(///#
+ +@/(///((((//////+
+.@//(//(/(/(//((((/+
++///@/@////@@@@/@@@#.
+         +@
+       .#@/#+
+       ++. .+.</pre></div><div class=hit><div class=meta><span class=score>0.72</span><span class=tag>mrzjy</span><b>a christmas tree with lights on it</b></div><pre>         .
+         +#.
+        +/)/
+       #((((@.
+      #(()))(#
+      @()))((@.
+     +(())())(#
+     /))))(())@
+    ./()()((((/.
+    +((()))()((@
+    @(((()))(((@.
+   +(((()))())(/#
+  +/)(()))(()))((+
+  @(((()))()))))/@.
+ ./((())())))()((/#
+ @((()(())))))((((/#
+#((())())))())()(//#
+.+.@@/@///(###@#+ .
+        .#@.
+          .</pre></div></div><h2>“a guitar”</h2><div class=row><div class=hit><div class=meta><span class=score>0.71</span><span class=tag>mrzjy</span><b>A guitar with its accessories including </b></div><pre>       ##
+      #)(.         .+.
+      /)@         +/(((//@#
+     .(@          .+......
+     +(                 +..
+     #/
+     @/
+     //
+     /@
+    .//#.
+  ..#(()/              .....
+  +.#(@@@##.        ..  .
+  .+/(@.#))+       .@@#+##.
+  .#/(@+@)(        .@@++##.
+ ++++#+++/)@        ++  #+
+++++++++++()+            ..
++++@/@@+++()#
+.#@@@+++.@)).
+ .+##+++@(/.
+      ...</pre></div><div class=hit><div class=meta><span class=score>0.71</span><span class=tag>mrzjy</span><b>An electric guitar with accessories incl</b></div><pre>                    .+
+                    .+
+                    .+.
+                     #.
+                     @+
+                     #@
+                     +/
+                     ./.
+                      /+
+                   .. @@
+                   @).#/  +
+          .+++++++++)/#/+++.
+          @/@@@@@@/+#( .. ..
+          #@#@####@#/@.++.#.
+          #@@@@@@@@()@@/@@@#+
+          +@@@@@@@@#@//@@//(/......
+      ...+#(/((((//#@((((((((((/@##.
+.@/(((/()(()()(()))/@@/@+++..  .#.
+./)))(///(((((/@#++#+@@++ ++++  (@
+  +#@@@#++..      .#+           .</pre></div><div class=hit><div class=meta><span class=score>0.71</span><span class=tag>mrzjy</span><b>electric guitar</b></div><pre>    ...+.
+  .....++             #@
+  .     +#.       .+..@#
+ .       ++#.#+++.  ++#..+                        .. + .
+.####+#//@@/./@@@...#+#@##@@########+#@#+#+####+@@##+#.@...
+ .#++..+++#/ /##@+..#+##++##++++++.+++#+#+.####+@@###+#+#.++
+   +    .@++@#......++#.                           +..+ +
+   .+ @#+/+ +..+. .++....
+    #+##+.            ...++#+.
+                          ..++</pre></div><div class=hit><div class=meta><span class=score>0.71</span><span class=tag>mrzjy</span><b>An electric guitar with accessories incl</b></div><pre>          +///.    +.
+          #//(#    ..
+          +/@/.    ++
+           @//.    +#
+           @//.    +#
+           @//#    +#
+         .@@///+   +#
+        ./@///@/@  +#     ......
+         @@/////)(### ./@/////@@/
+   .+.  .///////())//()(@//////(/
+  # @/  #@/@##//())()))(@(///(/(/
+  /@(.  +///@/(()))((())((((((((/
+  +)@    +#@@@@))))(())))//@@@##+  .@(#
+ .(/(#         +())))))(+ .  . .++/((@.
+.// #(#          .++#+...     +(/(@.
+/(.  +@             +@+.+ ++. .##.
+.                    .</pre></div><div class=hit><div class=meta><span class=score>0.70</span><span class=tag>mrzjy</span><b>An acoustic guitar with accessories incl</b></div><pre>   .+++..
+ .#@@@@@@@+
+.@@@@@@@@@@@###@@#.
+#@@@@@@@@@@@////@@@.
+@@@@@@@@@@@/())//@/#++..
+@@@@@//@@@@@/((///////@@@@@@###+.....
+.@@@@@@@@@//@@@@@@())(//////((((///@//@#
+/)((//(()(()))((())((())(((((((((((///(/
+#()))))((////@@####//.
+   ...             ##</pre></div></div><h2>“a smiling face”</h2><div class=row><div class=hit><div class=meta><span class=score>0.59</span><span class=tag>mrzjy</span><b>An alien in a spaceship with a smiling f</b></div><pre>                      ...+++...
+                 .+#####@@#@@@/@@#+.
+             .+##@@//#@@@@@@/@@@######+
+           .####@@@@///@@@@//@@@@++++#@@+
+         .###@@@@@@#@/@@@@@@@#@@@#+++#++##..
+    .+#@@/@########@@/@@@@@/@#####+++###@///(@+
+ +@@@/@@@#@@@@@@@@@@@////////@@@@@@@@@@@@/@/#@//@
+/@##@@#@/@@####@@@@@@@@@@@@@@@@@@@@@@####///##/@//
+#/@@#@@@@@@@##########@@#@//@#@####@@###@/////@//#
+ .#@@@##########@@###@@@/(///@(/@#######@@@/@//@.
+    +#@@@@@#@########@@@@///@#@@######@@///@@+.
+       .+#@@@@@@@@@@########@###@@@@@@@@#+.
+             .//@#@@@@@@@@@@@@@@@###//.
+             @/+                    +/+
+            +/.                      +/.
+           #/                         +@.
+          +((+                         ((@
+           +.                          .#.</pre></div><div class=hit><div class=meta><span class=score>0.58</span><span class=tag>apehex</span><b>Sun</b></div><pre>                        |
+                    .   |
+                        |
+          \    *        |     *    .  /
+            \        *  |  .        /
+         .    \     ___---___     /    .  
+                \.--         --./     
+     ~-_    *  ./               \.   *   _-~
+        ~-_   /    ^         ^    \   _-~     *
+   *       ~-/    ___       ___    \-~        
+     .      |    (_O_)     (_O_)    |      .
+         * |                         | *     
+-----------|                         |-----------
+  .        |    &lt;               &gt;    |        .    
+        *   |    \             /    | *
+           _-\    `.         .&#x27;    /-_    *
+     .  _-~ . \     `-.___.-&#x27;     /   ~-_     
+     _-~       `\               /&#x27;*      ~-_  
+    ~           /`--___   ___--&#x27;\           ~
+           *  /        ---     .  \   jgs  .
+            /     *     |           \
+          /             |   *         \
+                     .  |        .
+                        |
+                        |</pre></div><div class=hit><div class=meta><span class=score>0.58</span><span class=tag>mrzjy</span><b>A flower with a smiling face drawn on it</b></div><pre>         .+..
+       .@+..+#.   .++.
+       @+     @.+#+..+@.
+ #+++#+@+     .(#      /
+@+    .@(.     (       /
++@      ./#+++#@+    +@.
+ +#+.   .@.    .+##+@/#++#+
+  .#@/@#/   ++ #  +/.     +@
+.@+.    @.         @       /.
+/       .(#... . .#/#+.+++#+
+@.   .+@/+.+++#+++. #/+..
+ ++++++/      )+      @
+      @+     #//.     +@
+      .@   .+/@@/+   .@.
+      .#@#++. @@+.#++#.
+      /+.+#+  @#+
+      .@.  .#@##+
+        ##+  (+#+
+          .++(./
+             #++</pre></div><div class=hit><div class=meta><span class=score>0.56</span><span class=tag>mrzjy</span><b>an image of Jeff Bezosman smiling</b></div><pre>  ...                                    ..++++..
+                                      .++##@@@@@@#+.             .
+                                     +######@@@@@@@#+        .......
+                                   .+#++++####@@@@@@@+      ........
+                                   ++++.+++####@@@@@@@.    .........
+                                   .++.++++##+@/////@@#  ...........
+                                   .++#@@@@@##///////@@@@...........
+                                    +++#@/@#+@//@@@@@@@((+.+........
+                                  #+++++##+++#@//@#@@@@((+.++.......
+                                  +#+++.+###+#@///@@////(+.+++.....+
+                                   .#+++#@#+#@////(/@///#..+++....++
+                                    .+++@@####@//(/@@//@ ...+++.++++
+                                      .+###+##@///@///((#...+..+++++
+.                                       .##+++##@@//(/((#+#((@+...++
+..                                       .####@@@/((((/#++#@)))(@#++
+...                                       .###@//////@+.++##))))))))
+....                                       .+#+##@@@+ ...++@))))))))
+.....                                       ++##@@#. ......())))))))
+.......                                   #@(++@@#/(@++.. #)))))))))
+.........                                .)))))))))))@+...()))))))))</pre></div><div class=hit><div class=meta><span class=score>0.56</span><span class=tag>mrzjy</span><b>an image of a man with a big smile</b></div><pre>                                 ..
+          .++++.        .+++.    ...
+       ++++.               .+#+. ..
+      #+   .+##+      .+####.  ++.
+     .+ .+#++++##+   .##++++#.  +.
+       .        ..   .+.       ...
+                .+#+#@##.      ...
+            ..    ...+++####+...+.
+     .+#++...       .. ...+#////@.
+   .   ##.                ..+#@//.
+   .    ..               ..+++##+.
+     +#@/#               .....@@@+
+  +@/))))(@                 ./)))#
+ #(@@@@@@//@.             .#()(()/
+ ()//@@######+#++#@#+#@###((((////.
++)))))((//@###+++##+++#+++@@//((()/
++/@#+..                      .+#@/@.</pre></div></div><h2>“a fish”</h2><div class=row><div class=hit><div class=meta><span class=score>0.90</span><span class=tag>apehex</span><b>Fish</b></div><pre>|\   \\\\__     o
+| \_/    o \    o 
+&gt; _   (( &lt;_  oo  
+| / \__+___/      
+|/     |/</pre></div><div class=hit><div class=meta><span class=score>0.90</span><span class=tag>apehex</span><b>Fish</b></div><pre>      /`·.¸
+     /¸...¸`:·
+ ¸.·´  ¸   `·.¸.·´)
+: © ):´;      ¸  {
+ `·.¸ `·  ¸.·´\`·¸)
+     `\\´´\¸.·´</pre></div><div class=hit><div class=meta><span class=score>0.90</span><span class=tag>apehex</span><b>Fish</b></div><pre>o           //        +
+ o        //////    ++
+  .    @))))))))))+++
+   .}:&lt;&lt;)))))))))))++
+       &lt;&lt;\\)))))) +++
+          \\   \\   ++
+                      +</pre></div><div class=hit><div class=meta><span class=score>0.90</span><span class=tag>apehex</span><b>Fish</b></div><pre>.            ,
+           .:/
+.      ,,///;,   ,;/
+  .   o:::::::;;///
+     &gt;::::::::;;\\\
+       &#x27;&#x27;\\\\\&#x27;&quot; &#x27;;\
+          &#x27;;\</pre></div><div class=hit><div class=meta><span class=score>0.90</span><span class=tag>apehex</span><b>Fish</b></div><pre> o
+o      ______/~/~/~/__           /((
+  o  // __            ====__    /_((
+ o  //  @))       ))))      ===/__((
+    ))           )))))))        __((
+    \\     \)     ))))    __===\ _((
+     \\_______________====      \_((
+                                 \((</pre></div></div><h2>“a castle”</h2><div class=row><div class=hit><div class=meta><span class=score>0.87</span><span class=tag>apehex</span><b>Castles</b></div><pre>  _______________________________________
+ /                                       \
+/   _   _   _                 _   _   _   \
+|  | |_| |_| |   _   _   _   | |_| |_| |  |
+|   \   _   /   | |_| |_| |   \   _   /   |
+|    | | | |     \       /     | | | |    |
+|    | |_| |______|     |______| |_| |    |
+|    |              ___              |    |
+|    |  _    _    (     )    _    _  |    |
+|    | | |  |_|  (       )  |_|  | | |    |
+|    | |_|       |       |       |_| |    |
+|   /            |_______|            \   |
+|  |___________________________________|  |
+\        US Army Corps of Engineers       /
+ \_______________________________________/</pre></div><div class=hit><div class=meta><span class=score>0.87</span><span class=tag>apehex</span><b>Castles</b></div><pre>                             -|             |-
+         -|                  [-_-_-_-_-_-_-_-]                  |-
+         [-_-_-_-_-]          |             |          [-_-_-_-_-]
+          | o   o |           [  0   0   0  ]           | o   o |
+           |     |    -|       |           |       |-    |     |
+           |     |_-___-___-___-|         |-___-___-___-_|     |
+           |  o  ]              [    0    ]              [  o  |
+           |     ]   o   o   o  [ _______ ]  o   o   o   [     | ----__________
+_____----- |     ]              [ ||||||| ]              [     |
+           |     ]              [ ||||||| ]              [     |
+       _-_-|_____]--------------[_|||||||_]--------------[_____|-_-_
+      ( (__________------------_____________-------------_________) )</pre></div><div class=hit><div class=meta><span class=score>0.87</span><span class=tag>apehex</span><b>Castles</b></div><pre> [][][] /&quot;&quot;\ [][][]
+  |::| /____\ |::|
+  |[]|_|::::|_|[]|
+  |::::::__::::::|
+  |:::::/||\:::::|
+  |:#:::||||::#::|
+ #%*###&amp;*##&amp;**#
+##%%*####*%%%###*%*#</pre></div><div class=hit><div class=meta><span class=score>0.87</span><span class=tag>apehex</span><b>Castles</b></div><pre> _   |~  _
+[_]--&#x27;--[_]
+|&#x27;|&quot;&quot;`&quot;&quot;|&#x27;|
+| | /^\ | |
+|_|_|I|_|_|</pre></div><div class=hit><div class=meta><span class=score>0.87</span><span class=tag>apehex</span><b>Castles</b></div><pre>                           o                    
+                       _---|         _ _ _ _ _ 
+                    o   ---|     o   ]-I-I-I-[ 
+   _ _ _ _ _ _  _---|      | _---|    \ ` &#x27; / 
+   ]-I-I-I-I-[   ---|      |  ---|    |.   | 
+    \ `   &#x27;_/       |     / \    |    | /^\| 
+     [*]  __|       ^    / ^ \   ^    | |*|| 
+     |__   ,|      / \  /    `\ / \   | ===| 
+  ___| ___ ,|__   /    /=_=_=_=\   \  |,  _|
+  I_I__I_I__I_I  (====(_________)___|_|____|____
+  \-\--|-|--/-/  |     I  [ ]__I I_I__|____I_I_| 
+   |[]      &#x27;|   | []  |`__  . [  \-\--|-|--/-/  
+   |.   | |&#x27; |___|_____I___|___I___|---------| 
+  / \| []   .|_|-|_|-|-|_|-|_|-|_|-| []   [] | 
+ &lt;===&gt;  |   .|-=-=-=-=-=-=-=-=-=-=-|   |    / \  
+ ] []|`   [] ||.|.|.|.|.|.|.|.|.|.||-      &lt;===&gt; 
+ ] []| ` |   |/////////\\\\\\\\\\.||__.  | |[] [ 
+ &lt;===&gt;     &#x27; ||||| |   |   | ||||.||  []   &lt;===&gt;
+  \T/  | |-- ||||| | O | O | ||||.|| . |&#x27;   \T/ 
+   |      . _||||| |   |   | ||||.|| |     | |
+../|&#x27; v . | .|||||/____|____\|||| /|. . | . ./
+.|//\............/...........\........../../\\\
+</pre></div></div><h2>“a dog”</h2><div class=row><div class=hit><div class=meta><span class=score>0.62</span><span class=tag>apehex</span><b>Dogs</b></div><pre>           ___
+       .-&#x27;`   `&#x27;-.
+   _,.&#x27;.===   ===.&#x27;.,_
+  / /  .___. .___.  \ \
+ / /   ( o ) ( o )   \ \                                            _
+: /|    &#x27;-&#x27;___&#x27;-&#x27;    |\ ;                                          (_)
+| |`\_,.-&#x27;`   `&quot;-.,_/&#x27;| |                                          /|
+| |  \             /  | |                                         /\;
+| |   \           /   | | _                              ___     /\/
+| |    \   __    /\   | |&#x27; `\-.-.-.-.-.-.-.-.-.-.-.-.-./`   `&quot;-,/\/ 
+| |     \ (__)  /\ `-&#x27;| |    `\ \ \ \ \ \ \ \ \ \ \ \ \`\       \/
+| |      \-...-/  `-,_| |      \`\ \ \ \ \ \ \ \ \ \ \ \ \       \
+| |       &#x27;---&#x27;    /  | |       | | | | | | | | | | | | | |       |
+| |               |   | |       | | | | | | | | | | | | | |       |
+\_/               |   \_/       | | | | | | | | | | | | | | .--.  ;Dog House
+                  |       .--.  | | | | | | | | | | | | | | |  | /
+                   \      |  | / / / / / / / / / / / / / /  |  |/
+               jgs |`-.___|  |/-&#x27;-&#x27;-&#x27;-&#x27;-&#x27;-&#x27;-&#x27;-&#x27;-&#x27;-&#x27;-&#x27;-&#x27;-&#x27;`--|  |
+            ,.-----&#x27;~~;   |  |                  (_(_(______)|  |
+           (_(_(_______)  |  |                        ,-----`~~~\
+                    ,-----`~~~\                      (_(_(_______)
+                   (_(_(_______)</pre></div><div class=hit><div class=meta><span class=score>0.62</span><span class=tag>apehex</span><b>Dogs</b></div><pre>            __
+(\,--------&#x27;()&#x27;--o
+ (_    ___    /~&quot;
+  (_)_)  (_)_)</pre></div><div class=hit><div class=meta><span class=score>0.62</span><span class=tag>apehex</span><b>Dogs</b></div><pre>            /)-_-(\        /)-_-(\
+             (o o)          (o o)
+     .-----__/\o/            \o/\__-----.
+    /  __      /              \      __  \
+\__/\ /  \_\ |/                \| /_/  \ /\__/
+     \\     ||                  ||      \\
+     //     ||                  ||      //
+     |\     |\                  /|     /|</pre></div><div class=hit><div class=meta><span class=score>0.62</span><span class=tag>apehex</span><b>Dogs</b></div><pre>            ,
+            |`-.__
+            / &#x27; _/
+           ****` 
+          /    }
+         /  \ /
+     \ /`   \\\
+jgs   `\    /_\\
+       `~~~~~``~`</pre></div><div class=hit><div class=meta><span class=score>0.62</span><span class=tag>apehex</span><b>Dogs</b></div><pre>_     /)---(\          /~~~\
+\\   (/ . . \)        /  .. \
+ \\__)-\(*)/         (_,\  |_)
+ \_       (_         /   \@/    /^^^\
+ (___/-(____) _     /      \   / . . \
+              \\   /  `    |   V\ Y /V
+               \\/  \   | _\    / - \
+                \   /__&#x27;|| \\_  |    \
+                 \_____)|_).\_).||(__V</pre></div></div><h2>“a flower”</h2><div class=row><div class=hit><div class=meta><span class=score>0.82</span><span class=tag>apehex</span><b>Flowers</b></div><pre>         *
+     *  *r*  *
+  * *a* ^Y^ *i* *
+ *m*^Y^*^\^*^Y^*s*
+ ^Y^*\*e*/*l*/*^Y^
+ *\*t*|Y^\^Y|*l*/*
+*s*|Y^\\^/^//^Y|*a*
+^Y^\\_^\\\//^_//^Y^
+^\_^\_\_\//_/_/^_/^
+ ^^\_^\_\\/_/^_/^^
+   ^^\_ \// _/^^
+       \_\_/
+        /|\
+       /\\/\</pre></div><div class=hit><div class=meta><span class=score>0.82</span><span class=tag>apehex</span><b>Flowers</b></div><pre>        _____  
+      /  ___  \
+    /  /  _  \  \
+  /( /( /(_)\ )\ )\
+ (  \  \ ___ /  /  )
+ (    \ _____ /    )
+ /(               )\
+|  \             /  |
+|    \ _______ /    |
+ \    / \   / \    /
+   \/    | |    \/
+         | | 
+         | |
+         | |</pre></div><div class=hit><div class=meta><span class=score>0.82</span><span class=tag>apehex</span><b>Flowers</b></div><pre>               __/)
+            .-(__(=:
+            |    \)
+ejm97 (\__  |
+     :=)__)-|  __/)
+      (/    |-(__(=:
+    ______  |  _ \)
+   /      \ | / \
+        ___\|/___\
+       [         ]\
+        \       /  \
+         \     /
+          \___/</pre></div><div class=hit><div class=meta><span class=score>0.82</span><span class=tag>apehex</span><b>Flowers</b></div><pre>                 ***          ***
+              ***....**     **...***
+             **........** **.......**
+      ***    **..........*.........**    ***
+   **.....**  **..................**  **.....**
+ **.........**  **..............**  **.........**
+*..............*   *..........*   *..............*
+ **..............*   *......*   *..............**
+   **..............** *....* **..............**
+     *......................................*
+   **..............**........**..............**
+ **..............*    *....*    *..............**
+*..............*      *....*      *..............*
+ **.........**        *....*        **.........**
+   **.....**         *....*           **.....**
+      ***          **....*               ***
+                 ** * * *</pre></div><div class=hit><div class=meta><span class=score>0.82</span><span class=tag>apehex</span><b>Flowers</b></div><pre>                       `::`
+                        /
+                       `    `;:`
+    _          .;:;          /
+  _(_)_        ::;       wWWWw  ,,,     _
+ (_)@(_),,,  _ &#x27;;:;;&#x27;    (___) {{{}}  _(_)_
+  /(_) {{{}} &gt;&#x27;. ||  _    ~Y~   ~Y~  (_)@(_)
+  |  {{}~Y~  `&gt; \||.&#x27;&lt; (@)\|{}} \|/   /(_)     joan stark
+(\|/)~Y~\|/    `&gt;|/ &lt;` \Y/\|~Y~ \|/ (\|/)   &lt; spunk1111 @ juno.com &gt;
+ \|//\|/\|//    `||/`  \|/\|\|/\\|//\\|//
+^jgs^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^</pre></div></div><h2>“a sword”</h2><div class=row><div class=hit><div class=meta><span class=score>0.83</span><span class=tag>apehex</span><b>Swords</b></div><pre>====)-------------</pre></div><div class=hit><div class=meta><span class=score>0.83</span><span class=tag>apehex</span><b>Swords</b></div><pre>[O\\\\\[========================-</pre></div><div class=hit><div class=meta><span class=score>0.83</span><span class=tag>apehex</span><b>Swords</b></div><pre>-|----</pre></div><div class=hit><div class=meta><span class=score>0.83</span><span class=tag>apehex</span><b>Swords</b></div><pre>      /| ________________
+O|===|* &gt;________________&gt;
+      \|</pre></div><div class=hit><div class=meta><span class=score>0.83</span><span class=tag>apehex</span><b>Swords</b></div><pre>[X]xxxxxx[[/\/\/\/\ANGST/\/\/\/\/\ &gt;
+knm</pre></div></div><h2>“a bird in flight”</h2><div class=row><div class=hit><div class=meta><span class=score>0.71</span><span class=tag>mrzjy</span><b>A black and white bird flying through th</b></div><pre>               ..
+             @ +@ @. .
+           . ##.@ /.#/ .
+           .#.@+@#@@//@(
+            +#@@@/@/@//#@+
+           .+@@###@@///@/+.
+            +##/@@@@@///@@@
+.++..        #))((((/////@@/
+.+#####.     .))))(())(((())(+
+ .###+++#..   ())))((((((((())#
+  .@((@@###.. .))))(((((((((()(
+    +()))(//(/@)))))))((((((()/
+      .@()))())))))(())(((((()/
+         @)(()))))))))((((((()#
+      .++#((/(((((((()))(()))/
+    +())))))/########@/)(#+..
+   ++#(()))))/#####@@/())((/@@#+..
+     .+ .+#@//@@@@//()(#  .+@////@@@#++..
+                .../@##+
+                   ..</pre></div><div class=hit><div class=meta><span class=score>0.69</span><span class=tag>mrzjy</span><b>A bird flying through the air with its w</b></div><pre>.
+.
+.
+.            +.
+.           +@#
+.       .+.+#@#
+.       @@####+
+.      ./@@@##+... .
+.      +@@@@@#++....
+.    .+#/(//@@#++++.
+.    +@#@///(//@@@##+.
+.   #@@#@+..+####++++.
+.   //#+  .   .
+.  @@.
+. ++
+.          .
+.         ...  ...
+.     ...........</pre></div><div class=hit><div class=meta><span class=score>0.68</span><span class=tag>apehex</span><b>Birds land</b></div><pre>  .`.   _ _
+__;_ \ /,//`
+--, `._) (  __
+ &#x27;//,,,  |_/(/
+      )_7&quot;q`|&gt;
+ sk  /_|   &gt;\</pre></div><div class=hit><div class=meta><span class=score>0.67</span><span class=tag>mrzjy</span><b>an image of a bird flying in the air</b></div><pre>                      ..  +.  @...  .
+                    .  +. ++.+# + .#.
+                    +# +@ +++#++ +#.
+                 .  .##.@@++@#+.+#.
+          +  +. #...++#+.#/#@###++#.
+      .  .@ .@ #@..+#+.+###@@###+.
+   .. ++. #+.#./@. +@#++##+@@++
+  ..+++++@@@@/+@#@###/@#/#++.
+....++.@//@@@@@/@@#@.#@###+
+   .++.@/@//@@@/@@#@++##@@#++++
+   .++#+@#+@@@#@@/@/@/@+#+#@@@@#+..
+    .+++####+///@/#@@#@@#+.+++....
+     .+...+#@/@##@@+......
+       .+#((/@@@@#+
+  ..+++@@@#+###@#.
+..++#+..     @@+
+.....        .#+
+             .+#
+             ...</pre></div><div class=hit><div class=meta><span class=score>0.67</span><span class=tag>mrzjy</span><b>A blue bird flying through the air.</b></div><pre>                   #  #.
+                  @++@@+
+                 #//(((@
+                +/@@(((/#
+               +@@/@/(((#
+               ###@/@((/+
+              +@##@@@((@
+       ++++..+###@@@/((#
+       .###@@@###@@/((/.
+         +#######@@@/@.
+     .###@@#@@@@@@@@@@@@@+
+ .+#@///@@@@@@@/((@@@@@#//+.
+#@/(((((((((((((/+ +/#++##/#.
+  .++#@@//@@@@+.    +/@#+.#//.
+                      .#@@##@@#
+                        .#@@#@@#.
+                           +.+#+#+
+                              .   +.</pre></div></div>
+</body></html>

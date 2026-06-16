@@ -1,0 +1,22 @@
+{
+  "random": {
+    "success": 0.03333333333333333,
+    "return": -1.7055002924263105,
+    "steps_to_touch": 44.8
+  },
+  "recognizer": {
+    "success": 0.2,
+    "return": 0.9415747947369323,
+    "steps_to_touch": 31.283333333333335
+  },
+  "PPO": {
+    "success": 0.9933333333333333,
+    "return": 3.4703059175242865,
+    "steps_to_touch": 31.395973154362416
+  },
+  "oracle": {
+    "success": 1.0,
+    "return": 3.5952775547558744,
+    "steps_to_touch": 21.536666666666665
+  }
+}

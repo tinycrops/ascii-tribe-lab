@@ -1,0 +1,39 @@
+<!doctype html><html><head><meta charset=utf-8><title>harada reasoning trace</title><style>
+ body{background:#0b1020;color:#dce6f7;font:13px/1.5 ui-monospace,Menlo,monospace;margin:0;padding:28px;max-width:980px}
+ h1{font-size:18px;margin:0 0 4px} .sub{color:#8fa0c0;max-width:820px;margin-bottom:18px;line-height:1.55}
+ .wrap{display:flex;gap:26px;flex-wrap:wrap} table{border-collapse:collapse}
+ td.c{width:40px;height:40px;text-align:center;border:1px solid #26344f;color:#6f80a0;font-size:12px}
+ td.blk{background:#13203a;color:#aab9d8} td.sub{color:#dce6f7}
+ td.main{background:#234047;color:#fff;font-weight:700}
+ td.active{background:#2a3f5c;color:#f5c451;font-weight:700;outline:2px solid #f5c451;outline-offset:-2px}
+ td.chosen{background:#3a1f49;color:#ef79b9;font-weight:700;outline:2px solid #ef79b9;outline-offset:-2px}
+ h2{font-size:13px;color:#8fa0c0;margin:18px 0 8px}
+ .br{display:flex;align-items:center;gap:10px;margin:4px 0} .bl{width:120px;color:#aab9d8;font-size:11px}
+ .nm{color:#6f80a0} .tk{flex:1;background:#101a30;border:1px solid #26344f;border-radius:5px;height:18px}
+ .fl{height:100%;background:linear-gradient(90deg,#1d2f50,#58d6e7);border-radius:4px;color:#04121a;
+      font-size:10px;font-weight:700;display:flex;align-items:center;justify-content:flex-end;padding-right:6px}
+ .fl.win{background:linear-gradient(90deg,#3a6,#f5c451);color:#1a1400}
+ .kpi{background:#101a30;border:1px solid #26344f;border-radius:8px;padding:9px 13px;display:inline-block;margin:0 10px 10px 0}
+ .kpi b{color:#fff;font-size:15px} .ok{color:#5fd39a} .bad{color:#ef7979} code{color:#f5c451}
+</style></head><body>
+<h1>Harada reasoning trace — coarse-to-fine goal navigation</h1>
+<div class=sub>A state vector (a noisy blend pointing near goal <code>H6</code>, noise 1.0) is reasoned
+over the goal graph: rank the 8 subgoals, commit to the strongest (<b>H5</b>,
+the east objective), then rank its 8 tasks and choose. The <b>decision margin</b> (winner −
+runner-up) is the goal-domain twin of <code>recognition_reward</code>: &gt; 0 means the choice clears the field —
+above the decision horizon. The subgoal ring below is a <b>spectrum across sibling objectives</b>, not just a tree.</div>
+<div>
+ <span class=kpi>path <b>E5 → H5 → H6</b></span>
+ <span class=kpi>recovered target <b class="ok">✓ yes</b></span>
+ <span class=kpi>subgoal margin <b>+0.441</b></span>
+ <span class=kpi>task margin <b>+0.198</b></span>
+ <span class=kpi>comparisons <b>16</b> <span class=nm>(flat=64)</span></span>
+</div>
+<div class=wrap>
+ <div><h2>the chart (active block gold, chosen task pink)</h2><table><tr><td class='c'>A9</td><td class='c'>B9</td><td class='c'>C9</td><td class='c'>D9</td><td class='c'>E9</td><td class='c'>F9</td><td class='c'>G9</td><td class='c'>H9</td><td class='c'>I9</td></tr><tr><td class='c'>A8</td><td class='c sub'>B8</td><td class='c'>C8</td><td class='c'>D8</td><td class='c sub'>E8</td><td class='c'>F8</td><td class='c'>G8</td><td class='c sub'>H8</td><td class='c'>I8</td></tr><tr><td class='c'>A7</td><td class='c'>B7</td><td class='c'>C7</td><td class='c'>D7</td><td class='c'>E7</td><td class='c'>F7</td><td class='c'>G7</td><td class='c'>H7</td><td class='c'>I7</td></tr><tr><td class='c'>A6</td><td class='c'>B6</td><td class='c'>C6</td><td class='c sub'>D6</td><td class='c sub'>E6</td><td class='c sub'>F6</td><td class='c blk'>G6</td><td class='c blk chosen'>H6</td><td class='c blk'>I6</td></tr><tr><td class='c'>A5</td><td class='c sub'>B5</td><td class='c'>C5</td><td class='c sub'>D5</td><td class='c main'>E5</td><td class='c active blk'>F5</td><td class='c blk'>G5</td><td class='c active blk'>H5</td><td class='c blk'>I5</td></tr><tr><td class='c'>A4</td><td class='c'>B4</td><td class='c'>C4</td><td class='c sub'>D4</td><td class='c sub'>E4</td><td class='c sub'>F4</td><td class='c blk'>G4</td><td class='c blk'>H4</td><td class='c blk'>I4</td></tr><tr><td class='c'>A3</td><td class='c'>B3</td><td class='c'>C3</td><td class='c'>D3</td><td class='c'>E3</td><td class='c'>F3</td><td class='c'>G3</td><td class='c'>H3</td><td class='c'>I3</td></tr><tr><td class='c'>A2</td><td class='c sub'>B2</td><td class='c'>C2</td><td class='c'>D2</td><td class='c sub'>E2</td><td class='c'>F2</td><td class='c'>G2</td><td class='c sub'>H2</td><td class='c'>I2</td></tr><tr><td class='c'>A1</td><td class='c'>B1</td><td class='c'>C1</td><td class='c'>D1</td><td class='c'>E1</td><td class='c'>F1</td><td class='c'>G1</td><td class='c'>H1</td><td class='c'>I1</td></tr></table></div>
+ <div style=flex:1;min-width:340px>
+  <h2>subgoal ring — spectrum across the 8 objectives</h2><div class=br><div class=bl>H5 <span class=nm>east</span></div><div class=tk><div class='fl win' style='width:96%'>+0.579</div></div></div><div class=br><div class=bl>H8 <span class=nm>northeast</span></div><div class=tk><div class='fl' style='width:29%'>+0.138</div></div></div><div class=br><div class=bl>B8 <span class=nm>northwest</span></div><div class=tk><div class='fl' style='width:24%'>+0.107</div></div></div><div class=br><div class=bl>E8 <span class=nm>north</span></div><div class=tk><div class='fl' style='width:21%'>+0.087</div></div></div><div class=br><div class=bl>H2 <span class=nm>southeast</span></div><div class=tk><div class='fl' style='width:16%'>+0.053</div></div></div><div class=br><div class=bl>B2 <span class=nm>southwest</span></div><div class=tk><div class='fl' style='width:14%'>+0.042</div></div></div><div class=br><div class=bl>B5 <span class=nm>west</span></div><div class=tk><div class='fl' style='width:13%'>+0.035</div></div></div><div class=br><div class=bl>E2 <span class=nm>south</span></div><div class=tk><div class='fl' style='width:8%'>+0.002</div></div></div>
+  <h2>tasks under the active subgoal</h2><div class=br><div class=bl>H6 <span class=nm>north</span></div><div class=tk><div class='fl win' style='width:96%'>+0.736</div></div></div><div class=br><div class=bl>I5 <span class=nm>east</span></div><div class=tk><div class='fl' style='width:26%'>+0.538</div></div></div><div class=br><div class=bl>G4 <span class=nm>southwest</span></div><div class=tk><div class='fl' style='width:26%'>+0.537</div></div></div><div class=br><div class=bl>G5 <span class=nm>west</span></div><div class=tk><div class='fl' style='width:24%'>+0.533</div></div></div><div class=br><div class=bl>I6 <span class=nm>northeast</span></div><div class=tk><div class='fl' style='width:23%'>+0.528</div></div></div><div class=br><div class=bl>G6 <span class=nm>northwest</span></div><div class=tk><div class='fl' style='width:21%'>+0.524</div></div></div><div class=br><div class=bl>I4 <span class=nm>southeast</span></div><div class=tk><div class='fl' style='width:17%'>+0.512</div></div></div><div class=br><div class=bl>H4 <span class=nm>south</span></div><div class=tk><div class='fl' style='width:8%'>+0.487</div></div></div>
+ </div>
+</div>
+</body></html>

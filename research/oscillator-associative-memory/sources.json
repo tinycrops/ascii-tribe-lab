@@ -1,0 +1,152 @@
+{
+  "archive": "oscillator associative memory and compositional inference",
+  "checked_date": "2026-06-15",
+  "sources": [
+    {
+      "key": "adelson2000",
+      "title": "Lightness Perception and Lightness Illusions",
+      "authors": ["Edward H. Adelson"],
+      "year": 2000,
+      "type": "book chapter",
+      "url": "https://wexler.free.fr/library/files/adelson%20%282000%29%20lightness%20perception%20and%20lightness%20illusions.pdf",
+      "role": "factorization motivation"
+    },
+    {
+      "key": "stensola2012",
+      "title": "The entorhinal grid map is discretized",
+      "authors": ["Hanne Stensola", "Tor Stensola", "Trygve Solstad", "Kristian Froland", "May-Britt Moser", "Edvard I. Moser"],
+      "year": 2012,
+      "venue": "Nature 492, 72-78",
+      "doi": "10.1038/nature11649",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23222610/",
+      "role": "empirical modular grid organization"
+    },
+    {
+      "key": "gardner2022",
+      "title": "Toroidal topology of population activity in grid cells",
+      "authors": ["Richard J. Gardner", "Erik Hermansen", "Marius Pachitariu", "Yoram Burak", "Nils A. Baas", "Benjamin A. Dunn", "May-Britt Moser", "Edvard I. Moser"],
+      "year": 2022,
+      "venue": "Nature 602, 123-128",
+      "doi": "10.1038/s41586-021-04268-7",
+      "url": "https://www.nature.com/articles/s41586-021-04268-7",
+      "role": "empirical toroidal attractor topology"
+    },
+    {
+      "key": "fiete2008",
+      "title": "What grid cells convey about rat location",
+      "authors": ["Ila R. Fiete", "Yoram Burak", "Ted Brookings"],
+      "year": 2008,
+      "venue": "Journal of Neuroscience 28(27), 6858-6871",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18596161/",
+      "role": "periodic population-code capacity"
+    },
+    {
+      "key": "sreenivasan2011",
+      "title": "Grid cells generate an analog error-correcting code for singularly precise neural computation",
+      "authors": ["Sameet Sreenivasan", "Ila R. Fiete"],
+      "year": 2011,
+      "venue": "Nature Neuroscience 14, 1330-1337",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21909090/",
+      "role": "noise correction in modular codes"
+    },
+    {
+      "key": "plate1995",
+      "title": "Holographic Reduced Representations",
+      "authors": ["Tony A. Plate"],
+      "year": 1995,
+      "venue": "IEEE Transactions on Neural Networks 6(3), 623-641",
+      "doi": "10.1109/72.377968",
+      "url": "https://redwood.berkeley.edu/wp-content/uploads/2020/08/Plate-HRR-IEEE-TransNN.pdf",
+      "role": "fixed-width compositional vector binding"
+    },
+    {
+      "key": "kanerva1996",
+      "title": "Binary Spatter-Coding of Ordered K-Tuples",
+      "authors": ["Pentti Kanerva"],
+      "year": 1996,
+      "venue": "ICANN 1996",
+      "url": "https://link.springer.com/chapter/10.1007/3-540-61510-5_146",
+      "role": "binary vector-symbolic binding"
+    },
+    {
+      "key": "noest1987",
+      "title": "Phasor Neural Networks",
+      "authors": ["Andre J. Noest"],
+      "year": 1987,
+      "venue": "Neural Information Processing Systems",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/1987/hash/25a3192c804d6b1c7d309c0155d3aa1a-Abstract.html",
+      "role": "phasor associative memory"
+    },
+    {
+      "key": "frady2020",
+      "title": "Resonator Networks, 1: An Efficient Solution for Factoring High-Dimensional, Distributed Representations of Data Structures",
+      "authors": ["E. Paxon Frady", "Spencer J. Kent", "Bruno A. Olshausen", "Friedrich T. Sommer"],
+      "year": 2020,
+      "venue": "Neural Computation 32(12), 2311-2331",
+      "url": "https://arxiv.org/abs/2007.03748",
+      "role": "iterative compositional factor recovery"
+    },
+    {
+      "key": "kent2020",
+      "title": "Resonator Networks, 2: Factorization Performance and Capacity Compared to Optimization-Based Methods",
+      "authors": ["Spencer J. Kent", "E. Paxon Frady", "Friedrich T. Sommer", "Bruno A. Olshausen"],
+      "year": 2020,
+      "venue": "Neural Computation 32(12), 2332-2388",
+      "url": "https://arxiv.org/abs/1906.11684",
+      "role": "capacity and optimization comparison"
+    },
+    {
+      "key": "wang2021",
+      "title": "Solving combinatorial optimisation problems using oscillator based Ising machines",
+      "authors": ["Tianshi Wang", "Leon Wu", "Parth Nobel", "Jaijeet Roychowdhury"],
+      "year": 2021,
+      "venue": "Natural Computing 20, 287-306",
+      "url": "https://jaijeet.github.io/research/PDFs/2021-05-05-Springer-Natural-Computing--Wang-Wu-Nobel-Roychowdhury--OIM--invited.pdf",
+      "role": "continuous oscillator optimization"
+    },
+    {
+      "key": "bybee2023",
+      "title": "Efficient Optimization with Higher-Order Ising Machines",
+      "authors": ["Connor Bybee", "Denis Kleyko", "Dmitri E. Nikonov", "Amir Khosrowshahi", "Bruno A. Olshausen", "Friedrich T. Sommer"],
+      "year": 2023,
+      "venue": "Nature Communications 14",
+      "url": "https://arxiv.org/abs/2212.03426",
+      "role": "higher-order constraint optimization"
+    },
+    {
+      "key": "kymn_residue2025",
+      "title": "Computing With Residue Numbers in High-Dimensional Representation",
+      "authors": ["Christopher J. Kymn", "Denis Kleyko", "E. Paxon Frady", "Connor Bybee", "Pentti Kanerva", "Friedrich T. Sommer", "Bruno A. Olshausen"],
+      "year": 2025,
+      "venue": "Neural Computation 37(1), 1-40",
+      "preprint_year": 2023,
+      "url": "https://direct.mit.edu/neco/article/37/1/1/125267/Computing-With-Residue-Numbers-in-High-Dimensional",
+      "preprint": "https://arxiv.org/abs/2311.04872",
+      "role": "RNS arithmetic in phasor hypervectors"
+    },
+    {
+      "key": "kymn_cognitive_maps2024",
+      "title": "Binding in hippocampal-entorhinal circuits enables compositionality in cognitive maps",
+      "authors": ["Christopher J. Kymn", "Sonia Mazelet", "Anthony Thomas", "Denis Kleyko", "E. Paxon Frady", "Friedrich T. Sommer", "Bruno A. Olshausen"],
+      "year": 2024,
+      "venue": "NeurIPS 2024",
+      "url": "https://openreview.net/forum?id=JO6T4rEJ32",
+      "preprint": "https://arxiv.org/abs/2406.18808",
+      "role": "RNS attractor network for cognitive maps"
+    },
+    {
+      "key": "kymn_foam2025",
+      "title": "Oscillator Associative Memories Facilitate High-Capacity, Compositional Inference",
+      "authors": ["Christopher J. Kymn", "Connor Bybee", "Zeyu Yun", "Denis Kleyko", "Bruno A. Olshausen"],
+      "year": 2025,
+      "venue": "ICLR 2025 Workshop on New Frontiers in Associative Memory",
+      "url": "https://openreview.net/forum?id=wT6Yy5cFAe",
+      "role": "continuous-time factorizing oscillator associative memory"
+    }
+  ],
+  "unresolved_citation": {
+    "as_written": "Kent, Bybee, ... & Olshausen (2020). Oscillator associative memories.",
+    "finding": "No distinct archival publication matching this exact author/title/year combination was found. The archive uses the 2020 resonator papers and the 2025 FOAM paper as the traceable technical lineage."
+  }
+}
+

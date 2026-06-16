@@ -1,0 +1,267 @@
+{
+  "n": 25,
+  "chance": 0.04,
+  "accuracy": 0.16,
+  "top5": 0.32,
+  "by_resolution": {
+    "median_resolution": 2,
+    "low_acc": 0.167,
+    "low_top5": 0.389,
+    "low_n": 18,
+    "high_acc": 0.143,
+    "high_top5": 0.143,
+    "high_n": 7
+  },
+  "per_entry": [
+    {
+      "i": 0,
+      "modifier": "amoeba",
+      "resolution": 1,
+      "self_cos": 0.5168359279632568,
+      "pred_modifier": "having sex",
+      "rank": 20,
+      "correct": false,
+      "topk5": false
+    },
+    {
+      "i": 1,
+      "modifier": "with cooker hat",
+      "resolution": 1,
+      "self_cos": 0.5701263546943665,
+      "pred_modifier": "having sex",
+      "rank": 18,
+      "correct": false,
+      "topk5": false
+    },
+    {
+      "i": 2,
+      "modifier": "trying to climb the fence",
+      "resolution": 2,
+      "self_cos": 0.5178941488265991,
+      "pred_modifier": "having sex",
+      "rank": 19,
+      "correct": false,
+      "topk5": false
+    },
+    {
+      "i": 3,
+      "modifier": "queue of",
+      "resolution": 7,
+      "self_cos": 0.584682822227478,
+      "pred_modifier": "super",
+      "rank": 15,
+      "correct": false,
+      "topk5": false
+    },
+    {
+      "i": 4,
+      "modifier": "with flower costume",
+      "resolution": 1,
+      "self_cos": 0.549625039100647,
+      "pred_modifier": "sleeping",
+      "rank": 19,
+      "correct": false,
+      "topk5": false
+    },
+    {
+      "i": 5,
+      "modifier": "sleeping",
+      "resolution": 2,
+      "self_cos": 0.5879736542701721,
+      "pred_modifier": "sleeping",
+      "rank": 0,
+      "correct": true,
+      "topk5": true
+    },
+    {
+      "i": 6,
+      "modifier": "invisible",
+      "resolution": 0,
+      "self_cos": 0.6156783699989319,
+      "pred_modifier": "sleeping",
+      "rank": 7,
+      "correct": false,
+      "topk5": false
+    },
+    {
+      "i": 7,
+      "modifier": "bodybuilding",
+      "resolution": 1,
+      "self_cos": 0.6151780486106873,
+      "pred_modifier": "sleeping",
+      "rank": 3,
+      "correct": false,
+      "topk5": true
+    },
+    {
+      "i": 8,
+      "modifier": "bodybuilding  on steroids",
+      "resolution": 1,
+      "self_cos": 0.5850131511688232,
+      "pred_modifier": "super",
+      "rank": 11,
+      "correct": false,
+      "topk5": false
+    },
+    {
+      "i": 9,
+      "modifier": "with glasses",
+      "resolution": 3,
+      "self_cos": 0.6330550312995911,
+      "pred_modifier": "with glasses",
+      "rank": 0,
+      "correct": true,
+      "topk5": true
+    },
+    {
+      "i": 10,
+      "modifier": "two  carrying a log",
+      "resolution": 3,
+      "self_cos": 0.26781705021858215,
+      "pred_modifier": "super",
+      "rank": 24,
+      "correct": false,
+      "topk5": false
+    },
+    {
+      "i": 11,
+      "modifier": "with a boomerang",
+      "resolution": 2,
+      "self_cos": 0.6068019270896912,
+      "pred_modifier": "with a bow and arrow",
+      "rank": 3,
+      "correct": false,
+      "topk5": true
+    },
+    {
+      "i": 12,
+      "modifier": "with a rifle",
+      "resolution": 2,
+      "self_cos": 0.5890055894851685,
+      "pred_modifier": "super",
+      "rank": 8,
+      "correct": false,
+      "topk5": false
+    },
+    {
+      "i": 13,
+      "modifier": "covered with ashes",
+      "resolution": 1,
+      "self_cos": 0.5192500352859497,
+      "pred_modifier": "having sex",
+      "rank": 19,
+      "correct": false,
+      "topk5": false
+    },
+    {
+      "i": 14,
+      "modifier": "super",
+      "resolution": 1,
+      "self_cos": 0.6198134422302246,
+      "pred_modifier": "sleeping",
+      "rank": 2,
+      "correct": false,
+      "topk5": true
+    },
+    {
+      "i": 15,
+      "modifier": "having sex",
+      "resolution": 1,
+      "self_cos": 0.6209580898284912,
+      "pred_modifier": "having sex",
+      "rank": 0,
+      "correct": true,
+      "topk5": true
+    },
+    {
+      "i": 16,
+      "modifier": "having kinky sex (it's a whip)",
+      "resolution": 2,
+      "self_cos": 0.6133347153663635,
+      "pred_modifier": "sleeping",
+      "rank": 6,
+      "correct": false,
+      "topk5": false
+    },
+    {
+      "i": 17,
+      "modifier": "trapped",
+      "resolution": 3,
+      "self_cos": 0.5595441460609436,
+      "pred_modifier": "having sex",
+      "rank": 18,
+      "correct": false,
+      "topk5": false
+    },
+    {
+      "i": 18,
+      "modifier": "on the wrong place",
+      "resolution": 6,
+      "self_cos": 0.5682365894317627,
+      "pred_modifier": "having sex",
+      "rank": 14,
+      "correct": false,
+      "topk5": false
+    },
+    {
+      "i": 19,
+      "modifier": "rich",
+      "resolution": 2,
+      "self_cos": 0.6811735033988953,
+      "pred_modifier": "rich",
+      "rank": 0,
+      "correct": true,
+      "topk5": true
+    },
+    {
+      "i": 20,
+      "modifier": "having a conversation",
+      "resolution": 2,
+      "self_cos": 0.5612126588821411,
+      "pred_modifier": "super",
+      "rank": 18,
+      "correct": false,
+      "topk5": false
+    },
+    {
+      "i": 21,
+      "modifier": "carrying a hook or an umbrella",
+      "resolution": 1,
+      "self_cos": 0.5078608393669128,
+      "pred_modifier": "sleeping",
+      "rank": 22,
+      "correct": false,
+      "topk5": false
+    },
+    {
+      "i": 22,
+      "modifier": "with a bow and arrow",
+      "resolution": 2,
+      "self_cos": 0.6250731348991394,
+      "pred_modifier": "sleeping",
+      "rank": 2,
+      "correct": false,
+      "topk5": true
+    },
+    {
+      "i": 23,
+      "modifier": "skateboarding",
+      "resolution": 5,
+      "self_cos": 0.5826931595802307,
+      "pred_modifier": "super",
+      "rank": 9,
+      "correct": false,
+      "topk5": false
+    },
+    {
+      "i": 24,
+      "modifier": "in a parade",
+      "resolution": 32,
+      "self_cos": 0.5402771830558777,
+      "pred_modifier": "super",
+      "rank": 15,
+      "correct": false,
+      "topk5": false
+    }
+  ]
+}

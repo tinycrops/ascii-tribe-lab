@@ -1,0 +1,150 @@
+[
+  {
+    "examples": 16591,
+    "characters": 4529263,
+    "vocab": 109,
+    "seed": 20260614,
+    "gpu": "Quadro P4000",
+    "torch_version": "2.4.1+cu118",
+    "geometry": {
+      "ngpt": "unit-hypersphere normalized linear interpolation",
+      "smith": "pairwise complex unit-disk Mobius geodesic interpolation plus L2 retraction"
+    },
+    "variant": "smith",
+    "step": 250,
+    "seconds": 93.71738529205322,
+    "parameters": 3180253,
+    "peak_lr": 0.003,
+    "batch_size": 12,
+    "block": 576,
+    "dim": 256,
+    "depth": 4,
+    "heads": 4,
+    "dim_head": 64,
+    "diagnostics": {
+      "pair_radius_mean": 0.07860244810581207,
+      "pair_radius_p95": 0.1503080278635025,
+      "pair_radius_max": 0.40913957357406616,
+      "boundary_fraction_gt_0_9": 0.0,
+      "mean_hyperbolic_layer_step": 0.056297171860933304,
+      "mean_abs_phase_step": 0.36433786153793335
+    },
+    "samples": {
+      "a cat": " ..............\n                .   ###+....\n                  ....+##++.#+++.\n           ...+####++++++++++++++++##++.\n ...+..++++++..            ........\n            .                                   ..\n..                    .        .......\n                   ...................\n                  ....+++++..++++++",
+      "a dragon": "       ...\n                 .\n   ....+++#+..\n              ..\n.+++....++.++++++..+.............++.\n                                 ..",
+      "a castle": "                  .\n                       .\n              ......\n   . .#+#+..       ..+.\n.++..........++..#++.\n...   .+. ...\n ....++++++++++.....\n ....+++####+++.\n           ..++.\n +####+#@##+#####+++++++..##@++++.\n.+++++#++++++...+....+++.+++.++..\n    ...............            ......+.+.\n... .                       ",
+      "a robot": "   ....     ..  ..\n                    ........\n                         ...........\n                          ......\n                                                    ....."
+    }
+  },
+  {
+    "examples": 16591,
+    "characters": 4529263,
+    "vocab": 109,
+    "seed": 20260614,
+    "gpu": "Quadro P4000",
+    "torch_version": "2.4.1+cu118",
+    "geometry": {
+      "ngpt": "unit-hypersphere normalized linear interpolation",
+      "smith": "pairwise complex unit-disk Mobius geodesic interpolation plus L2 retraction"
+    },
+    "variant": "smith",
+    "step": 500,
+    "seconds": 187.6482388973236,
+    "parameters": 3180253,
+    "peak_lr": 0.003,
+    "batch_size": 12,
+    "block": 576,
+    "dim": 256,
+    "depth": 4,
+    "heads": 4,
+    "dim_head": 64,
+    "diagnostics": {
+      "pair_radius_mean": 0.07743561267852783,
+      "pair_radius_p95": 0.15546146035194397,
+      "pair_radius_max": 0.39530056715011597,
+      "boundary_fraction_gt_0_9": 0.0,
+      "mean_hyperbolic_layer_step": 0.06764977425336838,
+      "mean_abs_phase_step": 0.43649986386299133
+    },
+    "samples": {
+      "a cat": " ..............\n ........ .......  .#\n  ...............................+.\n          ...................+\n                ...................\n                    ............\n                              ..",
+      "a dragon": "       .\n        .+\n    .#+..\n   ....+++#+..\n ..........\n  ......\n  ..\n ..++....................\n .+++++++++++++++++++++++++++.\n  .+.....       .#+++......+...++.\n   .+.                               .\n                                     ..\n                                     .\n                                    .",
+      "a castle": "                  ........\n                .. +#@@@@######+.\n.#@/@#@@@@######@@@@@@@@###########+\n         #@@@@@@/@@@@@@@@//////@#+++++.\n      ........+######@@@@@@@@@#####++.\n                              ##@/(/(((#\n                             .....",
+      "a robot": "   .\n..     ..  ..\n ..            ..++\n...                     .\n                                    .\n                                   ..\n                                   .+\n                                   ."
+    }
+  },
+  {
+    "examples": 16591,
+    "characters": 4529263,
+    "vocab": 109,
+    "seed": 20260614,
+    "gpu": "Quadro P4000",
+    "torch_version": "2.4.1+cu118",
+    "geometry": {
+      "ngpt": "unit-hypersphere normalized linear interpolation",
+      "smith": "pairwise complex unit-disk Mobius geodesic interpolation plus L2 retraction"
+    },
+    "variant": "smith",
+    "step": 750,
+    "seconds": 278.695595741272,
+    "parameters": 3180253,
+    "peak_lr": 0.003,
+    "batch_size": 12,
+    "block": 576,
+    "dim": 256,
+    "depth": 4,
+    "heads": 4,
+    "dim_head": 64,
+    "diagnostics": {
+      "pair_radius_mean": 0.07665147632360458,
+      "pair_radius_p95": 0.15741994976997375,
+      "pair_radius_max": 0.41383111476898193,
+      "boundary_fraction_gt_0_9": 0.0,
+      "mean_hyperbolic_layer_step": 0.07445468753576279,
+      "mean_abs_phase_step": 0.487231582403183
+    },
+    "samples": {
+      "a cat": " ..............\n ...................###+...........\n           ........+.#++..........\n   .............+++++++++++#+++..\n...+..............................\n  ...............................\n              .........++++++++++..\n   .                               .",
+      "a dragon": "       ...\n      .++++....+..\n   ....+++#+..++++++\n        .++.+++....\n        ..+++.......\n  .+++.++++++++++++++++++++.\n  +++++++++.............#+++....\n +...++.... .+.++#...         ...\n ..+++..    .+.+++++..+..       +#+\n ..++..++.+++     .+..           #.\n .+.++.#++#+.      .             +.\n .#.+#+++.              ",
+      "a castle": "                  .+.\n                 .....\n              .........\n                ..+...+....\n               ...+++.+.+...\n                  ........+++.\n                  ..++++++####+.\n                 ##@##++. .++#++#+\n                      ....+++#++##+\n                              .+##+.",
+      "a robot": "   ....     ..  ..\n .#@@@@@@@@@@@@@@@@@#.\n  .........+#@@@@@@#@@##+\n     ......................\n     ..................    .\n                          .."
+    }
+  },
+  {
+    "examples": 16591,
+    "characters": 4529263,
+    "vocab": 109,
+    "seed": 20260614,
+    "gpu": "Quadro P4000",
+    "torch_version": "2.4.1+cu118",
+    "geometry": {
+      "ngpt": "unit-hypersphere normalized linear interpolation",
+      "smith": "pairwise complex unit-disk Mobius geodesic interpolation plus L2 retraction"
+    },
+    "variant": "smith",
+    "step": 1000,
+    "seconds": 369.77631187438965,
+    "parameters": 3180253,
+    "peak_lr": 0.003,
+    "batch_size": 12,
+    "block": 576,
+    "dim": 256,
+    "depth": 4,
+    "heads": 4,
+    "dim_head": 64,
+    "diagnostics": {
+      "pair_radius_mean": 0.07650265097618103,
+      "pair_radius_p95": 0.15778154134750366,
+      "pair_radius_max": 0.4344874322414398,
+      "boundary_fraction_gt_0_9": 0.0,
+      "mean_hyperbolic_layer_step": 0.07647760212421417,
+      "mean_abs_phase_step": 0.5018414258956909
+    },
+    "samples": {
+      "a cat": " ..............\n ................   #\n  .................. ........\n ..+.#++.......................\n   ++++++++++++++++++.............\n    ............................\n.                                   .\n ..                    .             ..\n                   ..................",
+      "a dragon": "       .\n     +@##+\n    .#+..\n   ....+++#+\n  ..........\n\n  ......\n  ..\n .",
+      "a castle": "                  .+.\n                 .###.\n              ...#@#@#++. .#+#+.\n          ...+##@@@@##########++.\n          .........+++++++++++++..\n                            .....\n                           ....",
+      "a robot": "   .\n..    ...  .\n ..                  ...\n ......             .....................\n ....           ..++++++++........    .\n  ..++............. ..............+++.\n  ................              .....\n                                  .."
+    }
+  }
+]

@@ -1,0 +1,58 @@
+<!doctype html><html><head><meta charset=utf-8><title>coherence journey — distance & parallax</title><style>
+ body{background:#0c0d10;color:#cdd2da;font:13px/1.55 ui-monospace,Menlo,monospace;margin:0;padding:28px;max-width:840px}
+ h1{font-size:18px;margin:0 0 4px} h2{font-size:14px;color:#9aa0aa;margin:26px 0 8px}
+ .sub{color:#7d828c;max-width:780px;margin-bottom:14px;line-height:1.6}
+ .key{padding:11px 14px;border-radius:8px;margin:14px 0;background:#13211f;border:1px solid #2a5b53;color:#7fe0c8}
+ .leg span{margin-right:18px} .sw{display:inline-block;width:11px;height:11px;border-radius:2px;vertical-align:middle;margin-right:5px}
+ .parallax{display:flex;gap:14px;align-items:flex-end;height:84px;margin:6px 0}
+ .pb{display:flex;flex-direction:column;align-items:center;justify-content:flex-end}
+ .pbar{width:34px;background:#3ddc84;border-radius:3px 3px 0 0} .pl{color:#7d828c;font-size:10px;margin-top:5px;text-align:center}
+ pre{background:#000;padding:8px;border-radius:5px;color:#9fe6c0;font-size:7px;line-height:1.0;white-space:pre;overflow:auto;max-height:260px}
+ code{color:#f5c451} b{color:#cdd2da}
+</style></head><body>
+<h1>coherence journey — platonic coherence as a function of distance & parallax</h1>
+<div class=sub>The RL agent renders the object from its own viewpoint; each frame is embedded with
+<code>gemini-embedding-2-preview</code> and scored as platonic coherence in the agent's OWN pipeline:
+cos(view, real-cat anchor) − cos(view, real-elephant anchor), where the anchors are the agent's
+highest-resolution (cols 300) views of real high-signal line-art objects. <b>Distance</b> =
+depth → cols = detail/z (resolution). <b>Parallax</b> = lateral offset x. Measured on the frames the
+agent actually sees — not the source photo. 21 Gemini calls (rest cached).</div>
+<div class=leg><span><i class=sw style='background:#3ddc84'></i>control world (hand-drawn line art)</span>
+<span><i class=sw style='background:#e0524d'></i>generator world (char-LM, viewed from distance)</span></div>
+<svg viewBox='0 0 720 300' width='100%' style='max-width:720px'>
+      <rect x='40' y='14' width='303' height='250' fill='#f0a33018' stroke='#f0a33055' stroke-dasharray='3,3'/><text x='191' y='26' fill='#f0a330' font-size='10' text-anchor='middle'>resolution cliff (cols 200→100)</text>
+      <path d='M52.0,66.6 L144.9,14.0 L237.7,102.4 L330.6,58.6 L423.4,82.9 L516.3,159.4 L609.1,136.9 L702.0,180.6' fill='none' stroke='#3ddc84' stroke-width='2'/>
+      <path d='M52.0,78.7 L144.9,136.5 L237.7,128.7 L330.6,161.3 L423.4,215.5 L516.3,243.6 L609.1,264.0 L702.0,249.1' fill='none' stroke='#e0524d' stroke-width='2'/><circle cx='52.0' cy='66.6' r='3.5' fill='#3ddc84'/><circle cx='52.0' cy='78.7' r='3.5' fill='#e0524d'/><circle cx='144.9' cy='14.0' r='3.5' fill='#3ddc84'/><circle cx='144.9' cy='136.5' r='3.5' fill='#e0524d'/><circle cx='237.7' cy='102.4' r='3.5' fill='#3ddc84'/><circle cx='237.7' cy='128.7' r='3.5' fill='#e0524d'/><circle cx='330.6' cy='58.6' r='3.5' fill='#3ddc84'/><circle cx='330.6' cy='161.3' r='3.5' fill='#e0524d'/><circle cx='423.4' cy='82.9' r='3.5' fill='#3ddc84'/><circle cx='423.4' cy='215.5' r='3.5' fill='#e0524d'/><circle cx='516.3' cy='159.4' r='3.5' fill='#3ddc84'/><circle cx='516.3' cy='243.6' r='3.5' fill='#e0524d'/><circle cx='609.1' cy='136.9' r='3.5' fill='#3ddc84'/><circle cx='609.1' cy='264.0' r='3.5' fill='#e0524d'/><circle cx='702.0' cy='180.6' r='3.5' fill='#3ddc84'/><circle cx='702.0' cy='249.1' r='3.5' fill='#e0524d'/><text x='52' y='279' fill='#7d828c' font-size='10' text-anchor='middle'>200</text><line x1='52' y1='264' x2='52' y2='268' stroke='#3a3f48'/><text x='145' y='279' fill='#7d828c' font-size='10' text-anchor='middle'>150</text><line x1='145' y1='264' x2='145' y2='268' stroke='#3a3f48'/><text x='238' y='279' fill='#7d828c' font-size='10' text-anchor='middle'>120</text><line x1='238' y1='264' x2='238' y2='268' stroke='#3a3f48'/><text x='331' y='279' fill='#7d828c' font-size='10' text-anchor='middle'>100</text><line x1='331' y1='264' x2='331' y2='268' stroke='#3a3f48'/><text x='423' y='279' fill='#7d828c' font-size='10' text-anchor='middle'>80</text><line x1='423' y1='264' x2='423' y2='268' stroke='#3a3f48'/><text x='516' y='279' fill='#7d828c' font-size='10' text-anchor='middle'>60</text><line x1='516' y1='264' x2='516' y2='268' stroke='#3a3f48'/><text x='609' y='279' fill='#7d828c' font-size='10' text-anchor='middle'>40</text><line x1='609' y1='264' x2='609' y2='268' stroke='#3a3f48'/><text x='702' y='279' fill='#7d828c' font-size='10' text-anchor='middle'>25</text><line x1='702' y1='264' x2='702' y2='268' stroke='#3a3f48'/>
+      <text x='52' y='294' fill='#7d828c' font-size='10'>distance →  (columns at depth; left = near/high-res, right = far/low-res)</text>
+    </svg>
+<div class=key>Control coherence peaks at <b>cols 150</b> (+0.025); across the
+cliff it falls +0.020 → +0.021 (cols 200→100). <b>Training signal:</b> mean control−generator gap <b>+0.008</b>, and <b>+0.006</b> inside the cliff — the deficit a coherence-trained generator must close, largest exactly where the agent's recognition is most fragile.</div>
+<h2>parallax — lateral viewpoint at cols 120 (just above the cliff)</h2>
+<div class=sub>Same object, same resolution, shifted sideways. Coherence spread across parallax =
+<b>0.007</b> — small, as expected for a pinhole translation: in this world distance is the
+dominant axis and parallax matters mainly through framing/clipping (the occlusion regime).</div>
+<div class=parallax><div class=pb><div class=pbar style='height:8px'></div><div class=pl>x=0.0<br>+0.002</div></div><div class=pb><div class=pbar style='height:11px'></div><div class=pl>x=1.1<br>+0.002</div></div><div class=pb><div class=pbar style='height:52px'></div><div class=pl>x=2.2<br>+0.009</div></div><div class=pb><div class=pbar style='height:8px'></div><div class=pl>x=3.3<br>+0.002</div></div><div class=pb><div class=pbar style='height:36px'></div><div class=pl>x=4.4<br>+0.006</div></div></div>
+<h2>peak control frame — what the agent sees at cols 150</h2>
+<pre>       .O :o                                 O..O   .o:::.                                                               
+       O.  oo                               O:  :O  ::  ::                                                               
+      O.    oo                             o:    :o ::  ::                                                               
+     o:      o.                           :o      o:.o..o:                                                               
+  ::            .:                    ..             :o.. .....                                                          
+ oO.             .                    o:              oo .o..:o                                                          
+:8.                   .:   .:.  .:.                   .8: o  .:                                                          
+ oo                                                   oo .o  .o                                                          
+ .o:                                                 :o.  :::::                                                          
+ .O:            ooo:                 ooo:            :O.  :::::                                                          
+.O:            :O .8                :8  8.            :O..o  .o                                                          
+.O:            .8.:O                .8.:8             :O..o  .:                                                          
+ :O.            .::.                 .::.            .O: .o...o                                                          
+  ..                      .   .                      ..   ::::.                                                          
+          .:.             O: Oo             .:.           o..::                                                          
+::::..:::..:oO:           .O.O            :Oo:..:::..::::.:  .o                                                          
+        . ::..             :8.             ..::   .    ...o  .o                                                          
+                                                          o::::                                                          
+     o.              o.    .o     ::              ::.::::.                                                               
+     .O.             .O    .O    :o              :O ::  ::                                                               
+      .O.             .O   .O   :O              :O  ::  ::                                                               
+       .O              :o  .O  .O     </pre>
+</body></html>

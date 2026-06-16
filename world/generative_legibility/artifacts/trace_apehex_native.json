@@ -1,0 +1,1860 @@
+{
+  "variant": "apehex_native",
+  "family": "apehex",
+  "seed": 19,
+  "success": true,
+  "steps": 24,
+  "touched_id": "cat-01",
+  "trace": [
+    {
+      "t": 0,
+      "action": null,
+      "reward": 0.0,
+      "event": "reset",
+      "observation": {
+        "goal": "touch the cat",
+        "frame": "                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7,_-~~~-,\u00b7\u00b7\u00b7\u00b7_-~~-_\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\n                                                              ,_-~~~-,    _-~~-_                    \n                                                             /        ^-_/      \\_    _-~-.         \n                                                           ||      /\\  ,          `-_/     \\        \n                                                           ||   /~^\\ '/  /~\\  /~\\   / \\_    \\       \n                                                             \\_/    }/  /        \\  \\ ,_\\    }      \n                                                                    Y  /  /~  /~  |  Y   \\   |      \n                                                                   /   | {Q) {Q)  |  |    \\_/       \n                                                                   |   \\  _===_  /   |              \n                                                                   /  >--{     }--<  \\              \n                                                                 /~       \\_._/       ~\\            \n                                                                /    *  *   Y    *      \\           \n                                                                |      * .: | :.*  *    |           \n                                                                \\    )--__==#==__--     /           \n                                                                 \\_      \\  \\  \\      ,/            \n                                                                   '~_    | |  }   ,~'              \n                                                                      \\   {___/   /                 \n                                                                       \\   ~~~   /                  \n                                                                       /\\._._._./\\                  \n                                                                      {    ^^^    }                 \n                                                                       ~-_______-~                  \n                                                                        /       \\                   \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    "
+      },
+      "privileged_state": {
+        "seed": 19,
+        "agent": {
+          "x": 0.0,
+          "z": 0.0,
+          "heading": -1.3234590778861925
+        },
+        "entities": [
+          {
+            "entity_id": "cat-01",
+            "label": "cat",
+            "x": 9.509828104197362,
+            "z": 4.686572094664111,
+            "radius": 0.85,
+            "provenance": {
+              "dataset": "apehex-ascii-art",
+              "source_id": "apehex:animals/232",
+              "path": "/media/ath/video/ascii-datasets/apehex-ascii-art/asciiart/train/animals.parquet",
+              "caption": "",
+              "labels": "Animals,Cats",
+              "content_sha256": "9ab9e5ea6ececd493b037c6471dac30167171622e1bf50579b88c494c39b2a9b",
+              "width": 59,
+              "height": 24
+            }
+          },
+          {
+            "entity_id": "amoeba-01",
+            "label": "amoeba on skateboard",
+            "x": 1.1316662121472303,
+            "z": 8.751833650452879,
+            "radius": 0.55,
+            "provenance": {
+              "dataset": "apehex-ascii-art",
+              "source_id": "apehex:animals/7#skateboarding",
+              "path": "/media/ath/video/ascii-datasets/apehex-ascii-art/asciiart/train/animals.parquet",
+              "caption": "ameoba skateboarding",
+              "labels": "Animals,Amoeba",
+              "content_sha256": "db960896edb0e7ff15103684bf5e360e7ec5b9f07bdd3287ad9b0701a4e01754",
+              "width": 13,
+              "height": 2
+            }
+          },
+          {
+            "entity_id": "dog-01",
+            "label": "dog",
+            "x": -7.42904004996493,
+            "z": 9.397512127984626,
+            "radius": 0.9,
+            "provenance": {
+              "dataset": "apehex-ascii-art",
+              "source_id": "apehex:animals/331",
+              "path": "/media/ath/video/ascii-datasets/apehex-ascii-art/asciiart/train/animals.parquet",
+              "caption": "Wayne by Keely",
+              "labels": "Animals,Dogs",
+              "content_sha256": "35fe0bf98fb70f7040021265d6887c1fba392ebf27d2d9f70ad4fae4551b908d",
+              "width": 34,
+              "height": 22
+            }
+          }
+        ],
+        "success": false,
+        "touched_id": null,
+        "done": false
+      }
+    },
+    {
+      "t": 1,
+      "action": "turn_right",
+      "reward": -0.01,
+      "event": "move",
+      "observation": {
+        "goal": "touch the cat",
+        "frame": "                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\n                                                                                                    \n                                                   ,_-~~O,    _O~-_                                 \n                                                  /       ^-_/     \\_   _-~-.                       \n                                                 |      O  ,         `-O     \\                      \n                                                 |   /~^:'/  /~: /~\\   :\\_    :                     \n                                                  \\_/   :/  /       \\  :,_\\   :                     \n                                                        :  /  /: /~  | :   \\  :                     \n                                                        :  O :OoOO: :: :    ::.                     \n                                                        : >--{    }--< :                            \n                                                      /~      \\:_/      ~\\                          \n                                                     /   *  *  :    *     \\                         \n                                                     |     * .:: :.*  *   |                         \n                                                     \\   )--__=O==__--    /                         \n                                                      ::::   :::  O   ::::                          \n                                                          \\   {O_/   /                              \n                                                           \\   O~   /                               \n                                                           /\\._:._./\\                               \n                                                          {    O^    }                              \n                                                           ~-__O___-~                               \n                                                            :      :                                \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    "
+      },
+      "privileged_state": {
+        "seed": 19,
+        "agent": {
+          "x": 0.0,
+          "z": 0.0,
+          "heading": -1.0616596900870432
+        },
+        "entities": [
+          {
+            "entity_id": "cat-01",
+            "label": "cat",
+            "x": 9.509828104197362,
+            "z": 4.686572094664111,
+            "radius": 0.85,
+            "provenance": {
+              "dataset": "apehex-ascii-art",
+              "source_id": "apehex:animals/232",
+              "path": "/media/ath/video/ascii-datasets/apehex-ascii-art/asciiart/train/animals.parquet",
+              "caption": "",
+              "labels": "Animals,Cats",
+              "content_sha256": "9ab9e5ea6ececd493b037c6471dac30167171622e1bf50579b88c494c39b2a9b",
+              "width": 59,
+              "height": 24
+            }
+          },
+          {
+            "entity_id": "amoeba-01",
+            "label": "amoeba on skateboard",
+            "x": 1.1316662121472303,
+            "z": 8.751833650452879,
+            "radius": 0.55,
+            "provenance": {
+              "dataset": "apehex-ascii-art",
+              "source_id": "apehex:animals/7#skateboarding",
+              "path": "/media/ath/video/ascii-datasets/apehex-ascii-art/asciiart/train/animals.parquet",
+              "caption": "ameoba skateboarding",
+              "labels": "Animals,Amoeba",
+              "content_sha256": "db960896edb0e7ff15103684bf5e360e7ec5b9f07bdd3287ad9b0701a4e01754",
+              "width": 13,
+              "height": 2
+            }
+          },
+          {
+            "entity_id": "dog-01",
+            "label": "dog",
+            "x": -7.42904004996493,
+            "z": 9.397512127984626,
+            "radius": 0.9,
+            "provenance": {
+              "dataset": "apehex-ascii-art",
+              "source_id": "apehex:animals/331",
+              "path": "/media/ath/video/ascii-datasets/apehex-ascii-art/asciiart/train/animals.parquet",
+              "caption": "Wayne by Keely",
+              "labels": "Animals,Dogs",
+              "content_sha256": "35fe0bf98fb70f7040021265d6887c1fba392ebf27d2d9f70ad4fae4551b908d",
+              "width": 34,
+              "height": 22
+            }
+          }
+        ],
+        "success": false,
+        "touched_id": null,
+        "done": false
+      }
+    },
+    {
+      "t": 2,
+      "action": "turn_right",
+      "reward": -0.01,
+      "event": "move",
+      "observation": {
+        "goal": "touch the cat",
+        "frame": "                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\n                                                                                                    \n                                                                                                    \n                                          ,_O~~-,   _O~-_                                           \n                                         /       O_/     \\:   _O-.                                  \n                                        |     /\\ :        :-_/    \\                                 \n                                        |   O^\\ ': /~: /~\\  / \\:   :                                \n                                         :::   O:.: :. :: : :::::  :                                \n                                              /  : {Q:{Q) :  |   \\_:                                \n                                              |  :  _O=_  :  |                                      \n                                              /  O-{    }-O  \\                                      \n                                            ::  : : ::::  .   ::                                    \n                                            :    : .:: :.* *   :                                    \n                                            :   )O__=O==__O    :                                    \n                                            :_     \\ :  \\     ,:                               .....\n                                              '~_   |:  }  ,~'                                 .....\n                                                 :  :OO:  :                                    .....\n                                                 :\\._:._./:                                    .....\n                                                 :   O^   :                                    .....\n                                                 :-__O___-:       ________________________ooooo=====\n                                                  :      :        ________________________ooooo=====\n                                                                  ________________________ooooo=====\n                                                                  ________________________ooooo=====\n                                                                  ________________________ooooo=====\n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    "
+      },
+      "privileged_state": {
+        "seed": 19,
+        "agent": {
+          "x": 0.0,
+          "z": 0.0,
+          "heading": -0.7998603022878941
+        },
+        "entities": [
+          {
+            "entity_id": "cat-01",
+            "label": "cat",
+            "x": 9.509828104197362,
+            "z": 4.686572094664111,
+            "radius": 0.85,
+            "provenance": {
+              "dataset": "apehex-ascii-art",
+              "source_id": "apehex:animals/232",
+              "path": "/media/ath/video/ascii-datasets/apehex-ascii-art/asciiart/train/animals.parquet",
+              "caption": "",
+              "labels": "Animals,Cats",
+              "content_sha256": "9ab9e5ea6ececd493b037c6471dac30167171622e1bf50579b88c494c39b2a9b",
+              "width": 59,
+              "height": 24
+            }
+          },
+          {
+            "entity_id": "amoeba-01",
+            "label": "amoeba on skateboard",
+            "x": 1.1316662121472303,
+            "z": 8.751833650452879,
+            "radius": 0.55,
+            "provenance": {
+              "dataset": "apehex-ascii-art",
+              "source_id": "apehex:animals/7#skateboarding",
+              "path": "/media/ath/video/ascii-datasets/apehex-ascii-art/asciiart/train/animals.parquet",
+              "caption": "ameoba skateboarding",
+              "labels": "Animals,Amoeba",
+              "content_sha256": "db960896edb0e7ff15103684bf5e360e7ec5b9f07bdd3287ad9b0701a4e01754",
+              "width": 13,
+              "height": 2
+            }
+          },
+          {
+            "entity_id": "dog-01",
+            "label": "dog",
+            "x": -7.42904004996493,
+            "z": 9.397512127984626,
+            "radius": 0.9,
+            "provenance": {
+              "dataset": "apehex-ascii-art",
+              "source_id": "apehex:animals/331",
+              "path": "/media/ath/video/ascii-datasets/apehex-ascii-art/asciiart/train/animals.parquet",
+              "caption": "Wayne by Keely",
+              "labels": "Animals,Dogs",
+              "content_sha256": "35fe0bf98fb70f7040021265d6887c1fba392ebf27d2d9f70ad4fae4551b908d",
+              "width": 34,
+              "height": 22
+            }
+          }
+        ],
+        "success": false,
+        "touched_id": null,
+        "done": false
+      }
+    },
+    {
+      "t": 3,
+      "action": "turn_right",
+      "reward": -0.01,
+      "event": "move",
+      "observation": {
+        "goal": "touch the cat",
+        "frame": "                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\n                                                                                                    \n                                                                                                    \n                                  ,_O~~-,   _O~-_                                                   \n                                 /       O_/     \\:   _O-.                                          \n                                |     /\\ :        :-_/    \\                                         \n                                |   O^\\ ': /~: /~\\  / \\:   :                                        \n                                 :::   O:.: :. :: : :::::  :                                        \n                                      /  : {Q:{Q) :  |   \\_:                                        \n                                      |  :  _O=_  :  |                                              \n                                      /  O-{    }-O  \\                                              \n                                    ::  : : ::::  .   ::                                            \n                                    :    : .:: :.* *   :                                            \n                                    :   )O__=O==__O    :                                            \n                                    :_     \\ :  \\     ,:                                            \n                                      '~_   |:  }  ,~'                                              \n                                         :  :OO:  :                          ...                    \n                                         :\\._:._./:                          ...                    \n                                         :   O^   :                          ...                    \n                                         :-__O___-:                          ...                    \n                                          :      :    ___________________oooo===oooo_______________ \n                                                      ___________________oooo===oooo_______________ \n                                                      ___________________oooo===oooo_______________ \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    "
+      },
+      "privileged_state": {
+        "seed": 19,
+        "agent": {
+          "x": 0.0,
+          "z": 0.0,
+          "heading": -0.5380609144887449
+        },
+        "entities": [
+          {
+            "entity_id": "cat-01",
+            "label": "cat",
+            "x": 9.509828104197362,
+            "z": 4.686572094664111,
+            "radius": 0.85,
+            "provenance": {
+              "dataset": "apehex-ascii-art",
+              "source_id": "apehex:animals/232",
+              "path": "/media/ath/video/ascii-datasets/apehex-ascii-art/asciiart/train/animals.parquet",
+              "caption": "",
+              "labels": "Animals,Cats",
+              "content_sha256": "9ab9e5ea6ececd493b037c6471dac30167171622e1bf50579b88c494c39b2a9b",
+              "width": 59,
+              "height": 24
+            }
+          },
+          {
+            "entity_id": "amoeba-01",
+            "label": "amoeba on skateboard",
+            "x": 1.1316662121472303,
+            "z": 8.751833650452879,
+            "radius": 0.55,
+            "provenance": {
+              "dataset": "apehex-ascii-art",
+              "source_id": "apehex:animals/7#skateboarding",
+              "path": "/media/ath/video/ascii-datasets/apehex-ascii-art/asciiart/train/animals.parquet",
+              "caption": "ameoba skateboarding",
+              "labels": "Animals,Amoeba",
+              "content_sha256": "db960896edb0e7ff15103684bf5e360e7ec5b9f07bdd3287ad9b0701a4e01754",
+              "width": 13,
+              "height": 2
+            }
+          },
+          {
+            "entity_id": "dog-01",
+            "label": "dog",
+            "x": -7.42904004996493,
+            "z": 9.397512127984626,
+            "radius": 0.9,
+            "provenance": {
+              "dataset": "apehex-ascii-art",
+              "source_id": "apehex:animals/331",
+              "path": "/media/ath/video/ascii-datasets/apehex-ascii-art/asciiart/train/animals.parquet",
+              "caption": "Wayne by Keely",
+              "labels": "Animals,Dogs",
+              "content_sha256": "35fe0bf98fb70f7040021265d6887c1fba392ebf27d2d9f70ad4fae4551b908d",
+              "width": 34,
+              "height": 22
+            }
+          }
+        ],
+        "success": false,
+        "touched_id": null,
+        "done": false
+      }
+    },
+    {
+      "t": 4,
+      "action": "turn_right",
+      "reward": -0.01,
+      "event": "move",
+      "observation": {
+        "goal": "touch the cat",
+        "frame": "                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\n                                                                                                    \n                       ,_-~~O,    _O~-_                                                             \n                      /       ^-_/     \\_   _-~-.                                                   \n                     |      O  ,         `-O     \\                                                  \n                     |   /~^:'/  /~: /~\\   :\\_    :                                                 \n                      \\_/   :/  /       \\  :,_\\   :                                                 \n                            :  /  /: /~  | :   \\  :                                                 \n                            :  O :OoOO: :: :    ::.                                                 \n                            : >--{    }--< :                                                        \n                          /~      \\:_/      ~\\                                                      \n                         /   *  *  :    *     \\                                                     \n                         |     * .:: :.*  *   |                                                     \n                         \\   )--__=O==__--    /                                                     \n                          ::::   :::  O   ::::                                                      \n                              \\   {O_/   /                                                          \n                               \\   O~   /                                                           \n                               /\\._:._./\\                        ....                               \n                              {    O^    }                       ....                               \n                               ~-__O___-~                        ....                               \n                                :      :      ________________ooo====ooo____________                \n                                              ________________ooo====ooo____________                \n                                              ________________ooo====ooo____________                \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    "
+      },
+      "privileged_state": {
+        "seed": 19,
+        "agent": {
+          "x": 0.0,
+          "z": 0.0,
+          "heading": -0.27626152668959536
+        },
+        "entities": [
+          {
+            "entity_id": "cat-01",
+            "label": "cat",
+            "x": 9.509828104197362,
+            "z": 4.686572094664111,
+            "radius": 0.85,
+            "provenance": {
+              "dataset": "apehex-ascii-art",
+              "source_id": "apehex:animals/232",
+              "path": "/media/ath/video/ascii-datasets/apehex-ascii-art/asciiart/train/animals.parquet",
+              "caption": "",
+              "labels": "Animals,Cats",
+              "content_sha256": "9ab9e5ea6ececd493b037c6471dac30167171622e1bf50579b88c494c39b2a9b",
+              "width": 59,
+              "height": 24
+            }
+          },
+          {
+            "entity_id": "amoeba-01",
+            "label": "amoeba on skateboard",
+            "x": 1.1316662121472303,
+            "z": 8.751833650452879,
+            "radius": 0.55,
+            "provenance": {
+              "dataset": "apehex-ascii-art",
+              "source_id": "apehex:animals/7#skateboarding",
+              "path": "/media/ath/video/ascii-datasets/apehex-ascii-art/asciiart/train/animals.parquet",
+              "caption": "ameoba skateboarding",
+              "labels": "Animals,Amoeba",
+              "content_sha256": "db960896edb0e7ff15103684bf5e360e7ec5b9f07bdd3287ad9b0701a4e01754",
+              "width": 13,
+              "height": 2
+            }
+          },
+          {
+            "entity_id": "dog-01",
+            "label": "dog",
+            "x": -7.42904004996493,
+            "z": 9.397512127984626,
+            "radius": 0.9,
+            "provenance": {
+              "dataset": "apehex-ascii-art",
+              "source_id": "apehex:animals/331",
+              "path": "/media/ath/video/ascii-datasets/apehex-ascii-art/asciiart/train/animals.parquet",
+              "caption": "Wayne by Keely",
+              "labels": "Animals,Dogs",
+              "content_sha256": "35fe0bf98fb70f7040021265d6887c1fba392ebf27d2d9f70ad4fae4551b908d",
+              "width": 34,
+              "height": 22
+            }
+          }
+        ],
+        "success": false,
+        "touched_id": null,
+        "done": false
+      }
+    },
+    {
+      "t": 5,
+      "action": "turn_right",
+      "reward": -0.01,
+      "event": "move",
+      "observation": {
+        "goal": "touch the cat",
+        "frame": "                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7,_-~~~-,\u00b7\u00b7\u00b7\u00b7_-~~-_\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\n         ,_-~~~-,    _-~~-_                                                                         \n        /        ^-_/      \\_    _-~-.                                                              \n      ||      /\\  ,          `-_/     \\                                                             \n      ||   /~^\\ '/  /~\\  /~\\   / \\_    \\                                                            \n        \\_/    }/  /        \\  \\ ,_\\    }                                                           \n               Y  /  /~  /~  |  Y   \\   |                                                           \n              /   | {Q) {Q)  |  |    \\_/                                                            \n              |   \\  _===_  /   |                                                                   \n              /  >--{     }--<  \\                                                                   \n            /~       \\_._/       ~\\                                                                 \n           /    *  *   Y    *      \\                                                                \n           |      * .: | :.*  *    |                                                                \n           \\    )--__==#==__--     /                                                                \n            \\_      \\  \\  \\      ,/                                                                 \n              '~_    | |  }   ,~'                                                                   \n                 \\   {___/   /                         ...                                          \n                  \\   ~~~   /                          ...                                          \n                  /\\._._._./\\                          ...                                          \n                 {    ^^^    }       _______________ooo===ooo____________                           \n                  ~-_______-~        _______________ooo===ooo____________                           \n                   /       \\         _______________ooo===ooo____________                           \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    "
+      },
+      "privileged_state": {
+        "seed": 19,
+        "agent": {
+          "x": 0.0,
+          "z": 0.0,
+          "heading": -0.014462138890445786
+        },
+        "entities": [
+          {
+            "entity_id": "cat-01",
+            "label": "cat",
+            "x": 9.509828104197362,
+            "z": 4.686572094664111,
+            "radius": 0.85,
+            "provenance": {
+              "dataset": "apehex-ascii-art",
+              "source_id": "apehex:animals/232",
+              "path": "/media/ath/video/ascii-datasets/apehex-ascii-art/asciiart/train/animals.parquet",
+              "caption": "",
+              "labels": "Animals,Cats",
+              "content_sha256": "9ab9e5ea6ececd493b037c6471dac30167171622e1bf50579b88c494c39b2a9b",
+              "width": 59,
+              "height": 24
+            }
+          },
+          {
+            "entity_id": "amoeba-01",
+            "label": "amoeba on skateboard",
+            "x": 1.1316662121472303,
+            "z": 8.751833650452879,
+            "radius": 0.55,
+            "provenance": {
+              "dataset": "apehex-ascii-art",
+              "source_id": "apehex:animals/7#skateboarding",
+              "path": "/media/ath/video/ascii-datasets/apehex-ascii-art/asciiart/train/animals.parquet",
+              "caption": "ameoba skateboarding",
+              "labels": "Animals,Amoeba",
+              "content_sha256": "db960896edb0e7ff15103684bf5e360e7ec5b9f07bdd3287ad9b0701a4e01754",
+              "width": 13,
+              "height": 2
+            }
+          },
+          {
+            "entity_id": "dog-01",
+            "label": "dog",
+            "x": -7.42904004996493,
+            "z": 9.397512127984626,
+            "radius": 0.9,
+            "provenance": {
+              "dataset": "apehex-ascii-art",
+              "source_id": "apehex:animals/331",
+              "path": "/media/ath/video/ascii-datasets/apehex-ascii-art/asciiart/train/animals.parquet",
+              "caption": "Wayne by Keely",
+              "labels": "Animals,Dogs",
+              "content_sha256": "35fe0bf98fb70f7040021265d6887c1fba392ebf27d2d9f70ad4fae4551b908d",
+              "width": 34,
+              "height": 22
+            }
+          }
+        ],
+        "success": false,
+        "touched_id": null,
+        "done": false
+      }
+    },
+    {
+      "t": 6,
+      "action": "turn_right",
+      "reward": -0.01,
+      "event": "move",
+      "observation": {
+        "goal": "touch the cat",
+        "frame": "                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n  _--~~--_                                                                                          \n  _--~~--_                                                                                          \n_/        \\__     _--~-..                                                                           \n             `-__/       \\                                                                          \n /~\\\\  //~\\    // \\__     \\                                                                         \n\u00b7/~\\\\\u00b7\u00b7//~\\\u00b7\u00b7\u00b7\u00b7//\u00b7\\__\u00b7\u00b7\u00b7\u00b7\u00b7\\\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\n/          \\\\  \\\\ ,__\\     }                                                                        \n  /~~  //~   |   Y    \\    |                                                                        \n {Q)) {QQ)   |   |     \\\\_/                                       :~-.:                             \n {Q)) {QQ)   |   |     \\\\_/                                       : :.Oo._      ___O___O----O-__O___\n  _====__  //    |                                                 : ::`?8Oooo~O.:::::::..::::::::::\n-{       }---<   \\                                                 :  :: `O8P .::...        ......::\n  \\__._//         ~\\\\                                               .. :::.: .:.            ..:::...\n  \\__._//         ~\\\\                                                ` :' ... .  .::::.    . .::::::\n*    Y     **        \\                                                :.   ____:::::::. . . ...:::::\n .:  | ::.*   *      |                                               :.. `o    O-::::.. ........::::\n__===#===__---       /                                               `::. O   (O  \\o::.::.:.:::::d/ \n__===#===__---       /                                                ::::.::.:o:::O::::::::::::OO::\n \\   \\   \\        ,//                                                 :.::::::::...:~~ ::::::::~O:::\n  |  |   }    ,~~'                                                     `..:::::::::  .  ....:::   ::\n  {____//    /                                                           ` .::::::   .     .:::.   :\n  {____//    /                                ...                         :._ .::   .       ::::    \n   ~~~~    //                                 ...                            ::.:   :::     ::oo.   \n\\._.._.__./\\\\                                 ...                      ..-O~~~-o+:: ~~^O..::oP^~:::+\n   ^^^^      }              _______________ooo===ooo____________         _O....O`+::.   `~8~:   :::+\n   ^^^^      }              _______________ooo===ooo____________       ~~  __..O-`_o: _Ogd8bO__ o=_'\n-_________-~~               _______________ooo===ooo____________        -~O  _.O~~`:~~~O~~~~O~~~O-' \n/         \\                                                               .::          :::::::  . ::\n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    "
+      },
+      "privileged_state": {
+        "seed": 19,
+        "agent": {
+          "x": 0.0,
+          "z": 0.0,
+          "heading": 0.2473372489087038
+        },
+        "entities": [
+          {
+            "entity_id": "cat-01",
+            "label": "cat",
+            "x": 9.509828104197362,
+            "z": 4.686572094664111,
+            "radius": 0.85,
+            "provenance": {
+              "dataset": "apehex-ascii-art",
+              "source_id": "apehex:animals/232",
+              "path": "/media/ath/video/ascii-datasets/apehex-ascii-art/asciiart/train/animals.parquet",
+              "caption": "",
+              "labels": "Animals,Cats",
+              "content_sha256": "9ab9e5ea6ececd493b037c6471dac30167171622e1bf50579b88c494c39b2a9b",
+              "width": 59,
+              "height": 24
+            }
+          },
+          {
+            "entity_id": "amoeba-01",
+            "label": "amoeba on skateboard",
+            "x": 1.1316662121472303,
+            "z": 8.751833650452879,
+            "radius": 0.55,
+            "provenance": {
+              "dataset": "apehex-ascii-art",
+              "source_id": "apehex:animals/7#skateboarding",
+              "path": "/media/ath/video/ascii-datasets/apehex-ascii-art/asciiart/train/animals.parquet",
+              "caption": "ameoba skateboarding",
+              "labels": "Animals,Amoeba",
+              "content_sha256": "db960896edb0e7ff15103684bf5e360e7ec5b9f07bdd3287ad9b0701a4e01754",
+              "width": 13,
+              "height": 2
+            }
+          },
+          {
+            "entity_id": "dog-01",
+            "label": "dog",
+            "x": -7.42904004996493,
+            "z": 9.397512127984626,
+            "radius": 0.9,
+            "provenance": {
+              "dataset": "apehex-ascii-art",
+              "source_id": "apehex:animals/331",
+              "path": "/media/ath/video/ascii-datasets/apehex-ascii-art/asciiart/train/animals.parquet",
+              "caption": "Wayne by Keely",
+              "labels": "Animals,Dogs",
+              "content_sha256": "35fe0bf98fb70f7040021265d6887c1fba392ebf27d2d9f70ad4fae4551b908d",
+              "width": 34,
+              "height": 22
+            }
+          }
+        ],
+        "success": false,
+        "touched_id": null,
+        "done": false
+      }
+    },
+    {
+      "t": 7,
+      "action": "turn_right",
+      "reward": -0.01,
+      "event": "move",
+      "observation": {
+        "goal": "touch the cat",
+        "frame": "                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                      :O.:                               _:o        \n                                                      ..:ooo::::::ooooo::oooooooo.::::o:oo..        \n                                                       . :::?8P ::..      .....:::: O8O :: .        \n                                                        . :: : ..         ..:::...::.:.:: .         \n                                                        :.:. .::..::::     .:::::::oo  :.:.         \n                                                        :..:::  O-:::.  .....::::O:  ~:.::.         \n                                                        :::.::::o .O::::::::::oo .O ::::::.         \n                                                         :::::. O^O8O.:::::::o88PO..:::::'          \n                                                         .:.::::::: :: ...:::::::::::::o:           \n                                                           . .o.::        :::.  .::::O.             \n                                     ...                       O :        :::.   .O'                \n                                     ...                   .::::::. :Oo: .:oOO .:::::::             \n                                     ...                   :_:..O`o::   OO'   ::+O:.._O             \n                  ________________ooo===ooo____________   :o::::OOOO::OOOOOOO:OO:Oo.o::O.           \n                  ________________ooo===ooo____________      ::       .:::::  :.::. .:.             \n                  ________________ooo===ooo____________                                             \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    "
+      },
+      "privileged_state": {
+        "seed": 19,
+        "agent": {
+          "x": 0.0,
+          "z": 0.0,
+          "heading": 0.5091366367078534
+        },
+        "entities": [
+          {
+            "entity_id": "cat-01",
+            "label": "cat",
+            "x": 9.509828104197362,
+            "z": 4.686572094664111,
+            "radius": 0.85,
+            "provenance": {
+              "dataset": "apehex-ascii-art",
+              "source_id": "apehex:animals/232",
+              "path": "/media/ath/video/ascii-datasets/apehex-ascii-art/asciiart/train/animals.parquet",
+              "caption": "",
+              "labels": "Animals,Cats",
+              "content_sha256": "9ab9e5ea6ececd493b037c6471dac30167171622e1bf50579b88c494c39b2a9b",
+              "width": 59,
+              "height": 24
+            }
+          },
+          {
+            "entity_id": "amoeba-01",
+            "label": "amoeba on skateboard",
+            "x": 1.1316662121472303,
+            "z": 8.751833650452879,
+            "radius": 0.55,
+            "provenance": {
+              "dataset": "apehex-ascii-art",
+              "source_id": "apehex:animals/7#skateboarding",
+              "path": "/media/ath/video/ascii-datasets/apehex-ascii-art/asciiart/train/animals.parquet",
+              "caption": "ameoba skateboarding",
+              "labels": "Animals,Amoeba",
+              "content_sha256": "db960896edb0e7ff15103684bf5e360e7ec5b9f07bdd3287ad9b0701a4e01754",
+              "width": 13,
+              "height": 2
+            }
+          },
+          {
+            "entity_id": "dog-01",
+            "label": "dog",
+            "x": -7.42904004996493,
+            "z": 9.397512127984626,
+            "radius": 0.9,
+            "provenance": {
+              "dataset": "apehex-ascii-art",
+              "source_id": "apehex:animals/331",
+              "path": "/media/ath/video/ascii-datasets/apehex-ascii-art/asciiart/train/animals.parquet",
+              "caption": "Wayne by Keely",
+              "labels": "Animals,Dogs",
+              "content_sha256": "35fe0bf98fb70f7040021265d6887c1fba392ebf27d2d9f70ad4fae4551b908d",
+              "width": 34,
+              "height": 22
+            }
+          }
+        ],
+        "success": false,
+        "touched_id": null,
+        "done": false
+      }
+    },
+    {
+      "t": 8,
+      "action": "turn_right",
+      "reward": -0.01,
+      "event": "move",
+      "observation": {
+        "goal": "touch the cat",
+        "frame": "                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                              :O:                           ::o                     \n                                              ..:o:o::::ooooo:ooooooo:.:::Ooo..                     \n                                               . :.:O.::.       .....::.oo:::.                      \n                                                ..o. ..  .:.   . ::::..:. .: .                      \n                                                .. .:::o:::.  ....:::oo::.:.:                       \n                                                :::.:.O: o:::::::::o. o::::::.                      \n                                                :::::.:~O8O.::::::o8O^:.::::o                       \n                         ....                    ::::::::.:. ..::::.:::::::o.                       \n                         ....                      ..::::      .::.  ::::::                         \n                         ....                        .... ::   .:::  .::                            \n                         ....                      Oo:ooo:::::oo::::oOo::OO                         \n   ___________________ooo====ooo_______________  .O::::OOO:oOOOOOO:OoOO:o::o                        \n   ___________________ooo====ooo_______________     :.      :::::. .::...:                          \n   ___________________ooo====ooo_______________                                                     \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    "
+      },
+      "privileged_state": {
+        "seed": 19,
+        "agent": {
+          "x": 0.0,
+          "z": 0.0,
+          "heading": 0.7709360245070025
+        },
+        "entities": [
+          {
+            "entity_id": "cat-01",
+            "label": "cat",
+            "x": 9.509828104197362,
+            "z": 4.686572094664111,
+            "radius": 0.85,
+            "provenance": {
+              "dataset": "apehex-ascii-art",
+              "source_id": "apehex:animals/232",
+              "path": "/media/ath/video/ascii-datasets/apehex-ascii-art/asciiart/train/animals.parquet",
+              "caption": "",
+              "labels": "Animals,Cats",
+              "content_sha256": "9ab9e5ea6ececd493b037c6471dac30167171622e1bf50579b88c494c39b2a9b",
+              "width": 59,
+              "height": 24
+            }
+          },
+          {
+            "entity_id": "amoeba-01",
+            "label": "amoeba on skateboard",
+            "x": 1.1316662121472303,
+            "z": 8.751833650452879,
+            "radius": 0.55,
+            "provenance": {
+              "dataset": "apehex-ascii-art",
+              "source_id": "apehex:animals/7#skateboarding",
+              "path": "/media/ath/video/ascii-datasets/apehex-ascii-art/asciiart/train/animals.parquet",
+              "caption": "ameoba skateboarding",
+              "labels": "Animals,Amoeba",
+              "content_sha256": "db960896edb0e7ff15103684bf5e360e7ec5b9f07bdd3287ad9b0701a4e01754",
+              "width": 13,
+              "height": 2
+            }
+          },
+          {
+            "entity_id": "dog-01",
+            "label": "dog",
+            "x": -7.42904004996493,
+            "z": 9.397512127984626,
+            "radius": 0.9,
+            "provenance": {
+              "dataset": "apehex-ascii-art",
+              "source_id": "apehex:animals/331",
+              "path": "/media/ath/video/ascii-datasets/apehex-ascii-art/asciiart/train/animals.parquet",
+              "caption": "Wayne by Keely",
+              "labels": "Animals,Dogs",
+              "content_sha256": "35fe0bf98fb70f7040021265d6887c1fba392ebf27d2d9f70ad4fae4551b908d",
+              "width": 34,
+              "height": 22
+            }
+          }
+        ],
+        "success": false,
+        "touched_id": null,
+        "done": false
+      }
+    },
+    {
+      "t": 9,
+      "action": "turn_right",
+      "reward": -0.01,
+      "event": "move",
+      "observation": {
+        "goal": "touch the cat",
+        "frame": "                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                     :O:                         ::o                                \n                                     ..:oo::::ooooo:ooooooo.:::ooo..                                \n                                      . ::oo.:.       .....::.O:::.                                 \n                                       ..: ..  .:.   ..::::..:. : .                                 \n                                       ....::o::::  ....:::o:::..:                                  \n                                       ::.:::o :o::::::::O..O.::::.                                 \n                                       ::::. OO88:::::::O8OO.::::o                                  \n       .....                            :.::::::.: ..::::.::::::o.                                  \n       .....                             ..:.::      .::   :::o.                                    \n       .....                                :..  :.  .:o.  ::.                                      \n       .....                             :O::oo:.:::oo::::ooo:oO                                    \n       .....                            .o:::OOOo:OOOOOooOoOo:::o                                   \n___oooo=====oooo___________________       .:      .:::: . ::. :.                                    \n___oooo=====oooo___________________                                                                 \n___oooo=====oooo___________________                                                                 \n___oooo=====oooo___________________                                                                 \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    "
+      },
+      "privileged_state": {
+        "seed": 19,
+        "agent": {
+          "x": 0.0,
+          "z": 0.0,
+          "heading": 1.0327354123061516
+        },
+        "entities": [
+          {
+            "entity_id": "cat-01",
+            "label": "cat",
+            "x": 9.509828104197362,
+            "z": 4.686572094664111,
+            "radius": 0.85,
+            "provenance": {
+              "dataset": "apehex-ascii-art",
+              "source_id": "apehex:animals/232",
+              "path": "/media/ath/video/ascii-datasets/apehex-ascii-art/asciiart/train/animals.parquet",
+              "caption": "",
+              "labels": "Animals,Cats",
+              "content_sha256": "9ab9e5ea6ececd493b037c6471dac30167171622e1bf50579b88c494c39b2a9b",
+              "width": 59,
+              "height": 24
+            }
+          },
+          {
+            "entity_id": "amoeba-01",
+            "label": "amoeba on skateboard",
+            "x": 1.1316662121472303,
+            "z": 8.751833650452879,
+            "radius": 0.55,
+            "provenance": {
+              "dataset": "apehex-ascii-art",
+              "source_id": "apehex:animals/7#skateboarding",
+              "path": "/media/ath/video/ascii-datasets/apehex-ascii-art/asciiart/train/animals.parquet",
+              "caption": "ameoba skateboarding",
+              "labels": "Animals,Amoeba",
+              "content_sha256": "db960896edb0e7ff15103684bf5e360e7ec5b9f07bdd3287ad9b0701a4e01754",
+              "width": 13,
+              "height": 2
+            }
+          },
+          {
+            "entity_id": "dog-01",
+            "label": "dog",
+            "x": -7.42904004996493,
+            "z": 9.397512127984626,
+            "radius": 0.9,
+            "provenance": {
+              "dataset": "apehex-ascii-art",
+              "source_id": "apehex:animals/331",
+              "path": "/media/ath/video/ascii-datasets/apehex-ascii-art/asciiart/train/animals.parquet",
+              "caption": "Wayne by Keely",
+              "labels": "Animals,Dogs",
+              "content_sha256": "35fe0bf98fb70f7040021265d6887c1fba392ebf27d2d9f70ad4fae4551b908d",
+              "width": 34,
+              "height": 22
+            }
+          }
+        ],
+        "success": false,
+        "touched_id": null,
+        "done": false
+      }
+    },
+    {
+      "t": 10,
+      "action": "forward",
+      "reward": -0.01,
+      "event": "move",
+      "observation": {
+        "goal": "touch the cat",
+        "frame": "                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                    :O:                           ::o                               \n                                    ..:o:o::::ooooo:ooooooo:.:::Ooo..                               \n                                     . :.:O.::.       .....::.oo:::.                                \n                                      ..o. ..  .:.   . ::::..:. .: .                                \n                                      .. .:::o:::.  ....:::oo::.:.:                                 \n ......                               :::.:.O: o:::::::::o. o::::::.                                \n ......                               :::::.:~O8O.::::::o8O^:.::::o                                 \n ......                                ::::::::.:. ..::::.:::::::o.                                 \n ......                                  ..::::      .::.  ::::::                                   \n ......                                    .... ::   .:::  .::                                      \n ......                                  Oo:ooo:::::oo::::oOo::OO                                   \no======ooooo_____________________      .O::::OOO:oOOOOOO:OoOO:o::o                                  \no======ooooo_____________________         :.      :::::. .::...:                                    \no======ooooo_____________________                                                                   \no======ooooo_____________________                                                                   \no======ooooo_____________________                                                                   \n                                                                                                    \n                                                                                                    \n                                                                                                    "
+      },
+      "privileged_state": {
+        "seed": 19,
+        "agent": {
+          "x": 0.5581576142199884,
+          "z": 0.3331067061592286,
+          "heading": 1.0327354123061516
+        },
+        "entities": [
+          {
+            "entity_id": "cat-01",
+            "label": "cat",
+            "x": 9.509828104197362,
+            "z": 4.686572094664111,
+            "radius": 0.85,
+            "provenance": {
+              "dataset": "apehex-ascii-art",
+              "source_id": "apehex:animals/232",
+              "path": "/media/ath/video/ascii-datasets/apehex-ascii-art/asciiart/train/animals.parquet",
+              "caption": "",
+              "labels": "Animals,Cats",
+              "content_sha256": "9ab9e5ea6ececd493b037c6471dac30167171622e1bf50579b88c494c39b2a9b",
+              "width": 59,
+              "height": 24
+            }
+          },
+          {
+            "entity_id": "amoeba-01",
+            "label": "amoeba on skateboard",
+            "x": 1.1316662121472303,
+            "z": 8.751833650452879,
+            "radius": 0.55,
+            "provenance": {
+              "dataset": "apehex-ascii-art",
+              "source_id": "apehex:animals/7#skateboarding",
+              "path": "/media/ath/video/ascii-datasets/apehex-ascii-art/asciiart/train/animals.parquet",
+              "caption": "ameoba skateboarding",
+              "labels": "Animals,Amoeba",
+              "content_sha256": "db960896edb0e7ff15103684bf5e360e7ec5b9f07bdd3287ad9b0701a4e01754",
+              "width": 13,
+              "height": 2
+            }
+          },
+          {
+            "entity_id": "dog-01",
+            "label": "dog",
+            "x": -7.42904004996493,
+            "z": 9.397512127984626,
+            "radius": 0.9,
+            "provenance": {
+              "dataset": "apehex-ascii-art",
+              "source_id": "apehex:animals/331",
+              "path": "/media/ath/video/ascii-datasets/apehex-ascii-art/asciiart/train/animals.parquet",
+              "caption": "Wayne by Keely",
+              "labels": "Animals,Dogs",
+              "content_sha256": "35fe0bf98fb70f7040021265d6887c1fba392ebf27d2d9f70ad4fae4551b908d",
+              "width": 34,
+              "height": 22
+            }
+          }
+        ],
+        "success": false,
+        "touched_id": null,
+        "done": false
+      }
+    },
+    {
+      "t": 11,
+      "action": "forward",
+      "reward": -0.01,
+      "event": "move",
+      "observation": {
+        "goal": "touch the cat",
+        "frame": "                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                   :O.:                             _:o                             \n                                   ..:ooO:::::ooooo::oooooooo.::::ooo..                             \n                                    . :.`OO ::...     .....:::.:8P::: .                             \n                                     . ::.....        ..::....:.: :: .                              \n                                     :.:  :::.::::     .:::::::o: ..:.                              \n                                     :. `o  :O::::  .....:::oO  :::::.                              \n                                     ::: :: O. oo:::::::::o: oO.:::::.                              \n                                      ::::..:O?88::::::::d88O:.:::::'                               \n                                      .::::::::.:: ...::::.:::::::::                                \n                                        :.:.::.       :::   ::::o .                                 \n                                           `:.        :::    o-:                                    \n                                        ::::::...Oo: .:oOO..o:::::.                                 \n                                        _O..:O+::   OO'  .::OO..:_:                                 \n                                       o:::::OOO::OOOOOOooOOoO::::o.                                \n                                         .:       .:::::  .::.: ::                                  \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    "
+      },
+      "privileged_state": {
+        "seed": 19,
+        "agent": {
+          "x": 1.1163152284399769,
+          "z": 0.6662134123184572,
+          "heading": 1.0327354123061516
+        },
+        "entities": [
+          {
+            "entity_id": "cat-01",
+            "label": "cat",
+            "x": 9.509828104197362,
+            "z": 4.686572094664111,
+            "radius": 0.85,
+            "provenance": {
+              "dataset": "apehex-ascii-art",
+              "source_id": "apehex:animals/232",
+              "path": "/media/ath/video/ascii-datasets/apehex-ascii-art/asciiart/train/animals.parquet",
+              "caption": "",
+              "labels": "Animals,Cats",
+              "content_sha256": "9ab9e5ea6ececd493b037c6471dac30167171622e1bf50579b88c494c39b2a9b",
+              "width": 59,
+              "height": 24
+            }
+          },
+          {
+            "entity_id": "amoeba-01",
+            "label": "amoeba on skateboard",
+            "x": 1.1316662121472303,
+            "z": 8.751833650452879,
+            "radius": 0.55,
+            "provenance": {
+              "dataset": "apehex-ascii-art",
+              "source_id": "apehex:animals/7#skateboarding",
+              "path": "/media/ath/video/ascii-datasets/apehex-ascii-art/asciiart/train/animals.parquet",
+              "caption": "ameoba skateboarding",
+              "labels": "Animals,Amoeba",
+              "content_sha256": "db960896edb0e7ff15103684bf5e360e7ec5b9f07bdd3287ad9b0701a4e01754",
+              "width": 13,
+              "height": 2
+            }
+          },
+          {
+            "entity_id": "dog-01",
+            "label": "dog",
+            "x": -7.42904004996493,
+            "z": 9.397512127984626,
+            "radius": 0.9,
+            "provenance": {
+              "dataset": "apehex-ascii-art",
+              "source_id": "apehex:animals/331",
+              "path": "/media/ath/video/ascii-datasets/apehex-ascii-art/asciiart/train/animals.parquet",
+              "caption": "Wayne by Keely",
+              "labels": "Animals,Dogs",
+              "content_sha256": "35fe0bf98fb70f7040021265d6887c1fba392ebf27d2d9f70ad4fae4551b908d",
+              "width": 34,
+              "height": 22
+            }
+          }
+        ],
+        "success": false,
+        "touched_id": null,
+        "done": false
+      }
+    },
+    {
+      "t": 12,
+      "action": "forward",
+      "reward": -0.01,
+      "event": "move",
+      "observation": {
+        "goal": "touch the cat",
+        "frame": "                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                  :O.:                               _:o                            \n                                  ..:ooo::::::ooooo::oooooooo.::::o:oo..                            \n                                   . :::?8P ::..      .....:::: O8O :: .                            \n                                    . :: : ..         ..:::...::.:.:: .                             \n                                    :.:. .::..::::     .:::::::oo  :.:.                             \n                                    :..:::  O-:::.  .....::::O:  ~:.::.                             \n                                    :::.::::o .O::::::::::oo .O ::::::.                             \n                                     :::::. O^O8O.:::::::o88PO..:::::'                              \n                                     .:.::::::: :: ...:::::::::::::o:                               \n                                       . .o.::        :::.  .::::O.                                 \n                                           O :        :::.   .O'                                    \n                                       .::::::. :Oo: .:oOO .:::::::                                 \n                                       :_:..O`o::   OO'   ::+O:.._O                                 \n                                      :o::::OOOO::OOOOOOO:OO:Oo.o::O.                               \n                                         ::       .:::::  :.::. .:.                                 \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    "
+      },
+      "privileged_state": {
+        "seed": 19,
+        "agent": {
+          "x": 1.6744728426599653,
+          "z": 0.9993201184776859,
+          "heading": 1.0327354123061516
+        },
+        "entities": [
+          {
+            "entity_id": "cat-01",
+            "label": "cat",
+            "x": 9.509828104197362,
+            "z": 4.686572094664111,
+            "radius": 0.85,
+            "provenance": {
+              "dataset": "apehex-ascii-art",
+              "source_id": "apehex:animals/232",
+              "path": "/media/ath/video/ascii-datasets/apehex-ascii-art/asciiart/train/animals.parquet",
+              "caption": "",
+              "labels": "Animals,Cats",
+              "content_sha256": "9ab9e5ea6ececd493b037c6471dac30167171622e1bf50579b88c494c39b2a9b",
+              "width": 59,
+              "height": 24
+            }
+          },
+          {
+            "entity_id": "amoeba-01",
+            "label": "amoeba on skateboard",
+            "x": 1.1316662121472303,
+            "z": 8.751833650452879,
+            "radius": 0.55,
+            "provenance": {
+              "dataset": "apehex-ascii-art",
+              "source_id": "apehex:animals/7#skateboarding",
+              "path": "/media/ath/video/ascii-datasets/apehex-ascii-art/asciiart/train/animals.parquet",
+              "caption": "ameoba skateboarding",
+              "labels": "Animals,Amoeba",
+              "content_sha256": "db960896edb0e7ff15103684bf5e360e7ec5b9f07bdd3287ad9b0701a4e01754",
+              "width": 13,
+              "height": 2
+            }
+          },
+          {
+            "entity_id": "dog-01",
+            "label": "dog",
+            "x": -7.42904004996493,
+            "z": 9.397512127984626,
+            "radius": 0.9,
+            "provenance": {
+              "dataset": "apehex-ascii-art",
+              "source_id": "apehex:animals/331",
+              "path": "/media/ath/video/ascii-datasets/apehex-ascii-art/asciiart/train/animals.parquet",
+              "caption": "Wayne by Keely",
+              "labels": "Animals,Dogs",
+              "content_sha256": "35fe0bf98fb70f7040021265d6887c1fba392ebf27d2d9f70ad4fae4551b908d",
+              "width": 34,
+              "height": 22
+            }
+          }
+        ],
+        "success": false,
+        "touched_id": null,
+        "done": false
+      }
+    },
+    {
+      "t": 13,
+      "action": "forward",
+      "reward": -0.01,
+      "event": "move",
+      "observation": {
+        "goal": "touch the cat",
+        "frame": "                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                 :~:_                                  :-o                          \n                                 : :~o.:     _O_O__O-O-O-_O_O_:     _:^:::                          \n                                  : :::OOO::o:.:.... ...::.::::o:oOOO::: .                          \n                                   . :: `? ::          .......::: P:.:: :                           \n                                   . .o.  ..  .::.    . .:::::..::. .: :                            \n                                    :.   _O_::::::. .  ...::::::O__ .. .                            \n                                   ... o~   O-:::.. ......::::O^   o::::                            \n                                   .:::.::.Oo .O:::::::::::oo .O::::::::                            \n                                    `::::.. O^O8O..:::::::o88PO..:::::::                            \n                                     :::::::::: :: .:.:::::::::::::::o:                             \n                                       : .::::.  .    .:::   :::::::'                               \n                                        `.:.::         ::::   :::_.:                                \n                                          .:.:  :::    ::o:   :::                                   \n                                      .O~~O-o+:.:~^O.::oP^O.:+o-O~~O-.                              \n                                     .:::::.OOoo: ::OOOo::.ooOOO.:::::                              \n                                      -O~ :.O~O-:~~O~O~O~~O,O O-:_ O~:                              \n                                        ::.        ::::::  :.:: . ::                                \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    "
+      },
+      "privileged_state": {
+        "seed": 19,
+        "agent": {
+          "x": 2.2326304568799538,
+          "z": 1.3324268246369144,
+          "heading": 1.0327354123061516
+        },
+        "entities": [
+          {
+            "entity_id": "cat-01",
+            "label": "cat",
+            "x": 9.509828104197362,
+            "z": 4.686572094664111,
+            "radius": 0.85,
+            "provenance": {
+              "dataset": "apehex-ascii-art",
+              "source_id": "apehex:animals/232",
+              "path": "/media/ath/video/ascii-datasets/apehex-ascii-art/asciiart/train/animals.parquet",
+              "caption": "",
+              "labels": "Animals,Cats",
+              "content_sha256": "9ab9e5ea6ececd493b037c6471dac30167171622e1bf50579b88c494c39b2a9b",
+              "width": 59,
+              "height": 24
+            }
+          },
+          {
+            "entity_id": "amoeba-01",
+            "label": "amoeba on skateboard",
+            "x": 1.1316662121472303,
+            "z": 8.751833650452879,
+            "radius": 0.55,
+            "provenance": {
+              "dataset": "apehex-ascii-art",
+              "source_id": "apehex:animals/7#skateboarding",
+              "path": "/media/ath/video/ascii-datasets/apehex-ascii-art/asciiart/train/animals.parquet",
+              "caption": "ameoba skateboarding",
+              "labels": "Animals,Amoeba",
+              "content_sha256": "db960896edb0e7ff15103684bf5e360e7ec5b9f07bdd3287ad9b0701a4e01754",
+              "width": 13,
+              "height": 2
+            }
+          },
+          {
+            "entity_id": "dog-01",
+            "label": "dog",
+            "x": -7.42904004996493,
+            "z": 9.397512127984626,
+            "radius": 0.9,
+            "provenance": {
+              "dataset": "apehex-ascii-art",
+              "source_id": "apehex:animals/331",
+              "path": "/media/ath/video/ascii-datasets/apehex-ascii-art/asciiart/train/animals.parquet",
+              "caption": "Wayne by Keely",
+              "labels": "Animals,Dogs",
+              "content_sha256": "35fe0bf98fb70f7040021265d6887c1fba392ebf27d2d9f70ad4fae4551b908d",
+              "width": 34,
+              "height": 22
+            }
+          }
+        ],
+        "success": false,
+        "touched_id": null,
+        "done": false
+      }
+    },
+    {
+      "t": 14,
+      "action": "forward",
+      "reward": -0.01,
+      "event": "move",
+      "observation": {
+        "goal": "touch the cat",
+        "frame": "                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                               :~-:                                     :.-o                        \n                               : ::^o:      ___O__O--O--O__O___:     :.oO.::                        \n                                : ::ooOOO::o:::....  ..:.::.::::o::OOO:o:: .                        \n                                 : ::: `:.::           ........::: P' ::: :                         \n                                  . ::   .. .  ..     .. :::.....::  .:: :                          \n                                  . :.  :::..:::::      .:::::::::oo  ::.:                          \n                                  :..::~   O-::::.  .......::::O^   ~:.:::                          \n                                  ::: `\\  (O  \\o::.:::.:::::d/ :8)  /::::'                          \n                                  .:::..:.:o:::O:::::::::::OO::::::o:::::                           \n                                   `.:::::::...:~~ :::::::~O:::::::::::::                           \n                                    `.:::::::::  .  ...:::   :::::::::,'                            \n                                     . ::.:::.         ::::   .:::::O.                              \n                                         `- :   .      ::::    .,-:                                 \n                                           ..  .__:   .::__:  .:                                    \n                                     :OO:::oOo:.:::::ooo::::::OoO:::OO                              \n                                    ~:  O..O-`_o: O_gObgO_ o=_'O-.:_  ~~                            \n                                     O~~ _.O~~`:~~O~~O~~O~~O-' O--: ~O-                             \n                                       ::         .::::::  . ::: : ::.                              \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    "
+      },
+      "privileged_state": {
+        "seed": 19,
+        "agent": {
+          "x": 2.790788071099942,
+          "z": 1.665533530796143,
+          "heading": 1.0327354123061516
+        },
+        "entities": [
+          {
+            "entity_id": "cat-01",
+            "label": "cat",
+            "x": 9.509828104197362,
+            "z": 4.686572094664111,
+            "radius": 0.85,
+            "provenance": {
+              "dataset": "apehex-ascii-art",
+              "source_id": "apehex:animals/232",
+              "path": "/media/ath/video/ascii-datasets/apehex-ascii-art/asciiart/train/animals.parquet",
+              "caption": "",
+              "labels": "Animals,Cats",
+              "content_sha256": "9ab9e5ea6ececd493b037c6471dac30167171622e1bf50579b88c494c39b2a9b",
+              "width": 59,
+              "height": 24
+            }
+          },
+          {
+            "entity_id": "amoeba-01",
+            "label": "amoeba on skateboard",
+            "x": 1.1316662121472303,
+            "z": 8.751833650452879,
+            "radius": 0.55,
+            "provenance": {
+              "dataset": "apehex-ascii-art",
+              "source_id": "apehex:animals/7#skateboarding",
+              "path": "/media/ath/video/ascii-datasets/apehex-ascii-art/asciiart/train/animals.parquet",
+              "caption": "ameoba skateboarding",
+              "labels": "Animals,Amoeba",
+              "content_sha256": "db960896edb0e7ff15103684bf5e360e7ec5b9f07bdd3287ad9b0701a4e01754",
+              "width": 13,
+              "height": 2
+            }
+          },
+          {
+            "entity_id": "dog-01",
+            "label": "dog",
+            "x": -7.42904004996493,
+            "z": 9.397512127984626,
+            "radius": 0.9,
+            "provenance": {
+              "dataset": "apehex-ascii-art",
+              "source_id": "apehex:animals/331",
+              "path": "/media/ath/video/ascii-datasets/apehex-ascii-art/asciiart/train/animals.parquet",
+              "caption": "Wayne by Keely",
+              "labels": "Animals,Dogs",
+              "content_sha256": "35fe0bf98fb70f7040021265d6887c1fba392ebf27d2d9f70ad4fae4551b908d",
+              "width": 34,
+              "height": 22
+            }
+          }
+        ],
+        "success": false,
+        "touched_id": null,
+        "done": false
+      }
+    },
+    {
+      "t": 15,
+      "action": "forward",
+      "reward": -0.01,
+      "event": "move",
+      "observation": {
+        "goal": "touch the cat",
+        "frame": "                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\n                                                                                                    \n                                                                                                    \n                              :~-.:                                        _.-o                     \n                              : :.Oo._      :____O_---O----O____O       _.o~.::                     \n                               : ::`?88ooo~~::::::::..:::::::::::.~~ood88P:::..                     \n                               :  :: `?8P .::....       .......::::. O8P' ::. .                     \n                                .. ::: : .:..           . .:::...::::.: ::: ..                      \n                                 ` :' ... .. .::::.    . ..::::::...::.  `..'                       \n                                  :.   :___:::::::.  .  ...::::::::__O  .. :                        \n                                 :.. `::   ^O:::::.  .......::::o~^   ~::.:::                       \n                                 `::. `:  (8: \\b::..:::.::::::d/ (8)  /'.:::'                       \n                                  ::::.::.:O:::OO:::::::::::oOO:::::.o:::::o                        \n                                  :.:::::::::...~O .:::::::o~~::::::::::::o                         \n                                   `..:::::::::      ...:::.   ::::::::::,:                         \n                                     `. ::::::         .::::    ::::::'.'                           \n                                       :_ .::           ::::.   .:::::'                             \n                                         :: .   .::     :::o:   .::::                               \n                                   ..--O~~--o::. O^?b.:::dPO~.::O:--~O~--.                          \n                                     __:...-O+:::    `O~'   .:::O--...___                           \n                                   ~~  :_..-O`_=:.___gObg__::==_O--..O   ~:                         \n                                    -~~: _.-O~`-.O~~~~O~~~~O~,-':~--.:~~~-                          \n                                       ::          ::::::::  : ::: : .::                            \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    "
+      },
+      "privileged_state": {
+        "seed": 19,
+        "agent": {
+          "x": 3.34894568531993,
+          "z": 1.9986402369553715,
+          "heading": 1.0327354123061516
+        },
+        "entities": [
+          {
+            "entity_id": "cat-01",
+            "label": "cat",
+            "x": 9.509828104197362,
+            "z": 4.686572094664111,
+            "radius": 0.85,
+            "provenance": {
+              "dataset": "apehex-ascii-art",
+              "source_id": "apehex:animals/232",
+              "path": "/media/ath/video/ascii-datasets/apehex-ascii-art/asciiart/train/animals.parquet",
+              "caption": "",
+              "labels": "Animals,Cats",
+              "content_sha256": "9ab9e5ea6ececd493b037c6471dac30167171622e1bf50579b88c494c39b2a9b",
+              "width": 59,
+              "height": 24
+            }
+          },
+          {
+            "entity_id": "amoeba-01",
+            "label": "amoeba on skateboard",
+            "x": 1.1316662121472303,
+            "z": 8.751833650452879,
+            "radius": 0.55,
+            "provenance": {
+              "dataset": "apehex-ascii-art",
+              "source_id": "apehex:animals/7#skateboarding",
+              "path": "/media/ath/video/ascii-datasets/apehex-ascii-art/asciiart/train/animals.parquet",
+              "caption": "ameoba skateboarding",
+              "labels": "Animals,Amoeba",
+              "content_sha256": "db960896edb0e7ff15103684bf5e360e7ec5b9f07bdd3287ad9b0701a4e01754",
+              "width": 13,
+              "height": 2
+            }
+          },
+          {
+            "entity_id": "dog-01",
+            "label": "dog",
+            "x": -7.42904004996493,
+            "z": 9.397512127984626,
+            "radius": 0.9,
+            "provenance": {
+              "dataset": "apehex-ascii-art",
+              "source_id": "apehex:animals/331",
+              "path": "/media/ath/video/ascii-datasets/apehex-ascii-art/asciiart/train/animals.parquet",
+              "caption": "Wayne by Keely",
+              "labels": "Animals,Dogs",
+              "content_sha256": "35fe0bf98fb70f7040021265d6887c1fba392ebf27d2d9f70ad4fae4551b908d",
+              "width": 34,
+              "height": 22
+            }
+          }
+        ],
+        "success": false,
+        "touched_id": null,
+        "done": false
+      }
+    },
+    {
+      "t": 16,
+      "action": "forward",
+      "reward": -0.01,
+      "event": "move",
+      "observation": {
+        "goal": "touch the cat",
+        "frame": "                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\n                                                                                                    \n                           :~-._                                              _.-o                  \n                           : :.~^o._       ________---O----________       _.o^~.::                  \n                            : ::.`?88booo~~.::::::::..::::::::::::..Ooood88P'.::..                  \n                            :  ::: `?88P :::....        ........::::: ?88P' :::. .                  \n                             :  :::. `? ::.             ...........::. P' .:::. :                   \n                              :  :::   .. ..  ...      .. .::::.....::.   :::. :                    \n                              `  :' .... .  .:::::.    . ..:::::::...:::.  `: .'                    \n                               :..    __O:::::::::.  .  ....::::::::o___  ... :                     \n                              :... `:~   ^~-:::::..  ........:::::-~:   ~::.::::                    \n                              `.::. `\\  :8)  \\b:::..:::.:::::::d/  (O   /'.::::'                    \n                               o::::..::.O::::OO:::::::::::::oOO:::::.oo::::::o                     \n                                `.:::::::::....~~~ .::::::::~~~::::::::::::::'                      \n                                 `..::::::::::   .   ...::::    :::::::::::,'                       \n                                   `. .::::::    .     .::::.    :::::::'.'                         \n                                     `._ :::    .       :::::.    ::::_.'                           \n                                        O. :    .       :::::      :O'                              \n                                          :.   :___    .:::___   .::                                \n                                 ..--~~~O-:+::. ~~^?b.:::dP^~~.::++:O~~~~--..                       \n                                   ___...--`+:::.    `O~'    .:::+'-:...___                         \n                                 ~~   __.---`_=:: ___gObg___ :==_'--:.__   ~~                       \n                                  -~~~  :--~~`-.~~~~~~O~~~~~~~,-' ~~O._ ~~~-                        \n                                     :::           ::::::::   : ::::.  :::                          \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    "
+      },
+      "privileged_state": {
+        "seed": 19,
+        "agent": {
+          "x": 3.9071032995399184,
+          "z": 2.3317469431146,
+          "heading": 1.0327354123061516
+        },
+        "entities": [
+          {
+            "entity_id": "cat-01",
+            "label": "cat",
+            "x": 9.509828104197362,
+            "z": 4.686572094664111,
+            "radius": 0.85,
+            "provenance": {
+              "dataset": "apehex-ascii-art",
+              "source_id": "apehex:animals/232",
+              "path": "/media/ath/video/ascii-datasets/apehex-ascii-art/asciiart/train/animals.parquet",
+              "caption": "",
+              "labels": "Animals,Cats",
+              "content_sha256": "9ab9e5ea6ececd493b037c6471dac30167171622e1bf50579b88c494c39b2a9b",
+              "width": 59,
+              "height": 24
+            }
+          },
+          {
+            "entity_id": "amoeba-01",
+            "label": "amoeba on skateboard",
+            "x": 1.1316662121472303,
+            "z": 8.751833650452879,
+            "radius": 0.55,
+            "provenance": {
+              "dataset": "apehex-ascii-art",
+              "source_id": "apehex:animals/7#skateboarding",
+              "path": "/media/ath/video/ascii-datasets/apehex-ascii-art/asciiart/train/animals.parquet",
+              "caption": "ameoba skateboarding",
+              "labels": "Animals,Amoeba",
+              "content_sha256": "db960896edb0e7ff15103684bf5e360e7ec5b9f07bdd3287ad9b0701a4e01754",
+              "width": 13,
+              "height": 2
+            }
+          },
+          {
+            "entity_id": "dog-01",
+            "label": "dog",
+            "x": -7.42904004996493,
+            "z": 9.397512127984626,
+            "radius": 0.9,
+            "provenance": {
+              "dataset": "apehex-ascii-art",
+              "source_id": "apehex:animals/331",
+              "path": "/media/ath/video/ascii-datasets/apehex-ascii-art/asciiart/train/animals.parquet",
+              "caption": "Wayne by Keely",
+              "labels": "Animals,Dogs",
+              "content_sha256": "35fe0bf98fb70f7040021265d6887c1fba392ebf27d2d9f70ad4fae4551b908d",
+              "width": 34,
+              "height": 22
+            }
+          }
+        ],
+        "success": false,
+        "touched_id": null,
+        "done": false
+      }
+    },
+    {
+      "t": 17,
+      "action": "forward",
+      "reward": -0.01,
+      "event": "move",
+      "observation": {
+        "goal": "touch the cat",
+        "frame": "                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7::~-._\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7_.-~:\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\n                         ::~-._                                                  _.-~:              \n                         :: :.~^o._        ________----------________        _.o^~.:.:              \n                           : ::.`?88booo~~~.::::::::...:::::::::::::..~~oood88P'.::.:               \n                           :  ::: `?88P .:::....          ........:::::. ?88P' :::. :               \n                            :  :::. `? .::.            .. ...........:::. P' .:::. :                \n                             :  :::   ... ..  ...        .. .::::......::.   :::. :                 \n                             `  :' .... ..  .:::::.      . ..:::::::....:::.  `: .'                 \n                              :..    ____:::::::::.  . .. ....:::::::::____  ... :                  \n                             :... `:~    ^~-:::::..  ..........:::::-~^    ~::.::::                 \n                             `.::. `\\   (8)  \\b:::..::.::.:::::::d/  (8)   /'.::::'                 \n                              ::::.  ~-._v    |b.:::::::::::::::d|    v_.-~..:::::                  \n                              `.:::::... ~~^?888b..::::::::::::d888P^~...::::::::'                  \n                               `.::::::::::....~~~ .::::::::::~~~:::::::::::::::'                   \n                                `..:::::::::::   .   .....::::    ::::::::::::,'                    \n                                  `. .:::::::    .       .::::.    ::::::::'.'                      \n                                    `._ .:::    .         :::::.    :::::_.'                        \n                                       `-. :    .         :::::      :,-'                           \n                                          :.   :___      .:::___   .::                              \n                                ..--~~~~--:+::. ~~^?b..::::dP^~~.::++:--~~~~--..                    \n                                  ___....--`+:::.    `~88~'    .:::+'--....___                      \n                                ~~   __..---`_=:: ___gd88bg___ :==_'---..__   ~~                    \n                                 -~~~  _.--~~`-.~~~~~~~~~~~~~~~~,-' ~~--._ ~~~-                     \n                                    -~~            ~~~~~~~~~~   _ Seal _  ~~-                       \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    "
+      },
+      "privileged_state": {
+        "seed": 19,
+        "agent": {
+          "x": 4.465260913759907,
+          "z": 2.664853649273829,
+          "heading": 1.0327354123061516
+        },
+        "entities": [
+          {
+            "entity_id": "cat-01",
+            "label": "cat",
+            "x": 9.509828104197362,
+            "z": 4.686572094664111,
+            "radius": 0.85,
+            "provenance": {
+              "dataset": "apehex-ascii-art",
+              "source_id": "apehex:animals/232",
+              "path": "/media/ath/video/ascii-datasets/apehex-ascii-art/asciiart/train/animals.parquet",
+              "caption": "",
+              "labels": "Animals,Cats",
+              "content_sha256": "9ab9e5ea6ececd493b037c6471dac30167171622e1bf50579b88c494c39b2a9b",
+              "width": 59,
+              "height": 24
+            }
+          },
+          {
+            "entity_id": "amoeba-01",
+            "label": "amoeba on skateboard",
+            "x": 1.1316662121472303,
+            "z": 8.751833650452879,
+            "radius": 0.55,
+            "provenance": {
+              "dataset": "apehex-ascii-art",
+              "source_id": "apehex:animals/7#skateboarding",
+              "path": "/media/ath/video/ascii-datasets/apehex-ascii-art/asciiart/train/animals.parquet",
+              "caption": "ameoba skateboarding",
+              "labels": "Animals,Amoeba",
+              "content_sha256": "db960896edb0e7ff15103684bf5e360e7ec5b9f07bdd3287ad9b0701a4e01754",
+              "width": 13,
+              "height": 2
+            }
+          },
+          {
+            "entity_id": "dog-01",
+            "label": "dog",
+            "x": -7.42904004996493,
+            "z": 9.397512127984626,
+            "radius": 0.9,
+            "provenance": {
+              "dataset": "apehex-ascii-art",
+              "source_id": "apehex:animals/331",
+              "path": "/media/ath/video/ascii-datasets/apehex-ascii-art/asciiart/train/animals.parquet",
+              "caption": "Wayne by Keely",
+              "labels": "Animals,Dogs",
+              "content_sha256": "35fe0bf98fb70f7040021265d6887c1fba392ebf27d2d9f70ad4fae4551b908d",
+              "width": 34,
+              "height": 22
+            }
+          }
+        ],
+        "success": false,
+        "touched_id": null,
+        "done": false
+      }
+    },
+    {
+      "t": 18,
+      "action": "forward",
+      "reward": -0.01,
+      "event": "move",
+      "observation": {
+        "goal": "touch the cat",
+        "frame": "                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                     ::~-._                                                           _.-~:         \n                     ::~-._                                                           _.-~:         \n\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7::\u00b7:.~^^o._\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7_________-----------_________\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7_.o^^~.:.:\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\n                       : ::..`?88bbooo~~~~.:::::::::....::::::::::::::...~~ooodd88P'..::.:          \n                       :  :::: `?888P .::::.....          ..........::::::. ?888P' ::::. :          \n                        :  ::::. ``? .::..              . .............::::. P'' .::::. :           \n                         :   :::    ... ...  ....        ..  .:::::.......::.    :::.. :            \n                         `   :' ..... ..   .::::::.      . ...::::::::.....:::..  `:  .'            \n                         `   :' ..... ..   .::::::.      . ...::::::::.....:::..  `:  .'            \n                          :...     ____:::::::::::.   . . .....:::::::::::____   ...  :             \n                         :.... `:~~    ^~~-::::::..   ..........::::::-~~^    ~~::.:::::            \n                         `.:::. `\\\\   (8))  \\b::::..:::.:.:::::::::d/  ((8)   //'.:::::'            \n                          :::::.   ~-._v     |bb.::::::::::::::::dd|     v_.-~...::::::             \n                          `..::::::... ~~~^?8888b..:::::::::::::d8888P^~~...::::::::::'             \n                           ``.::::::::::::....~~~~ .:::::::::::~~~~:::::::::::::::::''              \n                           ``.::::::::::::....~~~~ .:::::::::::~~~~:::::::::::::::::''              \n                             `..:::::::::::::    .    ....:::::     ::::::::::::::,'                \n                               `.  .::::::::     .       .:::::.     :::::::::''.'                  \n                                 ``._ .::::     .         ::::::.     ::::::_.''                    \n                                     `-.  :     .         ::::::       ::,-'                        \n                                        ::.   ::___      .::::___    .:::                           \n                             ..--~~~~~--::+::.  ~~^?bb..:::ddP^~~..::++::--~~~~~--..                \n                             ..--~~~~~--::+::.  ~~^?bb..:::ddP^~~..::++::--~~~~~--..                \n                               ____....---`+::::.     `~8~'     .::::+'---....____                  \n                             ~~    __..----`_=::: ____gd8bg____ :===_'----..__    ~~                \n                              -~~~~  _.---~~`-..~~~~~~~~~~~~~~~~~,,-' ~~~--._ ~~~~-                 \n                                 --~~              ~~~~~~~~~~~   __ Seall _  ~~~-                   \n                                                                                                    \n                                                                                                    \n                                                                                                    "
+      },
+      "privileged_state": {
+        "seed": 19,
+        "agent": {
+          "x": 5.023418527979895,
+          "z": 2.9979603554330576,
+          "heading": 1.0327354123061516
+        },
+        "entities": [
+          {
+            "entity_id": "cat-01",
+            "label": "cat",
+            "x": 9.509828104197362,
+            "z": 4.686572094664111,
+            "radius": 0.85,
+            "provenance": {
+              "dataset": "apehex-ascii-art",
+              "source_id": "apehex:animals/232",
+              "path": "/media/ath/video/ascii-datasets/apehex-ascii-art/asciiart/train/animals.parquet",
+              "caption": "",
+              "labels": "Animals,Cats",
+              "content_sha256": "9ab9e5ea6ececd493b037c6471dac30167171622e1bf50579b88c494c39b2a9b",
+              "width": 59,
+              "height": 24
+            }
+          },
+          {
+            "entity_id": "amoeba-01",
+            "label": "amoeba on skateboard",
+            "x": 1.1316662121472303,
+            "z": 8.751833650452879,
+            "radius": 0.55,
+            "provenance": {
+              "dataset": "apehex-ascii-art",
+              "source_id": "apehex:animals/7#skateboarding",
+              "path": "/media/ath/video/ascii-datasets/apehex-ascii-art/asciiart/train/animals.parquet",
+              "caption": "ameoba skateboarding",
+              "labels": "Animals,Amoeba",
+              "content_sha256": "db960896edb0e7ff15103684bf5e360e7ec5b9f07bdd3287ad9b0701a4e01754",
+              "width": 13,
+              "height": 2
+            }
+          },
+          {
+            "entity_id": "dog-01",
+            "label": "dog",
+            "x": -7.42904004996493,
+            "z": 9.397512127984626,
+            "radius": 0.9,
+            "provenance": {
+              "dataset": "apehex-ascii-art",
+              "source_id": "apehex:animals/331",
+              "path": "/media/ath/video/ascii-datasets/apehex-ascii-art/asciiart/train/animals.parquet",
+              "caption": "Wayne by Keely",
+              "labels": "Animals,Dogs",
+              "content_sha256": "35fe0bf98fb70f7040021265d6887c1fba392ebf27d2d9f70ad4fae4551b908d",
+              "width": 34,
+              "height": 22
+            }
+          }
+        ],
+        "success": false,
+        "touched_id": null,
+        "done": false
+      }
+    },
+    {
+      "t": 19,
+      "action": "forward",
+      "reward": -0.01,
+      "event": "move",
+      "observation": {
+        "goal": "touch the cat",
+        "frame": "                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                                                                                                    \n                 ::~--._                                                                    _.--~:  \n                 ::~--._                                                                    _.--~:  \n                 :: ::.~^^o.__           ___________------------___________           __.o^^~.::.:  \n                   :  ::..`?888bboooo~~~~.:::::::::::....:::::::::::::::::...~~oooodd888P'..::..:   \n                   :  ::..`?888bboooo~~~~.:::::::::::....:::::::::::::::::...~~oooodd888P'..::..:   \n                   :   :::: ``?888P  .::::......            ...........:::::::.  ?888P'' ::::.  :   \n                    ::  ::::.. ``? ..::..                .. ...............::::.. P'' ..::::. ::    \n\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7:\u00b7\u00b7\u00b7::::\u00b7\u00b7\u00b7\u00b7....\u00b7...\u00b7\u00b7\u00b7....\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7..\u00b7\u00b7.::::::........:::.\u00b7\u00b7\u00b7\u00b7::::..\u00b7:\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\n                      :   ::::    .... ...   ....          ..  .::::::........:::.    ::::.. :      \n                      `   :'  .....  ..   ..::::::..       . ...::::::::::.....::::..   `:  .'      \n                       :...      _____::::::::::::..   . .. ......::::::::::::_____   ....  :       \n                      :.... ``:~~     ^~~-:::::::...   ............:::::::-~~^     ~~:::.:::::      \n                      :.... ``:~~     ^~~-:::::::...   ............:::::::-~~^     ~~:::.:::::      \n                      `.:::.  `\\\\    (8))   \\b::::...:::.::.::::::::::d/   ((8)    //'..:::::'      \n                       :::::..   ~-.._v      |bb.:::::::::::::::::::dd|      v_..-~...:::::::       \n                       :::::..   ~-.._v      |bb.:::::::::::::::::::dd|      v_..-~...:::::::       \n                       `..:::::::.... ~~~^??8888b...:::::::::::::::d8888PP^~~....:::::::::::'       \n                        ``.::::::::::::::.....~~~~  .:::::::::::::~~~~::::::::::::::::::::''        \n                          `...:::::::::::::::    .     .....::::::     :::::::::::::::::,'          \n                          `...:::::::::::::::    .     .....::::::     :::::::::::::::::,'          \n                            ``.  .::::::::::     .         .::::::.     :::::::::::''.''            \n                               ``._  .::::      .           :::::::.      :::::::_.''               \n                                   ``-.  :      .           :::::::        ::,-''                   \n                                   ``-.  :      .           :::::::        ::,-''                   \n                                       ::.    ::____       .::::____    ..:::                       \n                          ..---~~~~~~--::+:::.  ~~^^?bb..::::ddP^^~~..::+++::--~~~~~~---..          \n                          ..---~~~~~~--::+:::.  ~~^^?bb..::::ddP^^~~..::+++::--~~~~~~---..          \n                            _____.....---`++::::.      `~88~'      .::::++'---....._____            \n                          ~~     __...----``_=::: _____gd88bg_____ :===_''----...__     ~~          \n                           -~~~~~  __.---~~~`-..~~~~~~~~~~~~~~~~~~~~,,-'  ~~~--.._ ~~~~~-           \n                           -~~~~~  __.---~~~`-..~~~~~~~~~~~~~~~~~~~~,,-'  ~~~--.._ ~~~~~-           \n                               --~~                 ~~~~~~~~~~~~    __ Seeall _   ~~~-              \n                                                                                                    \n                                                                                                    \n                                                                                                    "
+      },
+      "privileged_state": {
+        "seed": 19,
+        "agent": {
+          "x": 5.581576142199883,
+          "z": 3.3310670615922864,
+          "heading": 1.0327354123061516
+        },
+        "entities": [
+          {
+            "entity_id": "cat-01",
+            "label": "cat",
+            "x": 9.509828104197362,
+            "z": 4.686572094664111,
+            "radius": 0.85,
+            "provenance": {
+              "dataset": "apehex-ascii-art",
+              "source_id": "apehex:animals/232",
+              "path": "/media/ath/video/ascii-datasets/apehex-ascii-art/asciiart/train/animals.parquet",
+              "caption": "",
+              "labels": "Animals,Cats",
+              "content_sha256": "9ab9e5ea6ececd493b037c6471dac30167171622e1bf50579b88c494c39b2a9b",
+              "width": 59,
+              "height": 24
+            }
+          },
+          {
+            "entity_id": "amoeba-01",
+            "label": "amoeba on skateboard",
+            "x": 1.1316662121472303,
+            "z": 8.751833650452879,
+            "radius": 0.55,
+            "provenance": {
+              "dataset": "apehex-ascii-art",
+              "source_id": "apehex:animals/7#skateboarding",
+              "path": "/media/ath/video/ascii-datasets/apehex-ascii-art/asciiart/train/animals.parquet",
+              "caption": "ameoba skateboarding",
+              "labels": "Animals,Amoeba",
+              "content_sha256": "db960896edb0e7ff15103684bf5e360e7ec5b9f07bdd3287ad9b0701a4e01754",
+              "width": 13,
+              "height": 2
+            }
+          },
+          {
+            "entity_id": "dog-01",
+            "label": "dog",
+            "x": -7.42904004996493,
+            "z": 9.397512127984626,
+            "radius": 0.9,
+            "provenance": {
+              "dataset": "apehex-ascii-art",
+              "source_id": "apehex:animals/331",
+              "path": "/media/ath/video/ascii-datasets/apehex-ascii-art/asciiart/train/animals.parquet",
+              "caption": "Wayne by Keely",
+              "labels": "Animals,Dogs",
+              "content_sha256": "35fe0bf98fb70f7040021265d6887c1fba392ebf27d2d9f70ad4fae4551b908d",
+              "width": 34,
+              "height": 22
+            }
+          }
+        ],
+        "success": false,
+        "touched_id": null,
+        "done": false
+      }
+    },
+    {
+      "t": 20,
+      "action": "forward",
+      "reward": -0.01,
+      "event": "move",
+      "observation": {
+        "goal": "touch the cat",
+        "frame": "                                                                                                    \n          ::~~-..__                                                                                _\n          ::~~-..__                                                                                _\n          ::  :..~~^oo.._             ______________--------------______________             _..oo^~\n          ::  :..~~^oo.._             ______________--------------______________             _..oo^~\n            :: ::::.``??888bbooooo~~~~..:::::::::::::.....::::::::::::::::::::...~~~ooooodd888PP''.:\n            ::   :::::  `??888PP  .:::::.......              ..............::::::::.  ??888PP'  ::::\n            ::   :::::  `??888PP  .:::::.......              ..............::::::::.  ??888PP'  ::::\n              :    :::::.  ``?  ..:::.                    .. ...................::::..  P''  .:::::.\n              :    :::::.  ``?  ..:::.                    .. ...................::::..  P''  .:::::.\n               ::   :::::     .....  ...   .....            ...  .:::::::..........:::..     :::::. \n               ``   ::'' .......  ...   ..::::::::..        .  ...::::::::::::......:::::..   ``:: .\n               ``   ::'' .......  ...   ..::::::::..        .  ...::::::::::::......:::::..   ``:: .\n                 ::...       ______:::::::::::::::..   .. .. .......:::::::::::::::______    ..... :\n\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7::.....\u00b7\u00b7`::~~\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7^^~--::::::::....\u00b7\u00b7\u00b7...............::::::::--~^^\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7~~:::..::::\n               ::.....  `::~~      ^^~--::::::::....   ...............::::::::--~^^      ~~:::..::::\n               ``..:::.. ``\\\\     (88)    \\bb:::::...::::.::.::::::::::::dd/    (88)     //''.::::::\n               ``..:::.. ``\\\\     (88)    \\bb:::::...::::.::.::::::::::::dd/    (88)     //''.::::::\n                 :::::::.    ~--.._vv      ||bb.:::::::::::::::::::::::dd||      vv_..--~....:::::::\n                 ``.:::::::::..... ~~~^^??88888b....::::::::::::::::::d88888PP^^~.....:::::::::::::'\n                 ``.:::::::::..... ~~~^^??88888b....::::::::::::::::::d88888PP^^~.....:::::::::::::'\n                   `..::::::::::::::::.......~~~~~  .:::::::::::::::~~~~~:::::::::::::::::::::::::' \n                   `..::::::::::::::::.......~~~~~  .:::::::::::::::~~~~~:::::::::::::::::::::::::' \n                    ``...::::::::::::::::::     ..     ......:::::::       :::::::::::::::::::,,''  \n                        `..  .::::::::::::      ..          .:::::::..      :::::::::::::''..'      \n                        `..  .::::::::::::      ..          .:::::::..      :::::::::::::''..'      \n                           ``.__  .:::::       .             :::::::::.       ::::::::__.''         \n                                ``-.. ::       .             :::::::::          :,,-''              \n                                ``-.. ::       .             :::::::::          :,,-''              \n                                     :..     ::_____        .:::::_____     ..:::                   \n                                     :..     ::_____        .:::::_____     ..:::                   \n                    ....---~~~~~~~---:++:::..  ~~~^^?bb...:::::ddP^^~~~..:::++++:---~~~~~~~---....  \n                        _____......---``++:::::.       ``~88~''       .:::::++''---......_____      \n                        _____......---``++:::::.       ``~88~''       .:::::++''---......_____      \n                    ~~~~     ___...-----``_==:::  _____ggd88bgg_____  :====_''-----...___     ~~~~  \n                    ~~~~     ___...-----``_==:::  _____ggd88bgg_____  :====_''-----...___     ~~~~  \n                      --~~~~~   __.---~~~~`--..~~~~~~~~~~~~~~~~~~~~~~~~,,--'  ~~~---..__ ~~~~~--    \n                           --~~~                    ~~~~~~~~~~~~~~     __  Seeaal  _    ~~~--       \n                           --~~~                    ~~~~~~~~~~~~~~     __  Seeaal  _    ~~~--       \n                                                                                                    \n                                                                                                    \n                                                                                                    "
+      },
+      "privileged_state": {
+        "seed": 19,
+        "agent": {
+          "x": 6.139733756419871,
+          "z": 3.664173767751515,
+          "heading": 1.0327354123061516
+        },
+        "entities": [
+          {
+            "entity_id": "cat-01",
+            "label": "cat",
+            "x": 9.509828104197362,
+            "z": 4.686572094664111,
+            "radius": 0.85,
+            "provenance": {
+              "dataset": "apehex-ascii-art",
+              "source_id": "apehex:animals/232",
+              "path": "/media/ath/video/ascii-datasets/apehex-ascii-art/asciiart/train/animals.parquet",
+              "caption": "",
+              "labels": "Animals,Cats",
+              "content_sha256": "9ab9e5ea6ececd493b037c6471dac30167171622e1bf50579b88c494c39b2a9b",
+              "width": 59,
+              "height": 24
+            }
+          },
+          {
+            "entity_id": "amoeba-01",
+            "label": "amoeba on skateboard",
+            "x": 1.1316662121472303,
+            "z": 8.751833650452879,
+            "radius": 0.55,
+            "provenance": {
+              "dataset": "apehex-ascii-art",
+              "source_id": "apehex:animals/7#skateboarding",
+              "path": "/media/ath/video/ascii-datasets/apehex-ascii-art/asciiart/train/animals.parquet",
+              "caption": "ameoba skateboarding",
+              "labels": "Animals,Amoeba",
+              "content_sha256": "db960896edb0e7ff15103684bf5e360e7ec5b9f07bdd3287ad9b0701a4e01754",
+              "width": 13,
+              "height": 2
+            }
+          },
+          {
+            "entity_id": "dog-01",
+            "label": "dog",
+            "x": -7.42904004996493,
+            "z": 9.397512127984626,
+            "radius": 0.9,
+            "provenance": {
+              "dataset": "apehex-ascii-art",
+              "source_id": "apehex:animals/331",
+              "path": "/media/ath/video/ascii-datasets/apehex-ascii-art/asciiart/train/animals.parquet",
+              "caption": "Wayne by Keely",
+              "labels": "Animals,Dogs",
+              "content_sha256": "35fe0bf98fb70f7040021265d6887c1fba392ebf27d2d9f70ad4fae4551b908d",
+              "width": 34,
+              "height": 22
+            }
+          }
+        ],
+        "success": false,
+        "touched_id": null,
+        "done": false
+      }
+    },
+    {
+      "t": 21,
+      "action": "forward",
+      "reward": -0.01,
+      "event": "move",
+      "observation": {
+        "goal": "touch the cat",
+        "frame": "    ::    ::::::  ``??8888PP  ..::::::........                  ................::::::::::..  ??8888\n    ::    ::::::  ``??8888PP  ..::::::........                  ................::::::::::..  ??8888\n      ::    ::::::..  ``??  ..::::..                        ..  ......................::::::..  PP''\n      ::    ::::::..  ``??  ..::::..                        ..  ......................::::::..  PP''\n        ::    ::::::      ......  ....    ......              ....  ..::::::::............::::..    \n        ::    ::::::      ......  ....    ......              ....  ..::::::::............::::..    \n        ``    ::''  ........  ....    ..::::::::::..          ..  ....::::::::::::::........::::::..\n        ``    ::''  ........  ....    ..::::::::::..          ..  ....::::::::::::::........::::::..\n          ::....        ________::::::::::::::::::..    ..  ..  ........::::::::::::::::::________  \n          ::....        ________::::::::::::::::::..    ..  ..  ........::::::::::::::::::________  \n        ::......  ``::~~        ^^~~--::::::::::....    ..................::::::::::--~~^^        ~~\n        ::......  ``::~~        ^^~~--::::::::::....    ..................::::::::::--~~^^        ~~\n        ``..::::..  ``\\\\      ((88))    \\\\bb::::::....::::..::..::::::::::::::dd//    ((88))      //\n        ``..::::..  ``\\\\      ((88))    \\\\bb::::::....::::..::..::::::::::::::dd//    ((88))      //\n\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7::::::::..\u00b7\u00b7\u00b7\u00b7~~--..__vv\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7||bb..::::::::::::::::::::::::::::dd||\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7vv__..--~~..\n          ::::::::..    ~~--..__vv        ||bb..::::::::::::::::::::::::::::dd||        vv__..--~~..\n          ``..::::::::::......  ~~~~^^??888888bb....::::::::::::::::::::::dd888888PP^^~~......::::::\n          ``..::::::::::......  ~~~~^^??888888bb....::::::::::::::::::::::dd888888PP^^~~......::::::\n            ``..::::::::::::::::::::........~~~~~~  ..::::::::::::::::::~~~~~~::::::::::::::::::::::\n            ``..::::::::::::::::::::........~~~~~~  ..::::::::::::::::::~~~~~~::::::::::::::::::::::\n              ``....::::::::::::::::::::::      ..      ........::::::::        ::::::::::::::::::::\n              ``....::::::::::::::::::::::      ..      ........::::::::        ::::::::::::::::::::\n                  ``..  ..::::::::::::::        ..            ..::::::::..        ::::::::::::::::''\n                  ``..  ..::::::::::::::        ..            ..::::::::..        ::::::::::::::::''\n                      ``..__  ..::::::        ..                ::::::::::..        ::::::::::__..''\n                      ``..__  ..::::::        ..                ::::::::::..        ::::::::::__..''\n                            ``--..  ::        ..                ::::::::::            ::,,--''      \n                            ``--..  ::        ..                ::::::::::            ::,,--''      \n                                  ::..      ::______          ..::::::______      ..::::            \n                                  ::..      ::______          ..::::::______      ..::::            \n              ....----~~~~~~~~----::++::::..  ~~~~^^??bb....::::::ddPP^^~~~~..::::++++::----~~~~~~~~\n              ....----~~~~~~~~----::++::::..  ~~~~^^??bb....::::::ddPP^^~~~~..::::++++::----~~~~~~~~\n                  ______........----``++::::::..        ``~~88~~''        ..::::::++''----........__\n                  ______........----``++::::::..        ``~~88~~''        ..::::::++''----........__\n              ~~~~      ____....------``__==::::  ______ggdd88bbgg______  ::====__''------....____  \n              ~~~~      ____....------``__==::::  ______ggdd88bbgg______  ::====__''------....____  \n                --~~~~~~    __..----~~~~``--..~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~,,--''  ~~~~----..__  ~~\n                --~~~~~~    __..----~~~~``--..~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~,,--''  ~~~~----..__  ~~\n                      --~~~~                        ~~~~~~~~~~~~~~~~~~      __  SSeeaall  __    ~~~~\n                      --~~~~                        ~~~~~~~~~~~~~~~~~~      __  SSeeaall  __    ~~~~\n                                                                                                    \n                                                                                                    "
+      },
+      "privileged_state": {
+        "seed": 19,
+        "agent": {
+          "x": 6.6978913706398595,
+          "z": 3.997280473910744,
+          "heading": 1.0327354123061516
+        },
+        "entities": [
+          {
+            "entity_id": "cat-01",
+            "label": "cat",
+            "x": 9.509828104197362,
+            "z": 4.686572094664111,
+            "radius": 0.85,
+            "provenance": {
+              "dataset": "apehex-ascii-art",
+              "source_id": "apehex:animals/232",
+              "path": "/media/ath/video/ascii-datasets/apehex-ascii-art/asciiart/train/animals.parquet",
+              "caption": "",
+              "labels": "Animals,Cats",
+              "content_sha256": "9ab9e5ea6ececd493b037c6471dac30167171622e1bf50579b88c494c39b2a9b",
+              "width": 59,
+              "height": 24
+            }
+          },
+          {
+            "entity_id": "amoeba-01",
+            "label": "amoeba on skateboard",
+            "x": 1.1316662121472303,
+            "z": 8.751833650452879,
+            "radius": 0.55,
+            "provenance": {
+              "dataset": "apehex-ascii-art",
+              "source_id": "apehex:animals/7#skateboarding",
+              "path": "/media/ath/video/ascii-datasets/apehex-ascii-art/asciiart/train/animals.parquet",
+              "caption": "ameoba skateboarding",
+              "labels": "Animals,Amoeba",
+              "content_sha256": "db960896edb0e7ff15103684bf5e360e7ec5b9f07bdd3287ad9b0701a4e01754",
+              "width": 13,
+              "height": 2
+            }
+          },
+          {
+            "entity_id": "dog-01",
+            "label": "dog",
+            "x": -7.42904004996493,
+            "z": 9.397512127984626,
+            "radius": 0.9,
+            "provenance": {
+              "dataset": "apehex-ascii-art",
+              "source_id": "apehex:animals/331",
+              "path": "/media/ath/video/ascii-datasets/apehex-ascii-art/asciiart/train/animals.parquet",
+              "caption": "Wayne by Keely",
+              "labels": "Animals,Dogs",
+              "content_sha256": "35fe0bf98fb70f7040021265d6887c1fba392ebf27d2d9f70ad4fae4551b908d",
+              "width": 34,
+              "height": 22
+            }
+          }
+        ],
+        "success": false,
+        "touched_id": null,
+        "done": false
+      }
+    },
+    {
+      "t": 22,
+      "action": "forward",
+      "reward": -0.01,
+      "event": "move",
+      "observation": {
+        "goal": "touch the cat",
+        "frame": ".....   ``:::~~~          ^^^~~---:::::::::::::......     ........................:::::::::::::---~~\n.....   ``:::~~~          ^^^~~---:::::::::::::......     ........................:::::::::::::---~~\n.....   ``:::~~~          ^^^~~---:::::::::::::......     ........................:::::::::::::---~~\n:::::...  ```\\\\\\        ((888))      \\\\bbb::::::::.....::::::..:::..:::::::::::::::::::ddd//      ((\n:::::...  ```\\\\\\        ((888))      \\\\bbb::::::::.....::::::..:::..:::::::::::::::::::ddd//      ((\n:::::...  ```\\\\\\        ((888))      \\\\bbb::::::::.....::::::..:::..:::::::::::::::::::ddd//      ((\n::::::::..      ~~---...__vvv          |||bbb..:::::::::::::::::::::::::::::::::::::ddd|||          \n::::::::..      ~~---...__vvv          |||bbb..:::::::::::::::::::::::::::::::::::::ddd|||          \n..::::::::::::::........  ~~~~~^^^???88888888bb......:::::::::::::::::::::::::::::dd88888888PPP^^^~~\n..::::::::::::::........  ~~~~~^^^???88888888bb......:::::::::::::::::::::::::::::dd88888888PPP^^^~~\n..::::::::::::::........  ~~~~~^^^???88888888bb......:::::::::::::::::::::::::::::dd88888888PPP^^^~~\n``...::::::::::::::::::::::::::...........~~~~~~~~   ..::::::::::::::::::::::::~~~~~~~~:::::::::::::\n``...::::::::::::::::::::::::::...........~~~~~~~~   ..::::::::::::::::::::::::~~~~~~~~:::::::::::::\n``...::::::::::::::::::::::::::...........~~~~~~~~   ..::::::::::::::::::::::::~~~~~~~~:::::::::::::\n\u00b7\u00b7```.....:::::::::::::::::::::::::::::\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7...\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7..........:::::::::::\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7::::::::::\n  ```.....:::::::::::::::::::::::::::::        ...        ..........:::::::::::           ::::::::::\n        ``...   ..:::::::::::::::::::          ...                ..:::::::::::...          ::::::::\n        ``...   ..:::::::::::::::::::          ...                ..:::::::::::...          ::::::::\n        ``...   ..:::::::::::::::::::          ...                ..:::::::::::...          ::::::::\n             ```..___   ..::::::::           ..                     ::::::::::::::..           :::::\n             ```..___   ..::::::::           ..                     ::::::::::::::..           :::::\n                     ```--...  :::           ..                     ::::::::::::::                ::\n                     ```--...  :::           ..                     ::::::::::::::                ::\n                     ```--...  :::           ..                     ::::::::::::::                ::\n                             ::...        :::________             ..::::::::________        ...:::::\n                             ::...        :::________             ..::::::::________        ...:::::\n                             ::...        :::________             ..::::::::________        ...:::::\n  ......-----~~~~~~~~~~~-----::+++:::::...   ~~~~~^^^??bbb.....::::::::dddPP^^^~~~~~...:::::++++++::\n  ......-----~~~~~~~~~~~-----::+++:::::...   ~~~~~^^^??bbb.....::::::::dddPP^^^~~~~~...:::::++++++::\n        ________..........-----```+++::::::::..           ```~~888~~'''           ..::::::::+++'''--\n        ________..........-----```+++::::::::..           ```~~888~~'''           ..::::::::+++'''--\n        ________..........-----```+++::::::::..           ```~~888~~'''           ..::::::::+++'''--\n  ~~~~~~        _____.....--------```__===:::::   ________gggdd888bbggg________   ::======__'''-----\n  ~~~~~~        _____.....--------```__===:::::   ________gggdd888bbggg________   ::======__'''-----\n  ~~~~~~        _____.....--------```__===:::::   ________gggdd888bbggg________   ::======__'''-----\n     ---~~~~~~~~     ___..-----~~~~~~``---...~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~,,,---''   ~~~~~\n     ---~~~~~~~~     ___..-----~~~~~~``---...~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~,,,---''   ~~~~~\n             ---~~~~~                                ~~~~~~~~~~~~~~~~~~~~~~~        ___   SSeeeaaall\n             ---~~~~~                                ~~~~~~~~~~~~~~~~~~~~~~~        ___   SSeeeaaall\n             ---~~~~~                                ~~~~~~~~~~~~~~~~~~~~~~~        ___   SSeeeaaall\n                                                                                                    \n                                                                                                    "
+      },
+      "privileged_state": {
+        "seed": 19,
+        "agent": {
+          "x": 7.256048984859848,
+          "z": 4.330387180069972,
+          "heading": 1.0327354123061516
+        },
+        "entities": [
+          {
+            "entity_id": "cat-01",
+            "label": "cat",
+            "x": 9.509828104197362,
+            "z": 4.686572094664111,
+            "radius": 0.85,
+            "provenance": {
+              "dataset": "apehex-ascii-art",
+              "source_id": "apehex:animals/232",
+              "path": "/media/ath/video/ascii-datasets/apehex-ascii-art/asciiart/train/animals.parquet",
+              "caption": "",
+              "labels": "Animals,Cats",
+              "content_sha256": "9ab9e5ea6ececd493b037c6471dac30167171622e1bf50579b88c494c39b2a9b",
+              "width": 59,
+              "height": 24
+            }
+          },
+          {
+            "entity_id": "amoeba-01",
+            "label": "amoeba on skateboard",
+            "x": 1.1316662121472303,
+            "z": 8.751833650452879,
+            "radius": 0.55,
+            "provenance": {
+              "dataset": "apehex-ascii-art",
+              "source_id": "apehex:animals/7#skateboarding",
+              "path": "/media/ath/video/ascii-datasets/apehex-ascii-art/asciiart/train/animals.parquet",
+              "caption": "ameoba skateboarding",
+              "labels": "Animals,Amoeba",
+              "content_sha256": "db960896edb0e7ff15103684bf5e360e7ec5b9f07bdd3287ad9b0701a4e01754",
+              "width": 13,
+              "height": 2
+            }
+          },
+          {
+            "entity_id": "dog-01",
+            "label": "dog",
+            "x": -7.42904004996493,
+            "z": 9.397512127984626,
+            "radius": 0.9,
+            "provenance": {
+              "dataset": "apehex-ascii-art",
+              "source_id": "apehex:animals/331",
+              "path": "/media/ath/video/ascii-datasets/apehex-ascii-art/asciiart/train/animals.parquet",
+              "caption": "Wayne by Keely",
+              "labels": "Animals,Dogs",
+              "content_sha256": "35fe0bf98fb70f7040021265d6887c1fba392ebf27d2d9f70ad4fae4551b908d",
+              "width": 34,
+              "height": 22
+            }
+          }
+        ],
+        "success": false,
+        "touched_id": null,
+        "done": false
+      }
+    },
+    {
+      "t": 23,
+      "action": "forward",
+      "reward": -0.01,
+      "event": "move",
+      "observation": {
+        "goal": "touch the cat",
+        "frame": "::::::::::::::::::::::................~~~~~~~~~~~    ....::::::::::::::::::::::::::::::::::~~~~~~~~~\n::::::::::::::::::::::................~~~~~~~~~~~    ....::::::::::::::::::::::::::::::::::~~~~~~~~~\n::::::::::::::::::::::::::::::::::           ....           ................:::::::::::::::         \n::::::::::::::::::::::::::::::::::           ....           ................:::::::::::::::         \n::::::::::::::::::::::::::::::::::           ....           ................:::::::::::::::         \n::::::::::::::::::::::::::::::::::           ....           ................:::::::::::::::         \n...:::::::::::::::::::::::::::               ....                       ....:::::::::::::::....     \n...:::::::::::::::::::::::::::               ....                       ....:::::::::::::::....     \n...:::::::::::::::::::::::::::               ....                       ....:::::::::::::::....     \n...:::::::::::::::::::::::::::               ....                       ....:::::::::::::::....     \n...____    ....:::::::::::               ....                               :::::::::::::::::::.... \n...____    ....:::::::::::               ....                               :::::::::::::::::::.... \n...____    ....:::::::::::               ....                               :::::::::::::::::::.... \n...____    ....:::::::::::               ....                               :::::::::::::::::::.... \n\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7````----....\u00b7\u00b7\u00b7::::\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7....\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7:::::::::::::::::::\u00b7\u00b7\u00b7\u00b7\u00b7\n       ````----....   ::::               ....                               :::::::::::::::::::     \n       ````----....   ::::               ....                               :::::::::::::::::::     \n       ````----....   ::::               ....                               :::::::::::::::::::     \n                   :::....            :::____________                   ....:::::::::::____________ \n                   :::....            :::____________                   ....:::::::::::____________ \n                   :::....            :::____________                   ....:::::::::::____________ \n~~~~~~~~~~~--------:::++++::::::::....   ~~~~~~~~^^^^????bbb........::::::::::::dddPPPP^^^^~~~~~~~~.\n~~~~~~~~~~~--------:::++++::::::::....   ~~~~~~~~^^^^????bbb........::::::::::::dddPPPP^^^^~~~~~~~~.\n~~~~~~~~~~~--------:::++++::::::::....   ~~~~~~~~^^^^????bbb........::::::::::::dddPPPP^^^^~~~~~~~~.\n~~~~~~~~~~~--------:::++++::::::::....   ~~~~~~~~^^^^????bbb........::::::::::::dddPPPP^^^^~~~~~~~~.\n...............-------````++++:::::::::::....               ````~~~~8888~~~~''''               ....:\n...............-------````++++:::::::::::....               ````~~~~8888~~~~''''               ....:\n...............-------````++++:::::::::::....               ````~~~~8888~~~~''''               ....:\n...............-------````++++:::::::::::....               ````~~~~8888~~~~''''               ....:\n_______........-----------````____====:::::::    ___________ggggdddd8888bbbbgggg___________    ::::=\n_______........-----------````____====:::::::    ___________ggggdddd8888bbbbgggg___________    ::::=\n_______........-----------````____====:::::::    ___________ggggdddd8888bbbbgggg___________    ::::=\n_______........-----------````____====:::::::    ___________ggggdddd8888bbbbgggg___________    ::::=\n       ____....-------~~~~~~~~````----...~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~,\n       ____....-------~~~~~~~~````----...~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~,\n       ____....-------~~~~~~~~````----...~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~,\n       ____....-------~~~~~~~~````----...~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~,\n~~~~~~~                                              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~            _\n~~~~~~~                                              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~            _\n~~~~~~~                                              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~            _\n~~~~~~~                                              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~            _\n                                                                                                    "
+      },
+      "privileged_state": {
+        "seed": 19,
+        "agent": {
+          "x": 7.814206599079836,
+          "z": 4.663493886229201,
+          "heading": 1.0327354123061516
+        },
+        "entities": [
+          {
+            "entity_id": "cat-01",
+            "label": "cat",
+            "x": 9.509828104197362,
+            "z": 4.686572094664111,
+            "radius": 0.85,
+            "provenance": {
+              "dataset": "apehex-ascii-art",
+              "source_id": "apehex:animals/232",
+              "path": "/media/ath/video/ascii-datasets/apehex-ascii-art/asciiart/train/animals.parquet",
+              "caption": "",
+              "labels": "Animals,Cats",
+              "content_sha256": "9ab9e5ea6ececd493b037c6471dac30167171622e1bf50579b88c494c39b2a9b",
+              "width": 59,
+              "height": 24
+            }
+          },
+          {
+            "entity_id": "amoeba-01",
+            "label": "amoeba on skateboard",
+            "x": 1.1316662121472303,
+            "z": 8.751833650452879,
+            "radius": 0.55,
+            "provenance": {
+              "dataset": "apehex-ascii-art",
+              "source_id": "apehex:animals/7#skateboarding",
+              "path": "/media/ath/video/ascii-datasets/apehex-ascii-art/asciiart/train/animals.parquet",
+              "caption": "ameoba skateboarding",
+              "labels": "Animals,Amoeba",
+              "content_sha256": "db960896edb0e7ff15103684bf5e360e7ec5b9f07bdd3287ad9b0701a4e01754",
+              "width": 13,
+              "height": 2
+            }
+          },
+          {
+            "entity_id": "dog-01",
+            "label": "dog",
+            "x": -7.42904004996493,
+            "z": 9.397512127984626,
+            "radius": 0.9,
+            "provenance": {
+              "dataset": "apehex-ascii-art",
+              "source_id": "apehex:animals/331",
+              "path": "/media/ath/video/ascii-datasets/apehex-ascii-art/asciiart/train/animals.parquet",
+              "caption": "Wayne by Keely",
+              "labels": "Animals,Dogs",
+              "content_sha256": "35fe0bf98fb70f7040021265d6887c1fba392ebf27d2d9f70ad4fae4551b908d",
+              "width": 34,
+              "height": 22
+            }
+          }
+        ],
+        "success": false,
+        "touched_id": null,
+        "done": false
+      }
+    },
+    {
+      "t": 24,
+      "action": "forward",
+      "reward": 1.0,
+      "event": "touched_target",
+      "observation": {
+        "goal": "touch the cat",
+        "frame": ":......                     :::::::____________________                                  .......::::\n:......                     :::::::____________________                                  .......::::\n:......                     :::::::____________________                                  .......::::\n:......                     :::::::____________________                                  .......::::\n:......                     :::::::____________________                                  .......::::\n:......                     :::::::____________________                                  .......::::\n:++++++::::::::::::::.......       ~~~~~~~~~~~~~^^^^^^^???????bbbbbbb..............:::::::::::::::::\n:++++++::::::::::::::.......       ~~~~~~~~~~~~~^^^^^^^???????bbbbbbb..............:::::::::::::::::\n:++++++::::::::::::::.......       ~~~~~~~~~~~~~^^^^^^^???????bbbbbbb..............:::::::::::::::::\n:++++++::::::::::::::.......       ~~~~~~~~~~~~~^^^^^^^???????bbbbbbb..............:::::::::::::::::\n:++++++::::::::::::::.......       ~~~~~~~~~~~~~^^^^^^^???????bbbbbbb..............:::::::::::::::::\n:++++++::::::::::::::.......       ~~~~~~~~~~~~~^^^^^^^???????bbbbbbb..............:::::::::::::::::\n:++++++::::::::::::::.......       ~~~~~~~~~~~~~^^^^^^^???????bbbbbbb..............:::::::::::::::::\n-``````+++++++:::::::::::::::::::::.......                           ```````~~~~~~~888888~~~~~~~''''\n-``````+++++++:::::::::::::::::::::.......\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7\u00b7```````~~~~~~~888888~~~~~~~''''\n-``````+++++++:::::::::::::::::::::.......                           ```````~~~~~~~888888~~~~~~~''''\n-``````+++++++:::::::::::::::::::::.......                           ```````~~~~~~~888888~~~~~~~''''\n-``````+++++++:::::::::::::::::::::.......                           ```````~~~~~~~888888~~~~~~~''''\n-``````+++++++:::::::::::::::::::::.......                           ```````~~~~~~~888888~~~~~~~''''\n-``````+++++++:::::::::::::::::::::.......                           ```````~~~~~~~888888~~~~~~~''''\n-------```````_______=======::::::::::::::      _____________________gggggggddddddd888888bbbbbbbgggg\n-------```````_______=======::::::::::::::      _____________________gggggggddddddd888888bbbbbbbgggg\n-------```````_______=======::::::::::::::      _____________________gggggggddddddd888888bbbbbbbgggg\n-------```````_______=======::::::::::::::      _____________________gggggggddddddd888888bbbbbbbgggg\n-------```````_______=======::::::::::::::      _____________________gggggggddddddd888888bbbbbbbgggg\n-------```````_______=======::::::::::::::      _____________________gggggggddddddd888888bbbbbbbgggg\n-------```````_______=======::::::::::::::      _____________________gggggggddddddd888888bbbbbbbgggg\n-~~~~~~~~~~~~~```````-------.......~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n-~~~~~~~~~~~~~```````-------.......~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n-~~~~~~~~~~~~~```````-------.......~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n-~~~~~~~~~~~~~```````-------.......~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n-~~~~~~~~~~~~~```````-------.......~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n-~~~~~~~~~~~~~```````-------.......~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n-~~~~~~~~~~~~~```````-------.......~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n                                                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n                                                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n                                                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n                                                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n                                                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n                                                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n                                                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n                                                                                                    "
+      },
+      "privileged_state": {
+        "seed": 19,
+        "agent": {
+          "x": 8.372364213299825,
+          "z": 4.99660059238843,
+          "heading": 1.0327354123061516
+        },
+        "entities": [
+          {
+            "entity_id": "cat-01",
+            "label": "cat",
+            "x": 9.509828104197362,
+            "z": 4.686572094664111,
+            "radius": 0.85,
+            "provenance": {
+              "dataset": "apehex-ascii-art",
+              "source_id": "apehex:animals/232",
+              "path": "/media/ath/video/ascii-datasets/apehex-ascii-art/asciiart/train/animals.parquet",
+              "caption": "",
+              "labels": "Animals,Cats",
+              "content_sha256": "9ab9e5ea6ececd493b037c6471dac30167171622e1bf50579b88c494c39b2a9b",
+              "width": 59,
+              "height": 24
+            }
+          },
+          {
+            "entity_id": "amoeba-01",
+            "label": "amoeba on skateboard",
+            "x": 1.1316662121472303,
+            "z": 8.751833650452879,
+            "radius": 0.55,
+            "provenance": {
+              "dataset": "apehex-ascii-art",
+              "source_id": "apehex:animals/7#skateboarding",
+              "path": "/media/ath/video/ascii-datasets/apehex-ascii-art/asciiart/train/animals.parquet",
+              "caption": "ameoba skateboarding",
+              "labels": "Animals,Amoeba",
+              "content_sha256": "db960896edb0e7ff15103684bf5e360e7ec5b9f07bdd3287ad9b0701a4e01754",
+              "width": 13,
+              "height": 2
+            }
+          },
+          {
+            "entity_id": "dog-01",
+            "label": "dog",
+            "x": -7.42904004996493,
+            "z": 9.397512127984626,
+            "radius": 0.9,
+            "provenance": {
+              "dataset": "apehex-ascii-art",
+              "source_id": "apehex:animals/331",
+              "path": "/media/ath/video/ascii-datasets/apehex-ascii-art/asciiart/train/animals.parquet",
+              "caption": "Wayne by Keely",
+              "labels": "Animals,Dogs",
+              "content_sha256": "35fe0bf98fb70f7040021265d6887c1fba392ebf27d2d9f70ad4fae4551b908d",
+              "width": 34,
+              "height": 22
+            }
+          }
+        ],
+        "success": true,
+        "touched_id": "cat-01",
+        "done": true
+      }
+    }
+  ]
+}

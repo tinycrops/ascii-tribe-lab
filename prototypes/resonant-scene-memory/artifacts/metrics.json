@@ -1,0 +1,153 @@
+{
+  "experiment": "resonant factorized scene memory v1",
+  "observation_contract": "goal text + first-person ASCII frame + previous action",
+  "development_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39
+  ],
+  "held_out_seeds": [
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79
+  ],
+  "parameters": {
+    "visual_threshold": 0.945,
+    "memory_lock_steps": 14,
+    "phasor_dimension": 384,
+    "bearing_bins": 13,
+    "projected_widths": [
+      8,
+      65
+    ],
+    "resonator_max_iterations": 12
+  },
+  "splits": {
+    "development": {
+      "ascii_template": {
+        "episodes": 40,
+        "successes": 32,
+        "success_rate": 0.8,
+        "mean_steps_success": 23.0625,
+        "timeouts": 8,
+        "wrong_contacts": 0
+      },
+      "explicit_filter": {
+        "episodes": 40,
+        "successes": 33,
+        "success_rate": 0.825,
+        "mean_steps_success": 23.818181818181817,
+        "timeouts": 7,
+        "wrong_contacts": 0
+      },
+      "resonant_factorized": {
+        "episodes": 40,
+        "successes": 37,
+        "success_rate": 0.925,
+        "mean_steps_success": 25.756756756756758,
+        "timeouts": 2,
+        "wrong_contacts": 1
+      }
+    },
+    "held_out": {
+      "ascii_template": {
+        "episodes": 40,
+        "successes": 31,
+        "success_rate": 0.775,
+        "mean_steps_success": 22.096774193548388,
+        "timeouts": 9,
+        "wrong_contacts": 0
+      },
+      "explicit_filter": {
+        "episodes": 40,
+        "successes": 32,
+        "success_rate": 0.8,
+        "mean_steps_success": 22.75,
+        "timeouts": 8,
+        "wrong_contacts": 0
+      },
+      "resonant_factorized": {
+        "episodes": 40,
+        "successes": 33,
+        "success_rate": 0.825,
+        "mean_steps_success": 23.303030303030305,
+        "timeouts": 6,
+        "wrong_contacts": 1
+      }
+    }
+  }
+}

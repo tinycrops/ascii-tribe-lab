@@ -1,0 +1,60 @@
+<!doctype html><html><head><meta charset=utf-8><title>agent eval · touch the cat</title><style>
+ body{background:#0c0d10;color:#cdd2da;font:13px/1.55 ui-monospace,Menlo,monospace;margin:0;padding:28px;max-width:1040px}
+ h1{font-size:19px;margin:0 0 4px} h2{font-size:13px;color:#8a90a0;margin:24px 0 8px}
+ .sub{color:#7d828c;max-width:840px;margin-bottom:16px;line-height:1.6} code{color:#f5c451}
+ .verdict{padding:11px 14px;border-radius:8px;margin:6px 0 18px;font-weight:600;
+   background:#13301f;
+   border:1px solid #2a6b48;color:#5fd39a}
+ .cols{display:flex;gap:22px;flex-wrap:wrap;align-items:flex-start}
+ .row{display:flex;align-items:center;gap:10px;margin:6px 0} .nm{width:90px;color:#cdd2da}
+ .track{flex:1;background:#14161b;border:1px solid #23262e;border-radius:6px;height:22px;overflow:hidden}
+ .fill{height:100%;border-radius:5px;color:#04110a;font-weight:700;display:flex;align-items:center;justify-content:flex-end;padding-right:8px;font-size:11px}
+ .meta{width:80px;color:#7d828c;font-size:11px}
+ pre{background:#000;padding:8px;border-radius:5px;color:#9fe6c0;font-size:9px;line-height:1.05;white-space:pre;overflow:auto;max-height:200px}
+ .leg span{margin-right:16px;font-size:11px} .sw{display:inline-block;width:10px;height:10px;border-radius:2px;vertical-align:middle;margin-right:4px}
+</style></head><body>
+<h1>agent eval — “touch the cat”</h1>
+<div class=sub>Two real ASCII objects in the 3D world; the agent is told to touch the cat. Recognition is
+<b>resolution-gated</b>: <code>cos(img(obj@cols),"a cat") − cos(img,"a dog")</code> precomputed per object (frozen,
+6 cols, cached Gemini). Far away the objects are blobs and the reading is ambiguous; the agent
+must approach to resolve which is the cat. 40 random scenes per policy.</div>
+<div class=verdict>recognizer 92% · nearest 50% · random 5% —
+ recognition beats homing & chance: the eval has teeth and the agent must see, not just move.</div>
+<div class=cols>
+ <div style='flex:1;min-width:330px'><h2>a recognizer episode (top-down) — ✓ touched the cat</h2><svg viewBox='0 0 520 360' width='100%' style='max-width:520px;background:#0a0b0e;border:1px solid #23262e;border-radius:8px'><polyline points='260,330 266,318 272,306 278,294 284,281 290,269 296,257 302,245 308,233 314,221' fill='none' stroke='#7fd0ff' stroke-width='2' opacity=.85/><circle cx='323' cy='202' r='69' fill='none' stroke='#3ddc84' stroke-dasharray='3,3' opacity=.5/><circle cx='323' cy='202' r='6' fill='#3ddc84'/><text x='323' y='190' fill='#3ddc84' font-size='12' text-anchor='middle'>a cat</text><circle cx='49' cy='256' r='69' fill='none' stroke='#e0a13a' stroke-dasharray='3,3' opacity=.5/><circle cx='49' cy='256' r='6' fill='#e0a13a'/><text x='49' y='244' fill='#e0a13a' font-size='12' text-anchor='middle'>a dog</text><circle cx='260' cy='330' r='5' fill='#7fd0ff'/><text x='260' y='348' fill='#7fd0ff' font-size='11' text-anchor='middle'>start</text><text x='30' y='352' fill='#555b66' font-size='10'>x →</text><text x='8' y='30' fill='#555b66' font-size='10'>z (depth) ↑</text></svg>
+  <div class=leg style='margin-top:6px'><span><i class=sw style='background:#3ddc84'></i>cat (target)</span>
+  <span><i class=sw style='background:#e0a13a'></i>dog (distractor)</span><span><i class=sw style='background:#7fd0ff'></i>agent path</span></div></div>
+ <div style='flex:1;min-width:330px'><h2>success rate by policy</h2><div class=row><div class=nm>random</div><div class=track><div class=fill style='width:5%;background:#6b7079'>5%</div></div><div class=meta>40.5 steps</div></div><div class=row><div class=nm>nearest</div><div class=track><div class=fill style='width:50%;background:#6b7079'>50%</div></div><div class=meta>10.2 steps</div></div><div class=row><div class=nm>recognizer</div><div class=track><div class=fill style='width:92%;background:#3ddc84'>92%</div></div><div class=meta>13.4 steps</div></div>
+  <h2>recognition vs resolution (cat-read)</h2><svg viewBox='0 0 460 180' width='100%' style='max-width:460px'><line x1='34' y1='53' x2='450' y2='53' stroke='#3a3f48' stroke-dasharray='2,4'/><path d='M34,12 L117,22 L200,16 L284,29 L367,32 L450,29' fill='none' stroke='#3ddc84' stroke-width='2'/><path d='M34,27 L117,40 L200,146 L284,136 L367,110 L450,46' fill='none' stroke='#e0a13a' stroke-width='2'/><text x='34' y='160' fill='#7d828c' font-size='9' text-anchor='middle'>33</text><text x='117' y='160' fill='#7d828c' font-size='9' text-anchor='middle'>50</text><text x='200' y='160' fill='#7d828c' font-size='9' text-anchor='middle'>75</text><text x='284' y='160' fill='#7d828c' font-size='9' text-anchor='middle'>100</text><text x='367' y='160' fill='#7d828c' font-size='9' text-anchor='middle'>150</text><text x='450' y='160' fill='#7d828c' font-size='9' text-anchor='middle'>250</text><text x='34' y='176' fill='#7d828c' font-size='9'>cols (← far · near →)</text></svg>
+  <div class=leg><span><i class=sw style='background:#3ddc84'></i>cat object</span><span><i class=sw style='background:#e0a13a'></i>dog object</span></div></div>
+</div>
+<h2>the objects (real corpus art)</h2>
+<div class=cols><div><div class=sub>cat 35x6</div><pre>      /&quot;;;:;;&quot;\                   
+    (:;/\,-,/\;;)                 
+   (:;{  d b  }:;)                
+    (:;\__Y__/;;)-----------,,_   
+     ,..\  ,..\      ___/___)__`\ 
+ldb (,,,)~(,,,)`-._##____________)</pre></div>
+ <div><div class=sub>dog 77x22</div><pre>           ___                                                              
+       .-&#x27;`   `&#x27;-.                                                          
+   _,.&#x27;.===   ===.&#x27;.,_                                                      
+  / /  .___. .___.  \ \                                                     
+ / /   ( o ) ( o )   \ \                                            _       
+: /|    &#x27;-&#x27;___&#x27;-&#x27;    |\ ;                                          (_)      
+| |`\_,.-&#x27;`   `&quot;-.,_/&#x27;| |                                          /|       
+| |  \             /  | |                                         /\;       
+| |   \           /   | | _                              ___     /\/        
+| |    \   __    /\   | |&#x27; `\-.-.-.-.-.-.-.-.-.-.-.-.-./`   `&quot;-,/\/         
+| |     \ (__)  /\ `-&#x27;| |    `\ \ \ \ \ \ \ \ \ \ \ \ \`\       \/          
+| |      \-...-/  `-,_| |      \`\ \ \ \ \ \ \ \ \ \ \ \ \       \          
+| |       &#x27;---&#x27;    /  | |       | | | | | | | | | | | | | |       |         
+| |               |   | |       | | | | | | | | | | | | | |       |         
+\_/               |   \_/       | | | | | | | | | | | | | | .--.  ;Dog House
+                  |       .--.  | | | | | | | | | | | | | | |  | /          
+                   \      |  | / / / / / / / / / / / / / /  |  |/           
+               jgs |`-.___|  |/-&#x27;-&#x27;-&#x27;-&#x27;-&#x27;-&#x27;-&#x27;-&#x27;-&#x27;-&#x27;-&#x27;-&#x27;-&#x27;`--|  |            
+            ,.-----&#x27;~~;   |  |                  (_(_(______)|  |            
+           (_(_(_______)  |  |                        ,-----`~~~\           
+                    ,-----`~~~\                      (_(_(_______)          
+                   (_(_(_______)                                            </pre></div></div>
+</body></html>

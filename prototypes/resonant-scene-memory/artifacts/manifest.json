@@ -1,0 +1,22 @@
+{
+  "experiment": "resonant factorized scene memory v1",
+  "created_by": "prototypes/resonant-scene-memory/render.py",
+  "replay_seed": 2,
+  "replay_reason": "declared development seed where exact template timed out",
+  "fps": 8,
+  "frame_count": 49,
+  "canvas": [
+    1440,
+    900
+  ],
+  "inputs": [
+    "metrics.json",
+    "replay_seed_2.json"
+  ],
+  "outputs": [
+    "rfsm_touch_cat.mp4",
+    "rfsm_touch_cat.gif",
+    "rfsm_contact_sheet.png",
+    "index.html"
+  ]
+}

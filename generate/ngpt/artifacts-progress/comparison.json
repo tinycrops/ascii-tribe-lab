@@ -1,0 +1,10 @@
+{
+  "eval_batches": 100,
+  "batch_size": 12,
+  "tokens": 576,
+  "seed": 20260614,
+  "ngpt_val_loss": 1.102643023133278,
+  "baseline_val_loss": 1.1997539389133454,
+  "ngpt_params": 3180253,
+  "baseline_params": 3334912
+}

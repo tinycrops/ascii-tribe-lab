@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="dark">
+    <title>ASCII Tribe Atlas</title>
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <header class="masthead">
+      <div>
+        <p class="eyebrow">ASCII Tribe Lab / Local Corpus</p>
+        <h1>ASCII Tribe Atlas</h1>
+        <p class="dek">Complete artworks and exact training crops, kept distinct.</p>
+      </div>
+      <div class="totals" id="totals">Indexing the archive...</div>
+    </header>
+
+    <div class="workspace">
+      <aside class="controls">
+        <div class="family-switch" role="group" aria-label="Artifact family">
+          <button class="family active" data-family="complete">Complete works</button>
+          <button class="family" data-family="crops">32x32 crops</button>
+        </div>
+
+        <label class="field complete-control">
+          <span>Search metadata</span>
+          <input id="search" type="search" placeholder="cat, castle, portrait...">
+        </label>
+        <label class="field complete-control">
+          <span>Dataset</span>
+          <select id="dataset"><option value="">All datasets</option></select>
+        </label>
+        <label class="field complete-control">
+          <span>Category</span>
+          <select id="category"><option value="">All categories</option></select>
+        </label>
+
+        <div class="crop-controls hidden">
+          <label class="field">
+            <span>Minimum ink <output id="minDensityValue">10%</output></span>
+            <input id="minDensity" type="range" min="0" max="100" value="10">
+          </label>
+          <label class="field">
+            <span>Maximum ink <output id="maxDensityValue">100%</output></span>
+            <input id="maxDensity" type="range" min="0" max="100" value="100">
+          </label>
+          <p class="note">These are the exact printable-ASCII arrays in <code>grids.npz</code>. Their source IDs and crop coordinates were not stored.</p>
+        </div>
+
+        <div class="shortcuts">
+          <button id="random" type="button">Random page</button>
+          <button id="reset" type="button">Reset filters</button>
+        </div>
+        <div class="archive-note" id="archiveNote"></div>
+      </aside>
+
+      <main>
+        <nav class="toolbar" aria-label="Gallery pagination">
+          <p id="resultCount">Loading...</p>
+          <div>
+            <button id="previous" type="button">Previous</button>
+            <button id="next" type="button">Next</button>
+          </div>
+        </nav>
+        <section class="gallery" id="gallery" aria-live="polite"></section>
+      </main>
+
+      <aside class="inspector" id="inspector">
+        <div class="inspector-heading">
+          <div>
+            <p class="eyebrow">Selected artifact</p>
+            <h2 id="detailTitle">Choose a work</h2>
+          </div>
+          <button id="copy" type="button" disabled>Copy text</button>
+        </div>
+        <p class="metadata" id="detailMeta"></p>
+        <div class="ascii detail" id="detailAscii"></div>
+        <dl id="detailFields"></dl>
+      </aside>
+    </div>
+
+    <template id="cardTemplate">
+      <button class="card" type="button">
+        <span class="card-heading">
+          <span class="kicker"></span>
+          <strong></strong>
+          <span class="dimensions"></span>
+        </span>
+        <span class="ascii preview"></span>
+      </button>
+    </template>
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>

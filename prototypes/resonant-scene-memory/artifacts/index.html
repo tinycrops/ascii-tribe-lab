@@ -1,0 +1,32 @@
+<!doctype html><html><head><meta charset=utf-8>
+<title>Resonant Factorized Scene Memory</title><style>
+body{background:#0b0d11;color:#d7dde6;font:14px/1.55 ui-monospace,monospace;margin:0;padding:34px;max-width:1120px}
+h1{font-size:23px;margin:0} h2{font-size:16px;color:#70cfff;margin-top:30px}
+.sub{color:#929ba8;max-width:980px} .hero{width:100%;max-width:1050px;border:1px solid #303640;border-radius:8px}
+.result{background:#12351f;border:1px solid #2e7249;padding:13px 16px;border-radius:7px;max-width:980px}
+table{border-collapse:collapse;width:100%} th,td{padding:8px 10px;border-bottom:1px solid #262c34;text-align:left}
+th{color:#70cfff} a{color:#70cfff} code{color:#bce58e}
+</style></head><body>
+<h1>Resonant Factorized Scene Memory</h1>
+<p class=sub>A conservative observation-only extension of the exact ASCII template policy.
+It binds language-clamped identity, bearing, and projected width in complex phasor
+codebooks, then uses recurrent cleanup only after exact perception fails.</p>
+<p class=result><b>Held out:</b> exact template 77.5% · explicit filter 80.0% ·
+RFSM 82.5%. The gain is modest: RFSM made one wrong contact and took slightly
+longer on successful episodes.</p>
+<a href="rfsm_touch_cat.mp4"><img class=hero src="rfsm_contact_sheet.png" alt="RFSM replay"></a>
+<p><a href="rfsm_touch_cat.mp4">MP4</a> · <a href="rfsm_touch_cat.gif">GIF</a> ·
+<a href="metrics.json">metrics</a> · <a href="episodes.json">episode outcomes</a> ·
+<a href="replay_seed_2.json">complete replay</a> · <a href="manifest.json">manifest</a></p>
+<h2>Results</h2>
+<table><tr><th>split</th><th>policy</th><th>successes</th><th>rate</th><th>steps/success</th><th>wrong contacts</th></tr>
+<tr><td>development</td><td>ascii_template</td><td>32/40</td><td>80.0%</td><td>23.1</td><td>0</td></tr><tr><td>development</td><td>explicit_filter</td><td>33/40</td><td>82.5%</td><td>23.8</td><td>0</td></tr><tr><td>development</td><td>resonant_factorized</td><td>37/40</td><td>92.5%</td><td>25.8</td><td>1</td></tr><tr><td>held_out</td><td>ascii_template</td><td>31/40</td><td>77.5%</td><td>22.1</td><td>0</td></tr><tr><td>held_out</td><td>explicit_filter</td><td>32/40</td><td>80.0%</td><td>22.8</td><td>0</td></tr><tr><td>held_out</td><td>resonant_factorized</td><td>33/40</td><td>82.5%</td><td>23.3</td><td>1</td></tr></table>
+<h2>Interpretation</h2>
+<p class=sub>The first unconstrained RFSM attempt overfit development and fell below
+the held-out baseline. The retained version is conservative: exact detections and
+their bounded lock remain untouched, while resonant recovery activates after a
+fruitless scan. This recovered seed 2, where the baseline timed out, and improved
+aggregate held-out success by two episodes. The explicit filter recovered one;
+therefore only one held-out episode currently separates resonant factorization
+from a simpler filter. FOAM and residue-number path integration are not yet tested.</p>
+</body></html>

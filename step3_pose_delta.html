@@ -1,0 +1,161 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>ascii-tribe-lab · step 3</title>
+<style>
+ :root { color-scheme:dark; }
+ body { margin:0; background:#0d0f12; color:#d7dae0; font-family:-apple-system,system-ui,sans-serif; }
+ .nav { padding:14px 32px; border-bottom:1px solid #20242b; font-size:12px; display:flex; flex-wrap:wrap; gap:6px; align-items:center; }
+ .nav .home { color:#7d96d6; font-weight:700; text-decoration:none; margin-right:10px; }
+ .navc { color:#79808b; text-decoration:none; padding:3px 9px; border-radius:5px; }
+ .navc.on { color:#0d0f12; background:#7d96d6; font-weight:700; }
+ header { padding:24px 32px 6px; }
+ h1 { margin:6px 0 0; font-size:19px; font-weight:600; }
+ .sub { color:#8b919c; font-size:13px; margin-top:6px; max-width:940px; line-height:1.5; }
+ .card { background:#15181d; border:1px solid #23272e; border-radius:12px; padding:16px 18px; }
+ .card h2 { margin:0 0 10px; font-size:11px; text-transform:uppercase; letter-spacing:1.1px; color:#7d96d6; font-weight:600; }
+ pre.art { margin:0; font-family:"DejaVu Sans Mono",Menlo,monospace; color:#e8eaed; white-space:pre; overflow:auto; }
+ .photo-wrap { display:flex; align-items:center; justify-content:center; }
+ img { max-width:100%; max-height:240px; border-radius:8px; }
+ .metr { margin-top:10px; font-size:11px; color:#79808b; font-family:"DejaVu Sans Mono",monospace; }
+ table { border-collapse:collapse; font-family:"DejaVu Sans Mono",monospace; font-size:12px; }
+ th,td { text-align:left; padding:5px 12px; border-bottom:1px solid #23272e; color:#aeb4be; }
+ th { color:#7d96d6; }
+ tr.hit td { color:#bfe6c2; background:#16241a; }
+ .note { margin:16px 32px 30px; padding:16px 20px; border-radius:10px; font-size:13px; line-height:1.6; max-width:980px; }
+ .note.amber { background:#161310; border:1px solid #3a2e1c; color:#c9b790; }
+ .note.green { background:#10160f; border:1px solid #244a26; color:#a7d6a9; }
+ .note b { color:#e8d4a0; } .note.green b { color:#cdeccf; }
+ footer { padding:0 32px 44px; color:#5d636d; font-size:12px; }
+ a { color:#7d96d6; }
+</style></head><body>
+<div class="nav"><a class="home" href="index.html">ascii-tribe-lab</a><a class="navc" href="step0_side_by_side.html">0 first pairing</a> · <a class="navc" href="step1_abc.html">1 common medium (A/B/C)</a> · <a class="navc" href="step2_figure_ground.html">2 figure / ground</a> · <a class="navc on" href="step3_pose_delta.html">3 pose & delta</a> · <a class="navc" href="step4_segmentation.html">4 SAM3 segmentation</a> · <a class="navc" href="step5_brain_space.html">5 Tribev2 brain space</a> · <a class="navc" href="step6_resolution_journey.html">6 resolution journey</a> · <a class="navc" href="step7_model_compare.html">7 TRIBE vs Gemini</a></div>
+<header><h1>Step 3 — pose & delta</h1><div class="sub">A crude ink-mask distance, measured under each rigid pose transform — and the case where it disagrees with what you can plainly see.</div></header>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:18px;padding:18px 32px 8px;">
+ <div class="card"><h2>the drawing (target)</h2><pre class="art" style="font-size:16px;line-height:1.12;color:#bfe6c2;"> /\     /\
+{  `---&#x27;  }
+{  O   O  }
+~~&gt;  V  &lt;~~
+ \  \|/  /
+  `-----&#x27;__
+  /     \  `^\_
+ {       }\ |\_\_   W
+ |  \_/  |/ /  \_\_( )
+  \__/  /(_E     \__/
+    (  /
+     MM</pre><div class="metr">density 0.333 · diversity 1.0 · 23×12</div></div>
+ <div class="card"><h2>distances — and where they mislead</h2><table><tr><th>alignment</th><th>δ (ink-mask)</th><th></th></tr><tr class=''><td>unaligned</td><td>0.428</td><td></td></tr><tr class='hit'><td>mirror (vert. axis)</td><td>0.464</td><td><span style="color:#cdeccf;">◀ best pose (eye)</span></td></tr><tr class=''><td>flip top/bottom</td><td>0.384</td><td><span style="color:#9aa0aa;">δ-lowest</span></td></tr><tr class=''><td>rotate 90°</td><td>0.453</td><td></td></tr><tr class=''><td>rotate 270°</td><td>0.388</td><td></td></tr></table><div class="metr" style="margin-top:12px;">δ = fraction of cells whose ink/blank state disagrees. 0 = identical footprint.</div></div>
+</div>
+<div style="display:grid;grid-template-columns:repeat(5,1fr);gap:14px;padding:8px 32px 8px;"><div class="card"><h2>unaligned · δ=0.428</h2><pre class="art" style="font-size:12px;line-height:1.12;">         .             
+     .....             
+     :.       :        
+    ..        :===:    
+ . ::---::::::=*++:    
+  -+*+++++++*#++=-:    
+.-*#*******+##**+=--=- 
+:**+=-=++----==--====- 
+:=#+                   
+::=%+:.                
+:::-=:                 
+:::: :                 </pre><div class="metr">overlap map (# both · - drawing · + photo):</div><pre class="art" style="font-size:12px;line-height:1.12;"> --     -#-            
+-  --###++--           
+-  - ++-  --  +        
+--- +#  ----  +++++    
+ # +###++##++++++++    
+  ##########+++++++    
+++#+++++#++#####++++++ 
++#+++++++##+#####+++## 
++#++---  -- -  ----- --
+++####+ ----     ----- 
+++++#+ --              
+++++ #--               </pre></div><div class="card" style="border-color:#cdeccf;"><h2>mirror (vert. axis) · δ=0.464</h2><pre class="art" style="font-size:12px;line-height:1.12;color:#bfe6c2;">             .         
+             .....     
+        :       .:     
+    :===:        ..    
+    :++*=::::::---:: . 
+    :-=++#*+++++++*+-  
+ -=--=+**##+*******#*-.
+ -====--==----++=-=+**:
+                   +#=:
+                .:+%=::
+                 :=-:::
+                 : ::::</pre><div class="metr">overlap map (# both · - drawing · + photo):</div><pre class="art" style="font-size:12px;line-height:1.12;"> --     ---  +         
+-  -----  -- +++++     
+-  -   -+ --    ++     
+--- +#++#---     ++    
+ -  ###++##+++++++++ + 
+  --########+++++++++  
+ +#+++++#++#####+++++++
+ #+++++++##+#####+++##+
+ -  ---  -- -  ----#+##
+  ----  ----    +#####+
+    -  --        ++++++
+     ---         + ++++</pre></div><div class="card" style="border-color:#244a26;"><h2>flip top/bottom · δ=0.384</h2><pre class="art" style="font-size:12px;line-height:1.12;">:::: :                 
+:::-=:                 
+::=%+:.                
+:=#+                   
+:**+=-=++----==--====- 
+.-*#*******+##**+=--=- 
+  -+*+++++++*#++=-:    
+ . ::---::::::=*++:    
+    ..        :===:    
+     :.       :        
+     .....             
+         .             </pre><div class="metr">overlap map (# both · - drawing · + photo):</div><pre class="art" style="font-size:12px;line-height:1.12;">+##+ +  ---            
+#++###--  --           
+#++#+++-  --           
+###+ -  ----           
++#++###++##+++++++++++ 
+++##########++++++++++ 
+  #+++++#++#####+++    
+ # ++++++##+#####++ -- 
+ -  ##-  -- - +####- --
+  ---#+ ----  +  ----- 
+    -++##+             
+     --- +             </pre></div><div class="card"><h2>rotate 90° · δ=0.453</h2><pre class="art" style="font-size:12px;line-height:1.12;">            :-.        
+            -#-        
+     .:---::-*-        
+      =*++==+*-        
+     ::--+***#-        
+         =****-        
+  .    .:==+++:        
+  .    .:++**#=        
+  :. .:::+++*%-       .
+     .:::=****:.:-=+:::
+        .:=+*#*+**+-:::
+           .:=+==::::::</pre><div class="metr">overlap map (# both · - drawing · + photo):</div><pre class="art" style="font-size:12px;line-height:1.12;"> --     --- +++        
+-  -----  --+++        
+-  - ++#++##+++        
+---  -++####+++        
+ -  -##++##++++        
+  -------###+++        
+  #    +#++####-       
+ -+    ++##+###--   -- 
+ -++-##++##+#++----- -#
+  ---#++####+++++#####+
+    -  -#++++++++++++++
+     ---   ++++++++++++</pre></div><div class="card"><h2>rotate 270° · δ=0.388</h2><pre class="art" style="font-size:12px;line-height:1.12;">::::::==+=:.           
+:::-+**+*#*+=:.        
+:::+=-:.:****=:::.     
+.       -%*+++:::. .:  
+        =#**++:.    .  
+        :+++==:.    .  
+        -****=         
+        -#***+--::     
+        -*+==++*=      
+        -*-::---:.     
+        -#-            
+        .-:            </pre><div class="metr">overlap map (# both · - drawing · + photo):</div><pre class="art" style="font-size:12px;line-height:1.12;">+##+++++###+           
+#++#####++##+++        
+#++#+++#++##++++++     
+#--  -  ####++++++ ++  
+ -  --- +##+++++    +  
+  ------####++++    +  
+  -     #++###--       
+ -      +##+#####+  -- 
+ -  --- +##+#++##--- --
+  ----  ####+++++#---- 
+    -  -#++            
+     ---+++            </pre></div></div>
+<div class="note amber"><b>The metric disagrees with the eye — and the eye is right.</b> Mirror (vertical axis) gives the best <b>pose</b> match: head and body axis line up with the drawing. Yet its δ is the <b>worst</b> (0.464), while δ prefers flip-top/bottom (0.384), which looks nothing like the drawing. So δ is not measuring what we mean by "closer."<br><br>
+Why it fails: binarising every glyph to ink/blank collapses <b>three unrelated mismatches into one number</b> — (1) <b>outline vs fill</b>: the apehex cat is a line drawing, the photo→ASCII is a solid silhouette, so they disagree on interior cells even when perfectly posed; (2) <b>pose</b>; (3) <b>identity</b> (two different cats). A scalar that can't separate these rewards accidental ink coincidence, which is why a <i>better</i> pose can score <i>worse</i>.<br><br>
+<b>Conclusion of the pixel era:</b> cell-overlap is the wrong distance for "same concept." Carry the <b>mirror</b> alignment forward (it's the right pose by eye) and measure concept distance where pose and outline-vs-fill stop mattering — Tribev2 activations, step 4.</div>
+<footer>transforms.py · one observable function per step · target = apehex animals[214], 23×12</footer>
+</body></html>

@@ -1,0 +1,66 @@
+<!doctype html><html><head><meta charset=utf-8><title>animal recognition matrix</title><style>
+ body{background:#0c0d10;color:#cdd2da;font:13px/1.5 ui-monospace,Menlo,monospace;margin:0;padding:28px;max-width:1000px}
+ h1{font-size:18px;margin:0 0 4px} h2{font-size:13px;color:#8a90a0;margin:22px 0 8px}
+ .sub{color:#7d828c;max-width:840px;margin-bottom:14px;line-height:1.6} code{color:#f5c451}
+ .verdict{padding:11px 14px;border-radius:8px;margin:8px 0 16px;font-weight:600;
+   background:#13301f;border:1px solid #2a6b48;color:#5fd39a}
+ table{border-collapse:collapse;margin:8px 0} td,th{padding:7px 9px;text-align:center}
+ th.anc,th.art{color:#7fd0ff;font-size:11px} th.art{text-align:right}
+ .leg{color:#7d828c;font-size:11px;margin:6px 0} .leg b{color:#3ddc84}
+ .thumbs{display:flex;gap:10px;flex-wrap:wrap} .th{background:#14161b;border:1px solid #23262e;border-radius:8px;padding:8px;width:300px}
+ .tl{color:#7d828c;font-size:10px;margin-bottom:4px} pre{margin:0;background:#000;padding:6px;border-radius:4px;color:#9fe6c0;font-size:8px;line-height:1.0;white-space:pre;overflow:auto;max-height:160px}
+</style></head><body>
+<h1>animal recognition — does the agent's eye generalize past the cat?</h1>
+<div class=sub>Richest real corpus drawing per animal, image-embedded with <code>gemini-embedding-2-preview</code>, scored against each
+animal's text anchor. Rows = drawings, cols = anchors. <b>Classification</b> = row argmax (what is this drawing?);
+<b>retrieval / touch-the-X</b> = col argmax (which drawing is the X? — the agent's task). Green border = correct
+diagonal; blue ring = the row's prediction.</div>
+<div class=verdict>classification 100% · retrieval (touch-the-X) 83% ·
+ mean diagonal margin +0.043 — recognition generalizes across animals; the eval & reward are not cat-only.</div>
+<table><tr><th></th><th class=anc>a cat</th><th class=anc>a dog</th><th class=anc>a fish</th><th class=anc>a bird</th><th class=anc>a horse</th><th class=anc>a rabbit</th></tr><tr><th class=art>a cat</th><td style='background:rgb(35,116,60);border:1px solid #3ddc84;box-shadow:inset 0 0 0 2px #7fd0ff;color:#dfe;font-size:10px'>+0.336</td><td style='background:rgb(27,79,50);border:1px solid #23262e;color:#dfe;font-size:10px'>+0.306</td><td style='background:rgb(30,92,53);border:1px solid #23262e;color:#dfe;font-size:10px'>+0.316</td><td style='background:rgb(26,72,48);border:1px solid #23262e;color:#dfe;font-size:10px'>+0.300</td><td style='background:rgb(29,87,52);border:1px solid #23262e;color:#dfe;font-size:10px'>+0.313</td><td style='background:rgb(32,104,57);border:1px solid #23262e;color:#dfe;font-size:10px'>+0.326</td></tr><tr><th class=art>a dog</th><td style='background:rgb(25,66,47);border:1px solid #23262e;color:#dfe;font-size:10px'>+0.296</td><td style='background:rgb(40,142,67);border:1px solid #3ddc84;box-shadow:inset 0 0 0 2px #7fd0ff;color:#dfe;font-size:10px'>+0.358</td><td style='background:rgb(22,54,43);border:1px solid #23262e;color:#dfe;font-size:10px'>+0.285</td><td style='background:rgb(21,45,41);border:1px solid #23262e;color:#dfe;font-size:10px'>+0.279</td><td style='background:rgb(28,80,50);border:1px solid #23262e;color:#dfe;font-size:10px'>+0.307</td><td style='background:rgb(26,71,48);border:1px solid #23262e;color:#dfe;font-size:10px'>+0.299</td></tr><tr><th class=art>a fish</th><td style='background:rgb(31,99,55);border:1px solid #23262e;color:#dfe;font-size:10px'>+0.322</td><td style='background:rgb(24,60,45);border:1px solid #23262e;color:#dfe;font-size:10px'>+0.290</td><td style='background:rgb(46,171,74);border:1px solid #3ddc84;box-shadow:inset 0 0 0 2px #7fd0ff;color:#dfe;font-size:10px'>+0.381</td><td style='background:rgb(29,85,52);border:1px solid #23262e;color:#dfe;font-size:10px'>+0.311</td><td style='background:rgb(28,82,51);border:1px solid #23262e;color:#dfe;font-size:10px'>+0.308</td><td style='background:rgb(31,96,54);border:1px solid #23262e;color:#dfe;font-size:10px'>+0.320</td></tr><tr><th class=art>a bird</th><td style='background:rgb(34,114,59);border:1px solid #23262e;color:#dfe;font-size:10px'>+0.334</td><td style='background:rgb(31,97,55);border:1px solid #23262e;color:#dfe;font-size:10px'>+0.321</td><td style='background:rgb(34,110,58);border:1px solid #23262e;color:#dfe;font-size:10px'>+0.331</td><td style='background:rgb(45,165,73);border:1px solid #3ddc84;box-shadow:inset 0 0 0 2px #7fd0ff;color:#dfe;font-size:10px'>+0.376</td><td style='background:rgb(36,121,61);border:1px solid #23262e;color:#dfe;font-size:10px'>+0.340</td><td style='background:rgb(34,113,59);border:1px solid #23262e;color:#dfe;font-size:10px'>+0.334</td></tr><tr><th class=art>a horse</th><td style='background:rgb(37,129,63);border:1px solid #23262e;color:#dfe;font-size:10px'>+0.347</td><td style='background:rgb(40,142,67);border:1px solid #23262e;color:#dfe;font-size:10px'>+0.357</td><td style='background:rgb(32,101,56);border:1px solid #23262e;color:#dfe;font-size:10px'>+0.324</td><td style='background:rgb(36,120,61);border:1px solid #23262e;color:#dfe;font-size:10px'>+0.340</td><td style='background:rgb(50,190,80);border:1px solid #3ddc84;box-shadow:inset 0 0 0 2px #7fd0ff;color:#dfe;font-size:10px'>+0.396</td><td style='background:rgb(36,124,62);border:1px solid #23262e;color:#dfe;font-size:10px'>+0.343</td></tr><tr><th class=art>a rabbit</th><td style='background:rgb(24,61,45);border:1px solid #23262e;color:#dfe;font-size:10px'>+0.292</td><td style='background:rgb(21,47,41);border:1px solid #23262e;color:#dfe;font-size:10px'>+0.280</td><td style='background:rgb(20,40,40);border:1px solid #23262e;color:#dfe;font-size:10px'>+0.274</td><td style='background:rgb(20,41,40);border:1px solid #23262e;color:#dfe;font-size:10px'>+0.275</td><td style='background:rgb(25,65,46);border:1px solid #23262e;color:#dfe;font-size:10px'>+0.294</td><td style='background:rgb(41,146,68);border:1px solid #3ddc84;box-shadow:inset 0 0 0 2px #7fd0ff;color:#dfe;font-size:10px'>+0.361</td></tr></table>
+<div class=leg>diagonal hits — classification: a cat, a dog, a fish, a bird, a horse, a rabbit · retrieval: a dog, a fish, a bird, a horse, a rabbit</div>
+<h2>the drawings</h2><div class=thumbs><div class=th><div class=tl>a cat 35x6</div><pre>      /&quot;;;:;;&quot;\                   
+    (:;/\,-,/\;;)                 
+   (:;{  d b  }:;)                
+    (:;\__Y__/;;)-----------,,_   
+     ,..\  ,..\      ___/___)__`\ 
+ldb (,,,)~(,,,)`-._##____________)</pre></div><div class=th><div class=tl>a dog 77x22</div><pre>           ___                                                              
+       .-&#x27;`   `&#x27;-.                                                          
+   _,.&#x27;.===   ===.&#x27;.,_                                                      
+  / /  .___. .___.  \ \                                                     
+ / /   ( o ) ( o )   \ \                                            _       
+: /|    &#x27;-&#x27;___&#x27;-&#x27;    |\ ;                                          (_)      
+| |`\_,.-&#x27;`   `&quot;-.,_/&#x27;| |                                          /|       
+| |  \             /  | |                             </pre></div><div class=th><div class=tl>a fish 37x8</div><pre> o                                  
+o      ______/~/~/~/__           /((
+  o  // __            ====__    /_((
+ o  //  @))       ))))      ===/__((
+    ))           )))))))        __((
+    \\     \)     ))))    __===\ _((
+     \\_______________====      \_((
+                                 \((</pre></div><div class=th><div class=tl>a bird 66x17</div><pre>                    __                                           
+`       `          .^o ~\  `        `   `                `       
+         ``  `    Y /&#x27;~) }      _____          `        `` `     
+          `       l/  / /    ,-~     ~~--.,_    `         `    ``
+     `           `   ( (    /  ~-._         ^.                   
+     ``      `        \ &quot;--&#x27;--.    &quot;-._       \       `    `     
+       `           `   &quot;-.________     ~--.,__ ^.             `  
+               `    `            \&quot;~r-.,___.-&#x27;-. ^.              
+      `    `                 `    YI    \\      ~-.\     `      </pre></div><div class=th><div class=tl>a horse 61x41</div><pre>                                                 #    #     
+                                            %%% ##   ##     
+                                         %%%%% ###%%###     
+                                        %%%%% ### %%% #     
+                                      %%%%%% ### %%% ###    
+                                       %%%% ## %% #######   
+                                      %%%%% # %% #O#####    
+                                    %%%%%% # % #########    
+                                   %%%%% ##### #########    
+                         ###        %% ###</pre></div><div class=th><div class=tl>a rabbit 80x22</div><pre>                    ____     ____                                              
+                  /&#x27;    |   |    \                                             
+                /    /  |   | \   \                                            
+              /    / |  |   |  \   \                                           
+             (   /   |  &quot;&quot;&quot;&quot;   |\   \       Ahhh HA!!!                         
+             | /   / /^\    /^\  \  _|           I love big big carrot!!!      
+              ~   | |   |  |   | | ~                                           
+                  | |__O|__|O__| </pre></div></div>
+</body></html>

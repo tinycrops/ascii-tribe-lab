@@ -1,0 +1,422 @@
+[
+  {
+    "frame": 0,
+    "action": "observe",
+    "predicted_state": {
+      "actor_x": -3.0,
+      "actor_z": 3.0,
+      "actor_yaw": 0.0,
+      "camera_yaw": 0.0
+    }
+  },
+  {
+    "frame": 1,
+    "action": "forward",
+    "predicted_state": {
+      "actor_x": -2.996126890182495,
+      "actor_z": 3.5492894649505615,
+      "actor_yaw": 0.0018651964043485789,
+      "camera_yaw": 0.003071760206451098
+    }
+  },
+  {
+    "frame": 2,
+    "action": "forward",
+    "predicted_state": {
+      "actor_x": -2.9909379482269287,
+      "actor_z": 4.098813533782959,
+      "actor_yaw": 0.0037834073168105512,
+      "camera_yaw": 0.006050043377596767
+    }
+  },
+  {
+    "frame": 3,
+    "action": "forward",
+    "predicted_state": {
+      "actor_x": -2.9843711853027344,
+      "actor_z": 4.648571491241455,
+      "actor_yaw": 0.005750461840274148,
+      "camera_yaw": 0.008942040706321942
+    }
+  },
+  {
+    "frame": 4,
+    "action": "turn_right",
+    "predicted_state": {
+      "actor_x": -2.9816975593566895,
+      "actor_z": 4.646794319152832,
+      "actor_yaw": 0.3053998246483348,
+      "camera_yaw": 0.014104106813159083
+    }
+  },
+  {
+    "frame": 5,
+    "action": "turn_right",
+    "predicted_state": {
+      "actor_x": -2.9770381450653076,
+      "actor_z": 4.64429235458374,
+      "actor_yaw": 0.5970619259216484,
+      "camera_yaw": 0.01980986016617903
+    }
+  },
+  {
+    "frame": 6,
+    "action": "turn_right",
+    "predicted_state": {
+      "actor_x": -2.971433639526367,
+      "actor_z": 4.641543865203857,
+      "actor_yaw": 0.8820730564477659,
+      "camera_yaw": 0.02584795277568379
+    }
+  },
+  {
+    "frame": 7,
+    "action": "turn_right",
+    "predicted_state": {
+      "actor_x": -2.9660115242004395,
+      "actor_z": 4.639299392700195,
+      "actor_yaw": 1.1636178583962986,
+      "camera_yaw": 0.03198962920237922
+    }
+  },
+  {
+    "frame": 8,
+    "action": "turn_right",
+    "predicted_state": {
+      "actor_x": -2.9615015983581543,
+      "actor_z": 4.6383771896362305,
+      "actor_yaw": 1.4455188647896124,
+      "camera_yaw": 0.03804314880681402
+    }
+  },
+  {
+    "frame": 9,
+    "action": "forward",
+    "predicted_state": {
+      "actor_x": -2.402590751647949,
+      "actor_z": 4.7034101486206055,
+      "actor_yaw": 1.4387655296061297,
+      "camera_yaw": 0.044037443306672065
+    }
+  },
+  {
+    "frame": 10,
+    "action": "forward",
+    "predicted_state": {
+      "actor_x": -1.844968557357788,
+      "actor_z": 4.771813869476318,
+      "actor_yaw": 1.4321550925631639,
+      "camera_yaw": 0.05003097280445404
+    }
+  },
+  {
+    "frame": 11,
+    "action": "forward",
+    "predicted_state": {
+      "actor_x": -1.288621425628662,
+      "actor_z": 4.843495845794678,
+      "actor_yaw": 1.4257085776324347,
+      "camera_yaw": 0.05601982274696952
+    }
+  },
+  {
+    "frame": 12,
+    "action": "forward",
+    "predicted_state": {
+      "actor_x": -0.7335333228111267,
+      "actor_z": 4.918353080749512,
+      "actor_yaw": 1.419446743785039,
+      "camera_yaw": 0.061998229506855435
+    }
+  },
+  {
+    "frame": 13,
+    "action": "forward",
+    "predicted_state": {
+      "actor_x": -0.17968469858169556,
+      "actor_z": 4.996272087097168,
+      "actor_yaw": 1.413390003760788,
+      "camera_yaw": 0.06795849209895455
+    }
+  },
+  {
+    "frame": 14,
+    "action": "forward",
+    "predicted_state": {
+      "actor_x": 0.372947633266449,
+      "actor_z": 5.077127933502197,
+      "actor_yaw": 1.4075583025737544,
+      "camera_yaw": 0.07389103070686306
+    }
+  },
+  {
+    "frame": 15,
+    "action": "forward",
+    "predicted_state": {
+      "actor_x": 0.9243904948234558,
+      "actor_z": 5.160784721374512,
+      "actor_yaw": 1.401971209901368,
+      "camera_yaw": 0.0797843370076843
+    }
+  },
+  {
+    "frame": 16,
+    "action": "forward",
+    "predicted_state": {
+      "actor_x": 1.4746752977371216,
+      "actor_z": 5.247097492218018,
+      "actor_yaw": 1.3966476592610466,
+      "camera_yaw": 0.08562496377506158
+    }
+  },
+  {
+    "frame": 17,
+    "action": "forward",
+    "predicted_state": {
+      "actor_x": 2.023837089538574,
+      "actor_z": 5.335911750793457,
+      "actor_yaw": 1.391606017844572,
+      "camera_yaw": 0.09139759207203865
+    }
+  },
+  {
+    "frame": 18,
+    "action": "turn_left",
+    "predicted_state": {
+      "actor_x": 2.043891191482544,
+      "actor_z": 5.3280839920043945,
+      "actor_yaw": 1.0944088004316923,
+      "camera_yaw": 0.0951026670576493
+    }
+  },
+  {
+    "frame": 19,
+    "action": "turn_left",
+    "predicted_state": {
+      "actor_x": 2.0623767375946045,
+      "actor_z": 5.321736812591553,
+      "actor_yaw": 0.7979683288710405,
+      "camera_yaw": 0.09862327472415196
+    }
+  },
+  {
+    "frame": 20,
+    "action": "turn_left",
+    "predicted_state": {
+      "actor_x": 2.077798366546631,
+      "actor_z": 5.317147254943848,
+      "actor_yaw": 0.5025143090758208,
+      "camera_yaw": 0.1016258008797629
+    }
+  },
+  {
+    "frame": 21,
+    "action": "turn_left",
+    "predicted_state": {
+      "actor_x": 2.089205741882324,
+      "actor_z": 5.314806938171387,
+      "actor_yaw": 0.20729918777010384,
+      "camera_yaw": 0.10383177288156525
+    }
+  },
+  {
+    "frame": 22,
+    "action": "turn_left",
+    "predicted_state": {
+      "actor_x": 2.0961689949035645,
+      "actor_z": 5.315194129943848,
+      "actor_yaw": -0.08834060424869995,
+      "camera_yaw": 0.10512085794008133
+    }
+  },
+  {
+    "frame": 23,
+    "action": "forward",
+    "predicted_state": {
+      "actor_x": 2.047478675842285,
+      "actor_z": 5.864811897277832,
+      "actor_yaw": -0.08532015334653541,
+      "camera_yaw": 0.10821894861489494
+    }
+  },
+  {
+    "frame": 24,
+    "action": "forward",
+    "predicted_state": {
+      "actor_x": 2.0006136894226074,
+      "actor_z": 6.414944648742676,
+      "actor_yaw": -0.08230165758407813,
+      "camera_yaw": 0.1112702524486783
+    }
+  },
+  {
+    "frame": 25,
+    "action": "forward",
+    "predicted_state": {
+      "actor_x": 1.9556140899658203,
+      "actor_z": 6.965583801269531,
+      "actor_yaw": -0.07928897777877462,
+      "camera_yaw": 0.11427532222660974
+    }
+  },
+  {
+    "frame": 26,
+    "action": "forward",
+    "predicted_state": {
+      "actor_x": 1.9125193357467651,
+      "actor_z": 7.516721725463867,
+      "actor_yaw": -0.07628574707306508,
+      "camera_yaw": 0.11723410728719437
+    }
+  },
+  {
+    "frame": 27,
+    "action": "forward",
+    "predicted_state": {
+      "actor_x": 1.8713663816452026,
+      "actor_z": 8.06834888458252,
+      "actor_yaw": -0.0732953201431705,
+      "camera_yaw": 0.12014588434730271
+    }
+  },
+  {
+    "frame": 28,
+    "action": "orbit_right",
+    "predicted_state": {
+      "actor_x": 1.8806673288345337,
+      "actor_z": 8.06831169128418,
+      "actor_yaw": -0.06602495908945585,
+      "camera_yaw": 0.2871944152957413
+    }
+  },
+  {
+    "frame": 29,
+    "action": "orbit_right",
+    "predicted_state": {
+      "actor_x": 1.8925316333770752,
+      "actor_z": 8.069158554077148,
+      "actor_yaw": -0.05824398280596816,
+      "camera_yaw": 0.43570917203706083
+    }
+  },
+  {
+    "frame": 30,
+    "action": "turn_right",
+    "predicted_state": {
+      "actor_x": 1.9006913900375366,
+      "actor_z": 8.070699691772461,
+      "actor_yaw": 0.24664997983733034,
+      "camera_yaw": 0.4325499367990145
+    }
+  },
+  {
+    "frame": 31,
+    "action": "turn_right",
+    "predicted_state": {
+      "actor_x": 1.9104605913162231,
+      "actor_z": 8.072916984558105,
+      "actor_yaw": 0.5458008550667028,
+      "camera_yaw": 0.4301553514290901
+    }
+  },
+  {
+    "frame": 32,
+    "action": "turn_right",
+    "predicted_state": {
+      "actor_x": 1.920518159866333,
+      "actor_z": 8.075949668884277,
+      "actor_yaw": 0.8395875967449222,
+      "camera_yaw": 0.4283344677234985
+    }
+  },
+  {
+    "frame": 33,
+    "action": "turn_right",
+    "predicted_state": {
+      "actor_x": 1.9298269748687744,
+      "actor_z": 8.080062866210938,
+      "actor_yaw": 1.1302977969386598,
+      "camera_yaw": 0.42688754657093125
+    }
+  },
+  {
+    "frame": 34,
+    "action": "forward",
+    "predicted_state": {
+      "actor_x": 2.4394567012786865,
+      "actor_z": 8.309369087219238,
+      "actor_yaw": 1.1321059694935778,
+      "camera_yaw": 0.42729811070102325
+    }
+  },
+  {
+    "frame": 35,
+    "action": "forward",
+    "predicted_state": {
+      "actor_x": 2.949313163757324,
+      "actor_z": 8.537505149841309,
+      "actor_yaw": 1.1345104212140875,
+      "camera_yaw": 0.42738253263685905
+    }
+  },
+  {
+    "frame": 36,
+    "action": "forward",
+    "predicted_state": {
+      "actor_x": 3.459550142288208,
+      "actor_z": 8.764148712158203,
+      "actor_yaw": 1.1375150311427258,
+      "camera_yaw": 0.4271316667060712
+    }
+  },
+  {
+    "frame": 37,
+    "action": "forward",
+    "predicted_state": {
+      "actor_x": 3.970322370529175,
+      "actor_z": 8.988974571228027,
+      "actor_yaw": 1.1411231631147345,
+      "camera_yaw": 0.4265374748187267
+    }
+  },
+  {
+    "frame": 38,
+    "action": "forward",
+    "predicted_state": {
+      "actor_x": 4.481783390045166,
+      "actor_z": 9.211655616760254,
+      "actor_yaw": 1.1453378510063281,
+      "camera_yaw": 0.4255927054035794
+    }
+  },
+  {
+    "frame": 39,
+    "action": "orbit_left",
+    "predicted_state": {
+      "actor_x": 4.5,
+      "actor_z": 9.19572925567627,
+      "actor_yaw": 1.148272347630597,
+      "camera_yaw": 0.26972096218985714
+    }
+  },
+  {
+    "frame": 40,
+    "action": "orbit_left",
+    "predicted_state": {
+      "actor_x": 4.5,
+      "actor_z": 9.179166793823242,
+      "actor_yaw": 1.1499443257889284,
+      "camera_yaw": 0.10557146412495406
+    }
+  },
+  {
+    "frame": 41,
+    "action": "orbit_left",
+    "predicted_state": {
+      "actor_x": 4.5,
+      "actor_z": 9.162113189697266,
+      "actor_yaw": 1.150126047774134,
+      "camera_yaw": -0.06535090542748713
+    }
+  }
+]

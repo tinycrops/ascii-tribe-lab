@@ -1,0 +1,34 @@
+{
+  "labels": [
+    "a cat",
+    "a heart",
+    "a tree",
+    "a fish"
+  ],
+  "rows": [
+    {
+      "candidate": "ascii_image",
+      "anchor": "text_anchor",
+      "acc": 0.9166666666666666,
+      "margin": 0.039034667114416756
+    },
+    {
+      "candidate": "ascii_image",
+      "anchor": "image_anchor",
+      "acc": 0.5833333333333334,
+      "margin": 0.019264702995618183
+    },
+    {
+      "candidate": "ascii_text",
+      "anchor": "text_anchor",
+      "acc": 0.4166666666666667,
+      "margin": 0.04113143434127172
+    },
+    {
+      "candidate": "ascii_text",
+      "anchor": "image_anchor",
+      "acc": 0.5,
+      "margin": 0.01445379356543223
+    }
+  ]
+}

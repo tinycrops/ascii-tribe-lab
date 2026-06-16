@@ -1,0 +1,29 @@
+<!doctype html><html><head><meta charset=utf-8>
+<title>touch the cat v2</title><style>
+body{background:#0c0d10;color:#d4d9e1;font:14px/1.55 ui-monospace,monospace;margin:0;padding:32px;max-width:1050px}
+h1{font-size:22px;margin:0} h2{font-size:15px;color:#9aa2ae;margin-top:28px}
+.sub{color:#858d99;max-width:900px} .hero{width:100%;max-width:960px;border:1px solid #30343c;border-radius:8px}
+table{border-collapse:collapse;width:100%;max-width:900px} th,td{padding:8px 11px;border-bottom:1px solid #252932;text-align:left}
+th{color:#7fd0ff} code{color:#b9e88d} a{color:#7fd0ff}
+.ok{background:#12311e;border:1px solid #2c6b45;color:#71df9f;padding:12px 15px;border-radius:7px;max-width:870px}
+</style></head><body>
+<h1>touch the cat v2</h1>
+<p class=sub>A first-person agent receives only the language goal and a 100x42 ASCII frame.
+Entity identity, coordinates, collision geometry, and success remain privileged evaluation state.
+The replay exposes that hidden state only as an audit overlay.</p>
+<p class=ok>Observation-only template policy: 80.0% ·
+oracle ceiling: 100.0% ·
+random: 0.0%.</p>
+<a href="touch_the_cat.mp4"><img class=hero src="touch_the_cat_contact_sheet.png" alt="touch the cat replay"></a>
+<p><a href="touch_the_cat.mp4">MP4</a> · <a href="touch_the_cat.gif">GIF</a> ·
+<a href="trace_ascii_template.json">complete representative trace</a> ·
+<a href="results.json">metrics JSON</a></p>
+<h2>Policy evaluation</h2>
+<table><tr><th>policy</th><th>information</th><th>success</th><th>steps on success</th></tr><tr><td>random</td><td>ASCII only</td><td>0.0%</td><td>n/a</td></tr><tr><td>ascii_template</td><td>ASCII only</td><td>80.0%</td><td>23.1</td></tr><tr><td>oracle</td><td>privileged</td><td>100.0%</td><td>21.5</td></tr></table>
+<h2>Corpus provenance</h2>
+<table><tr><th>entity</th><th>Apehex source</th><th>native grid</th><th>SHA-256</th></tr><tr><td>cat</td><td><code>apehex:animals/232</code></td><td>59x24</td><td><code>9ab9e5ea6ececd49…</code></td></tr><tr><td>amoeba on skateboard</td><td><code>apehex:animals/7#skateboarding</code></td><td>13x2</td><td><code>db960896edb0e7ff…</code></td></tr><tr><td>dog</td><td><code>apehex:animals/331</code></td><td>34x22</td><td><code>35fe0bf98fb70f70…</code></td></tr></table>
+<h2>Interpretation</h2>
+<p class=sub>The environment is solvable and exact ASCII perception changes behavior substantially.
+The gap to the oracle is now a measurable target for learned invariance, memory, world modeling,
+planning, and reinforcement learning. Static rendering quality alone cannot satisfy the contact predicate.</p>
+</body></html>

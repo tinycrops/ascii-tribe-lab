@@ -1,0 +1,167 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>elephant · step 3</title>
+<style>
+ :root { color-scheme:dark; }
+ body { margin:0; background:#0d0f12; color:#d7dae0; font-family:-apple-system,system-ui,sans-serif; }
+ .nav { padding:14px 32px; border-bottom:1px solid #20242b; font-size:12px; display:flex; flex-wrap:wrap; gap:6px; }
+ .nav .home { color:#7d96d6; font-weight:700; text-decoration:none; margin-right:10px; }
+ .navc { color:#79808b; text-decoration:none; padding:3px 9px; border-radius:5px; }
+ .navc.on { color:#0d0f12; background:#7d96d6; font-weight:700; }
+ header { padding:24px 32px 6px; } h1 { margin:6px 0 0; font-size:19px; font-weight:600; }
+ .sub { color:#8b919c; font-size:13px; margin-top:6px; max-width:940px; line-height:1.5; }
+ .card { background:#15181d; border:1px solid #23272e; border-radius:12px; padding:16px 18px; }
+ .card h2 { margin:0 0 10px; font-size:11px; text-transform:uppercase; letter-spacing:1.1px; color:#7d96d6; font-weight:600; }
+ pre.art { margin:0; font-family:"DejaVu Sans Mono",Menlo,monospace; color:#e8eaed; white-space:pre; overflow:auto; }
+ .photo-wrap { display:flex; align-items:center; justify-content:center; }
+ img { max-width:100%; max-height:240px; border-radius:8px; }
+ .metr { margin-top:10px; font-size:11px; color:#79808b; font-family:"DejaVu Sans Mono",monospace; }
+ table { border-collapse:collapse; font-family:"DejaVu Sans Mono",monospace; font-size:12px; width:100%; }
+ th,td { text-align:left; padding:5px 12px; border-bottom:1px solid #23272e; color:#aeb4be; }
+ th { color:#7d96d6; } tr.hit td { color:#bfe6c2; background:#16241a; }
+ .note { margin:16px 32px 30px; padding:16px 20px; border-radius:10px; font-size:13px; line-height:1.6; max-width:980px; }
+ .note.amber { background:#161310; border:1px solid #3a2e1c; color:#c9b790; }
+ .note.green { background:#10160f; border:1px solid #244a26; color:#a7d6a9; }
+ .note b { color:#e8d4a0; } .note.green b { color:#cdeccf; }
+ footer { padding:0 32px 44px; color:#5d636d; font-size:12px; } a { color:#7d96d6; }
+</style></head><body>
+<div class="nav"><a class="home" href="index.html">elephant run</a><a class="navc" href="step0.html">0 first pairing</a> · <a class="navc" href="step1.html">1 common medium</a> · <a class="navc" href="step2.html">2 figure / ground</a> · <a class="navc on" href="step3.html">3 pose & delta</a> · <a class="navc" href="step4.html">4 SAM3 segmentation</a> · <a class="navc" href="step5.html">5 Tribev2 brain space</a> · <a class="navc" href="step6.html">6 resolution journey</a> · <a class="navc" href="step7.html">7 TRIBE vs Gemini</a></div>
+<header><h1>Step 3 — pose & delta</h1><div class="sub">Crude ink-mask distance between drawing and threshold-ascii under each rigid pose transform.</div></header>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:18px;padding:18px 32px 8px;">
+   <div class="card"><h2>the drawing (target)</h2><pre class="art" style="font-size:14px;line-height:1.12;color:#bfe6c2;">     _.-- ,.--.
+   .&#x27;   .&#x27;    /
+   | @       |&#x27;..--------._
+  /      \._/              &#x27;.
+ /  .-.-                     \
+(  /    \                     \
+ \\      &#x27;.                  | #
+  \\       \   -.           /
+   :\       |    )._____.&#x27;   \
+    &quot;       |   /  \  |  \    )
+      snd   |   |./&#x27;  :__ \.-&#x27;
+            &#x27;--&#x27;
+</pre><div class="metr">density 0.236 · diversity 0.836 · 32×13</div></div>
+   <div class="card"><h2>distances</h2><table><tr><th>alignment</th><th>δ</th><th></th></tr><tr class=''><td>unaligned</td><td>0.712</td><td> </td></tr><tr class='hit'><td>mirror (vert. axis)</td><td>0.697</td><td>◀ best pose (eye) δ-min</td></tr><tr class=''><td>flip top/bottom</td><td>0.697</td><td> δ-min</td></tr><tr class=''><td>rotate 90°</td><td>0.721</td><td> </td></tr><tr class=''><td>rotate 270°</td><td>0.697</td><td> δ-min</td></tr></table><div class="metr">δ = fraction of cells whose ink/blank state disagrees</div></div>
+  </div>
+  <div style="display:grid;grid-template-columns:repeat(5,1fr);gap:12px;padding:8px 32px 8px;"><div class="card"><h2>unaligned · δ=0.712</h2><pre class="art" style="font-size:12px;line-height:1.12;">  ....:.             :::::::::::
+      ......                    
+:::::::::::::::::::::.         .
+:::::-=++++====----====---::::::
+::::*****##**++++++*++++++++-:::
+::::=+*####*+++=+*+++++++++=:.::
+::::::-=****++++#*++++++=:::::::
+--::----:-##*++#%#*++++=------::
+--=-------*#**#%%%#+++=-==-===-=
+=--------=*#*****%#*+=-=----=-==
+==========##**=-+#**+===========
+=========+#***+=#**#*+==========
+==================++++=====-====</pre><div class="metr">overlap (# both · - draw · + photo):</div><pre class="art" style="font-size:11px;line-height:1.12;">  +++###- -----      +++++++++++
+   -- ++##++  -                 
++++#+#+++++++#########-----    +
+++#++++++####++++++++++++++##+++
++#++####+++++++++++++++++++++#++
+#++#++++#+++++++++++++++++++++#+
++##++++++##++++++++++++++++++#+#
+++##+++++++#+++##+++++++++++#+++
++++##+++++++#++++#########+++#++
+++++#+++++++#+++#++#++#++#++++#+
+++++++###+++#+++####++###+####++
+++++++++++++####++++++++++++++++
+++++++++++++++++++++++++++++++++</pre></div><div class="card"><h2>mirror (vert. axis) · δ=0.697</h2><pre class="art" style="font-size:12px;line-height:1.12;">:::::::::::             .:....  
+                    ......      
+.         .:::::::::::::::::::::
+::::::---====----====++++=-:::::
+:::-++++++++*++++++**##*****::::
+::.:=+++++++++*+=+++*####*+=::::
+:::::::=++++++*#++++****=-::::::
+::------=++++*#%#++*##-:----::--
+=-===-==-=+++#%%%#**#*-------=--
+==-=----=-=+*#%*****#*=--------=
+===========+**#+-=**##==========
+==========+*#**#=+***#+=========
+====-=====++++==================</pre><div class="metr">overlap (# both · - draw · + photo):</div><pre class="art" style="font-size:11px;line-height:1.12;">+++++####+#----         ++++++  
+   --   --    -     ++++++      
++  - -    +++##############+++++
+++#++++++####++++++++++++++##+++
++#++####+++++++++++++++++++++#++
+#++#++++#+++++++++++++++++++++#+
++##++++++##++++++++++++++++++#+#
+++##+++++++#+++##+++++++++++#+++
++++##+++++++#++++#########+++#++
+++++#+++++++#+++#++#++#++#++++#+
+++++++###+++#+++####++###+####++
+++++++++++++####++++++++++++++++
+++++++++++++++++++++++++++++++++</pre></div><div class="card"><h2>flip top/bottom · δ=0.697</h2><pre class="art" style="font-size:12px;line-height:1.12;">==================++++=====-====
+=========+#***+=#**#*+==========
+==========##**=-+#**+===========
+=--------=*#*****%#*+=-=----=-==
+--=-------*#**#%%%#+++=-==-===-=
+--::----:-##*++#%#*++++=------::
+::::::-=****++++#*++++++=:::::::
+::::=+*####*+++=+*+++++++++=:.::
+::::*****##**++++++*++++++++-:::
+:::::-=++++====----====---::::::
+:::::::::::::::::::::.         .
+      ......                    
+  ....:.             :::::::::::</pre><div class="metr">overlap (# both · - draw · + photo):</div><pre class="art" style="font-size:11px;line-height:1.12;">+++++####+#####+++++++++++++++++
++++##+++##++++#+++++++++++++++++
++++#+#+++++++##############+++++
+++#++++++####++++++++++++++##+++
++#++####+++++++++++++++++++++#++
+#++#++++#+++++++++++++++++++++#+
++##++++++##++++++++++++++++++#+#
+++##+++++++#+++##+++++++++++#+++
++++##+++++++#++++#########+++#++
+++++#+++++++#+++#++#++#++#++++#+
+++++++###+++#+++####++--- ---- +
+      ++++++----                
+  ++++++             +++++++++++</pre></div><div class="card"><h2>rotate 90° · δ=0.721</h2><pre class="art" style="font-size:12px;line-height:1.12;">::    .::::.  :::::=-=======+=-=
+::     .:::==:::::==-=-=====+===
+:::   :::-+++*+:::-=----===+=-==
+:::   ::-+++++*+======--=-=+====
+:.  .:::=+++++++++++++==+++***+=
+     :::-++++++++*#**####**###+=
+    .:::-+=++++*#*#%##%+==++*+==
+    ::::=*+++++++++***#*++++**=-
+    ::::+***#*****#*****##**#*=-
+   ..::-****####+-=--=--==-==+==
+:. .::::-+**##+-::------=====+==
+:   ::::::-==:.::::--=--=====+==
+:   :::::::..:::::--==-======+==</pre><div class="metr">overlap (# both · - draw · + photo):</div><pre class="art" style="font-size:11px;line-height:1.12;">++   -###+##--#+++++++++++++++++
+++ --  +##++++#+++++++++++++++++
++++- -+++++++##############+++++
+++#   +++####++++++++++++++##+++
++#  ####+++++++++++++++++++++#++
+-  - +++#+++++++++++++++++++++#+
+ -- +++++##++++++++++++++++++#+#
+  --+++++++#+++##+++++++++++#+++
+   -#+++++++#++++#########+++#++
+   +#+++++++#+++#++#++#++#++++#+
+++ +++###+++#+++####++###+####++
++   ++++++++####++++++++++++++++
++   ++++++++++++++++++++++++++++</pre></div><div class="card"><h2>rotate 270° · δ=0.697</h2><pre class="art" style="font-size:12px;line-height:1.12;">==+======-==--:::::..:::::::   :
+==+=====--=--::::.:==-::::::   :
+==+=====------::-+##**+-::::. .:
+==+==-==--=--=-+####****-::..   
+-=*#**##*****#*****#***+::::    
+-=**++++*#***+++++++++*=::::    
+==+*++==+%##%#*#*++++=+-:::.    
+=+###**####**#*++++++++-:::     
+=+***+++==+++++++++++++=:::.  .:
+====+=-=--======+*+++++-::   :::
+==-=+===----=-:::+*+++-:::   :::
+===+=====-=-==:::::==:::.     ::
+=-=+=======-=:::::  .::::.    ::</pre><div class="metr">overlap (# both · - draw · + photo):</div><pre class="art" style="font-size:11px;line-height:1.12;">+++++####+#####+++++++++++++   +
++++##+++##++++#+++++++++++++   +
++++#+#+++++++##############++ ++
+++#++++++####++++++++++++++##   
++#++####++++++++++++++++++++ -  
+#++#++++#+++++++++++++++++++  - 
++##++++++##+++++++++++++++++ - -
+++##+++++++#+++##++++++++++ -   
++++##+++++++#++++#########++ -++
+++++#+++++++#+++#++#++#++#   +#+
+++++++###+++#+++####++###+---#++
+++++++++++++####+++++++++     ++
+++++++++++++++++++  ++++++    ++</pre></div></div>
+  <div class="note amber">As with the cat, δ on a threshold-segmented elephant mostly measures background noise + outline-vs-fill, not pose. The honest fix is real segmentation — next.</div>
+<footer>build_run.py · subject = apehex elephant · 32×13 · control = house</footer>
+</body></html>
